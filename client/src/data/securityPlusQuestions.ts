@@ -1641,6 +1641,556 @@ export const securityPlusQuestions: Question[] = [
     examObjective: '5.4 Summarize risk management processes and concepts',
     keywords: ['risk assessment', 'threat identification', 'vulnerability analysis', 'systematic evaluation'],
     studyNote: 'Risk Management Process: Identify → Assess → Analyze → Evaluate → Treat → Monitor → Review'
+  },
+
+  // Additional Domain 1: General Security Concepts - Expanded
+  {
+    id: 'gsc-019',
+    domain: 'general-security-concepts',
+    subdomain: 'Risk Management Frameworks',
+    scenario: 'Your organization is adopting a new risk management framework to standardize security controls across all business units.',
+    question: 'Which framework provides a comprehensive catalog of security controls organized by families and is widely adopted by US federal agencies?',
+    options: [
+      'ISO 27001',
+      'NIST SP 800-53',
+      'COBIT 5',
+      'COSO ERM'
+    ],
+    answer: 'B',
+    explanation: 'NIST SP 800-53 provides a comprehensive catalog of security and privacy controls organized into families (e.g., Access Control, Audit and Accountability) and is mandated for use by US federal agencies.',
+    examObjective: '1.1 Compare and contrast various types of security controls',
+    keywords: ['NIST SP 800-53', 'security controls', 'control families', 'federal agencies'],
+    studyNote: 'Key frameworks: NIST SP 800-53 (controls catalog), ISO 27001 (management system), COBIT (IT governance), COSO (enterprise risk)'
+  },
+  {
+    id: 'gsc-020',
+    domain: 'general-security-concepts',
+    subdomain: 'Threat Modeling',
+    scenario: 'During application development, your security team needs to systematically identify potential security threats and design appropriate countermeasures.',
+    question: 'Which threat modeling methodology uses the acronym STRIDE to categorize potential threats?',
+    options: [
+      'PASTA (Process for Attack Simulation and Threat Analysis)',
+      'Microsoft STRIDE',
+      'OCTAVE (Operationally Critical Threat, Asset, and Vulnerability Evaluation)',
+      'FAIR (Factor Analysis of Information Risk)'
+    ],
+    answer: 'B',
+    explanation: 'Microsoft STRIDE categorizes threats into Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, and Elevation of Privilege.',
+    examObjective: '1.2 Summarize fundamental security concepts',
+    keywords: ['STRIDE', 'threat modeling', 'spoofing', 'tampering', 'repudiation'],
+    studyNote: 'STRIDE: Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, Elevation of privilege'
+  },
+  {
+    id: 'gsc-021',
+    domain: 'general-security-concepts',
+    subdomain: 'Cryptographic Concepts',
+    scenario: 'Your company needs to implement a cryptographic solution that ensures both data integrity and authenticity for digital documents.',
+    question: 'Which cryptographic technique combines hashing with asymmetric encryption to provide both data integrity and non-repudiation?',
+    options: [
+      'Digital signatures',
+      'Symmetric encryption',
+      'Message authentication codes (MAC)',
+      'Key derivation functions (KDF)'
+    ],
+    answer: 'A',
+    explanation: 'Digital signatures use asymmetric cryptography to create a hash of the data that is encrypted with the sender\'s private key, providing both integrity (through hashing) and non-repudiation (through asymmetric encryption).',
+    examObjective: '1.4 Explain the importance of using appropriate cryptographic solutions',
+    keywords: ['digital signatures', 'asymmetric encryption', 'non-repudiation', 'data integrity'],
+    studyNote: 'Digital signatures = Hash + Private key encryption (integrity + authentication + non-repudiation)'
+  },
+  {
+    id: 'gsc-022',
+    domain: 'general-security-concepts',
+    subdomain: 'Security Governance',
+    scenario: 'Your organization is establishing a formal security governance structure to ensure accountability and decision-making authority for security initiatives.',
+    question: 'Which governance body typically has the ultimate responsibility for an organization\'s security posture and risk acceptance decisions?',
+    options: [
+      'Security Operations Center (SOC)',
+      'Board of Directors',
+      'Chief Information Security Officer (CISO)',
+      'Risk Management Committee'
+    ],
+    answer: 'B',
+    explanation: 'The Board of Directors holds ultimate responsibility for organizational governance, including security governance, risk appetite, and major risk acceptance decisions. They delegate operational responsibilities but retain accountability.',
+    examObjective: '1.1 Compare and contrast various types of security controls',
+    keywords: ['board of directors', 'security governance', 'risk acceptance', 'accountability'],
+    studyNote: 'Governance hierarchy: Board (ultimate responsibility) → C-Suite → Managers → Operators'
+  },
+  {
+    id: 'gsc-023',
+    domain: 'general-security-concepts',
+    subdomain: 'Defense in Depth',
+    scenario: 'Your security architect is designing a multi-layered security approach that provides redundant protection if any single security control fails.',
+    question: 'Which security principle involves implementing multiple layers of security controls to protect against various attack vectors?',
+    options: [
+      'Principle of least privilege',
+      'Defense in depth',
+      'Separation of duties',
+      'Fail-safe defaults'
+    ],
+    answer: 'B',
+    explanation: 'Defense in depth (also called layered security) involves implementing multiple, overlapping security controls so that if one layer fails, other layers continue to provide protection.',
+    examObjective: '1.1 Compare and contrast various types of security controls',
+    keywords: ['defense in depth', 'layered security', 'redundant protection', 'multiple controls'],
+    studyNote: 'Defense in depth layers: Physical → Network → Host → Application → Data'
+  },
+  {
+    id: 'gsc-024',
+    domain: 'general-security-concepts',
+    subdomain: 'Security Awareness',
+    scenario: 'Your organization wants to measure the effectiveness of its security awareness training program for employees.',
+    question: 'Which metric would best indicate the success of a security awareness training program focused on phishing prevention?',
+    options: [
+      'Number of security policies created',
+      'Reduction in successful phishing attempts',
+      'Increase in security budget allocation',
+      'Number of security tools deployed'
+    ],
+    answer: 'B',
+    explanation: 'The most direct measure of phishing awareness training effectiveness is the reduction in successful phishing attempts, as this directly measures the behavioral change the training aims to achieve.',
+    examObjective: '1.5 Explain the importance of physical security controls',
+    keywords: ['security awareness', 'phishing prevention', 'training effectiveness', 'behavioral change'],
+    studyNote: 'Training effectiveness metrics: Reduction in incidents, improved reporting, knowledge retention scores'
+  },
+
+  // Additional Domain 2: Threats, Vulnerabilities, and Mitigations - Expanded
+  {
+    id: 'tvm-019',
+    domain: 'threats-vulnerabilities-mitigations',
+    subdomain: 'Advanced Persistent Threats',
+    scenario: 'Security analysts have identified unusual network traffic patterns showing low-and-slow data exfiltration over several months, suggesting a sophisticated adversary.',
+    question: 'This attack pattern is most characteristic of which type of threat actor?',
+    options: [
+      'Script kiddies',
+      'Advanced Persistent Threat (APT)',
+      'Insider threat',
+      'Hacktivists'
+    ],
+    answer: 'B',
+    explanation: 'APTs are characterized by sophisticated, long-term campaigns that involve low-and-slow techniques to avoid detection while maintaining persistent access for data exfiltration.',
+    examObjective: '2.1 Compare and contrast common threat actors and motivations',
+    keywords: ['APT', 'low-and-slow', 'data exfiltration', 'persistent access'],
+    studyNote: 'APT characteristics: Sophisticated, persistent, targeted, state-sponsored, long-term objectives'
+  },
+  {
+    id: 'tvm-020',
+    domain: 'threats-vulnerabilities-mitigations',
+    subdomain: 'Supply Chain Attacks',
+    scenario: 'A software vendor discovers that malicious code was injected into their development environment, potentially affecting all software releases for the past six months.',
+    question: 'This scenario describes which type of attack that targets the software development lifecycle?',
+    options: [
+      'Watering hole attack',
+      'Supply chain attack',
+      'Living off the land attack',
+      'Zero-day exploit'
+    ],
+    answer: 'B',
+    explanation: 'Supply chain attacks target the software development and distribution process to inject malicious code that affects downstream users of the compromised software.',
+    examObjective: '2.2 Explain common threat vectors and attack surfaces',
+    keywords: ['supply chain attack', 'software development lifecycle', 'malicious code injection'],
+    studyNote: 'Supply chain attacks target: Software vendors, hardware manufacturers, service providers, third-party dependencies'
+  },
+  {
+    id: 'tvm-021',
+    domain: 'threats-vulnerabilities-mitigations',
+    subdomain: 'Cryptographic Attacks',
+    scenario: 'An attacker intercepts encrypted communications and attempts to break the encryption by trying all possible key combinations systematically.',
+    question: 'This attack method against cryptographic systems is known as which type of attack?',
+    options: [
+      'Brute force attack',
+      'Rainbow table attack',
+      'Side-channel attack',
+      'Collision attack'
+    ],
+    answer: 'A',
+    explanation: 'A brute force attack against cryptography involves systematically trying all possible keys until the correct one is found, relying on computational power rather than cryptographic weaknesses.',
+    examObjective: '2.3 Explain various types of vulnerabilities',
+    keywords: ['brute force', 'cryptographic attack', 'key space', 'systematic enumeration'],
+    studyNote: 'Crypto attacks: Brute force (try all keys), Rainbow table (precomputed hashes), Side-channel (timing/power), Collision (hash conflicts)'
+  },
+  {
+    id: 'tvm-022',
+    domain: 'threats-vulnerabilities-mitigations',
+    subdomain: 'IoT Vulnerabilities',
+    scenario: 'Security researchers discover that a popular IoT device ships with a default administrative password that cannot be changed by users.',
+    question: 'This vulnerability is an example of which common IoT security weakness?',
+    options: [
+      'Insufficient authentication/authorization',
+      'Insecure network services',
+      'Lack of secure update mechanism',
+      'Use of insecure or outdated components'
+    ],
+    answer: 'A',
+    explanation: 'Hardcoded default credentials that cannot be changed represent insufficient authentication/authorization, one of the OWASP IoT Top 10 vulnerabilities.',
+    examObjective: '2.3 Explain various types of vulnerabilities',
+    keywords: ['IoT security', 'default credentials', 'hardcoded passwords', 'authentication'],
+    studyNote: 'IoT vulnerabilities: Weak authentication, insecure communications, poor update mechanisms, default credentials'
+  },
+  {
+    id: 'tvm-023',
+    domain: 'threats-vulnerabilities-mitigations',
+    subdomain: 'Threat Intelligence',
+    scenario: 'Your security team receives indicators of compromise (IoCs) from a threat intelligence feed and needs to implement automated blocking of malicious IP addresses.',
+    question: 'Which type of threat intelligence provides specific technical details like IP addresses, domain names, and file hashes?',
+    options: [
+      'Strategic threat intelligence',
+      'Tactical threat intelligence', 
+      'Technical threat intelligence',
+      'Operational threat intelligence'
+    ],
+    answer: 'C',
+    explanation: 'Technical threat intelligence provides specific technical indicators like IP addresses, domain names, file hashes, and other artifacts that can be used for automated detection and blocking.',
+    examObjective: '2.1 Compare and contrast common threat actors and motivations',
+    keywords: ['threat intelligence', 'IoCs', 'technical indicators', 'automated blocking'],
+    studyNote: 'Threat intel types: Strategic (high-level trends), Tactical (TTPs), Technical (IoCs), Operational (specific campaigns)'
+  },
+  {
+    id: 'tvm-024',
+    domain: 'threats-vulnerabilities-mitigations',
+    subdomain: 'Wireless Attacks',
+    scenario: 'An attacker sets up a rogue wireless access point with the same SSID as a legitimate corporate network to intercept user credentials.',
+    question: 'This wireless attack technique is commonly known as which type of attack?',
+    options: [
+      'Wi-Fi Protected Setup (WPS) attack',
+      'Evil twin attack',
+      'WEP cracking',
+      'Bluetooth bluejacking'
+    ],
+    answer: 'B',
+    explanation: 'An evil twin attack involves creating a rogue access point that mimics a legitimate network to trick users into connecting and potentially revealing credentials or sensitive information.',
+    examObjective: '2.2 Explain common threat vectors and attack surfaces',
+    keywords: ['evil twin', 'rogue access point', 'SSID spoofing', 'wireless attacks'],
+    studyNote: 'Wireless attacks: Evil twin (rogue AP), WPS (PIN brute force), WEP cracking (weak encryption), Deauth (disconnect users)'
+  },
+
+  // Additional Domain 3: Security Architecture - Expanded
+  {
+    id: 'sa-019',
+    domain: 'security-architecture',
+    subdomain: 'Secure Network Design',
+    scenario: 'Your organization is designing a network architecture that isolates different types of traffic and provides granular access control between network segments.',
+    question: 'Which network segmentation technique uses software-defined networking to create logical network boundaries independent of physical infrastructure?',
+    options: [
+      'VLANs (Virtual Local Area Networks)',
+      'Micro-segmentation',
+      'Network Access Control (NAC)',
+      'Air-gapped networks'
+    ],
+    answer: 'B',
+    explanation: 'Micro-segmentation uses software-defined networking to create granular security zones and policies that can isolate individual workloads or applications, independent of physical network topology.',
+    examObjective: '3.1 Compare and contrast security implications of different architecture models',
+    keywords: ['micro-segmentation', 'software-defined networking', 'granular access control', 'logical boundaries'],
+    studyNote: 'Network segmentation: VLANs (layer 2), Subnets (layer 3), Micro-segmentation (application-level), Air gaps (physical)'
+  },
+  {
+    id: 'sa-020',
+    domain: 'security-architecture',
+    subdomain: 'Container Security',
+    scenario: 'Your development team is containerizing applications and needs to implement security controls specifically designed for container environments.',
+    question: 'Which security practice is most critical for container security during the build phase?',
+    options: [
+      'Runtime monitoring',
+      'Image vulnerability scanning',
+      'Network segmentation',
+      'Access logging'
+    ],
+    answer: 'B',
+    explanation: 'Image vulnerability scanning during the build phase identifies security vulnerabilities in container images before they are deployed, following the principle of shifting security left in the development lifecycle.',
+    examObjective: '3.2 Given a scenario, apply security principles to secure enterprise infrastructure',
+    keywords: ['container security', 'image scanning', 'vulnerability assessment', 'shift left'],
+    studyNote: 'Container security phases: Build (image scanning), Deploy (policy enforcement), Runtime (monitoring), Registry (image management)'
+  },
+  {
+    id: 'sa-021',
+    domain: 'security-architecture',
+    subdomain: 'Serverless Security',
+    scenario: 'Your organization is migrating to a serverless architecture using cloud functions and needs to address security considerations unique to this model.',
+    question: 'Which security concern is most unique to serverless computing compared to traditional server-based applications?',
+    options: [
+      'Data encryption in transit',
+      'Function execution timeout and resource limits',
+      'Network firewall configuration',
+      'Operating system patching'
+    ],
+    answer: 'B',
+    explanation: 'Serverless functions have unique security considerations around execution timeouts and resource limits that can be exploited for denial-of-service attacks or to bypass security controls, unlike traditional servers where these are controlled by the organization.',
+    examObjective: '3.1 Compare and contrast security implications of different architecture models',
+    keywords: ['serverless security', 'function timeouts', 'resource limits', 'cloud functions'],
+    studyNote: 'Serverless security: Function permissions, timeout limits, cold start vulnerabilities, dependency management'
+  },
+  {
+    id: 'sa-022',
+    domain: 'security-architecture',
+    subdomain: 'API Security',
+    scenario: 'Your organization is implementing an API gateway to manage and secure access to microservices across multiple applications.',
+    question: 'Which API security control is most effective at preventing abuse from automated attacks and ensuring fair usage?',
+    options: [
+      'API key authentication',
+      'Rate limiting and throttling',
+      'TLS encryption',
+      'Input validation'
+    ],
+    answer: 'B',
+    explanation: 'Rate limiting and throttling controls prevent API abuse by limiting the number of requests from individual clients, protecting against automated attacks, DDoS, and ensuring fair resource usage.',
+    examObjective: '3.2 Given a scenario, apply security principles to secure enterprise infrastructure',
+    keywords: ['API security', 'rate limiting', 'throttling', 'abuse prevention'],
+    studyNote: 'API security: Rate limiting (abuse prevention), Authentication (identity), Authorization (access), Validation (input)'
+  },
+  {
+    id: 'sa-023',
+    domain: 'security-architecture',
+    subdomain: 'Secure DevOps',
+    scenario: 'Your organization wants to integrate security testing into the CI/CD pipeline to identify vulnerabilities early in the development process.',
+    question: 'Which security testing approach analyzes source code for vulnerabilities without executing the application?',
+    options: [
+      'Dynamic Application Security Testing (DAST)',
+      'Static Application Security Testing (SAST)',
+      'Interactive Application Security Testing (IAST)',
+      'Runtime Application Self-Protection (RASP)'
+    ],
+    answer: 'B',
+    explanation: 'SAST (Static Application Security Testing) analyzes source code, bytecode, or binaries for security vulnerabilities without executing the application, making it ideal for early-stage security testing in CI/CD pipelines.',
+    examObjective: '3.2 Given a scenario, apply security principles to secure enterprise infrastructure',
+    keywords: ['SAST', 'static analysis', 'source code analysis', 'CI/CD security'],
+    studyNote: 'Security testing: SAST (static/source), DAST (dynamic/running), IAST (interactive/runtime), RASP (runtime protection)'
+  },
+  {
+    id: 'sa-024',
+    domain: 'security-architecture',
+    subdomain: 'Zero Trust Network Access',
+    scenario: 'Your company is implementing a Zero Trust Network Access (ZTNA) solution to replace traditional VPN access for remote workers.',
+    question: 'Which principle distinguishes ZTNA from traditional VPN access in terms of network trust assumptions?',
+    options: [
+      'ZTNA encrypts all network traffic',
+      'ZTNA provides application-level access rather than network-level access',
+      'ZTNA requires multi-factor authentication',
+      'ZTNA supports mobile device access'
+    ],
+    answer: 'B',
+    explanation: 'ZTNA provides application-level access based on identity and policy, rather than granting broad network access like traditional VPNs. Users only access specific applications they are authorized for, not entire network segments.',
+    examObjective: '3.3 Compare and contrast concepts and strategies to protect data',
+    keywords: ['ZTNA', 'application-level access', 'zero trust', 'network access'],
+    studyNote: 'ZTNA vs VPN: ZTNA (app-specific access), VPN (network-level access), Zero trust (verify everything), Traditional (trust internal)'
+  },
+
+  // Additional Domain 4: Security Operations - Expanded
+  {
+    id: 'so-019',
+    domain: 'security-operations',
+    subdomain: 'Security Orchestration',
+    scenario: 'Your SOC wants to automate the initial response to security alerts to reduce response time and free analysts for complex investigations.',
+    question: 'Which technology platform is specifically designed to orchestrate and automate security operations workflows?',
+    options: [
+      'Security Information and Event Management (SIEM)',
+      'Security Orchestration, Automation and Response (SOAR)',
+      'Endpoint Detection and Response (EDR)',
+      'Network Detection and Response (NDR)'
+    ],
+    answer: 'B',
+    explanation: 'SOAR platforms are specifically designed to orchestrate security tools, automate repetitive tasks, and standardize incident response workflows, enabling faster and more consistent security operations.',
+    examObjective: '4.1 Given a scenario, apply common security techniques to computing resources',
+    keywords: ['SOAR', 'security orchestration', 'automation', 'workflow management'],
+    studyNote: 'Security platforms: SIEM (log analysis), SOAR (orchestration), EDR (endpoint), NDR (network), XDR (extended detection)'
+  },
+  {
+    id: 'so-020',
+    domain: 'security-operations',
+    subdomain: 'Threat Hunting',
+    scenario: 'Your security team conducts proactive threat hunting to identify advanced threats that may have evaded automated detection systems.',
+    question: 'Which threat hunting approach uses structured hypotheses based on known adversary tactics, techniques, and procedures?',
+    options: [
+      'Intelligence-driven hunting',
+      'Situational awareness hunting',
+      'Data-driven hunting',
+      'Custom hunting'
+    ],
+    answer: 'A',
+    explanation: 'Intelligence-driven hunting uses threat intelligence to develop hypotheses based on known adversary TTPs (Tactics, Techniques, and Procedures), focusing the hunt on specific behaviors and indicators.',
+    examObjective: '4.2 Explain the security implications of proper hardware, software, and data asset management',
+    keywords: ['threat hunting', 'intelligence-driven', 'TTPs', 'hypothesis-based'],
+    studyNote: 'Threat hunting types: Intelligence-driven (TTP-based), Situational (environment-specific), Data-driven (analytics), Custom (organization-specific)'
+  },
+  {
+    id: 'so-021',
+    domain: 'security-operations',
+    subdomain: 'Security Metrics',
+    scenario: 'Your CISO needs to report security program effectiveness to the board of directors using meaningful metrics that demonstrate risk reduction.',
+    question: 'Which metric would best demonstrate the effectiveness of an organization\'s vulnerability management program?',
+    options: [
+      'Number of vulnerabilities discovered',
+      'Mean Time to Remediation (MTTR)',
+      'Number of security tools deployed',
+      'Security training completion rates'
+    ],
+    answer: 'B',
+    explanation: 'Mean Time to Remediation (MTTR) measures how quickly vulnerabilities are fixed after discovery, directly indicating the effectiveness of the vulnerability management process in reducing exposure time.',
+    examObjective: '4.1 Given a scenario, apply common security techniques to computing resources',
+    keywords: ['security metrics', 'MTTR', 'vulnerability management', 'risk reduction'],
+    studyNote: 'Key security metrics: MTTR (remediation speed), MTTD (detection time), Exposure window, Risk reduction percentage'
+  },
+  {
+    id: 'so-022',
+    domain: 'security-operations',
+    subdomain: 'Malware Analysis',
+    scenario: 'Your incident response team has isolated a suspicious file and needs to analyze its behavior without risking the production environment.',
+    question: 'Which malware analysis approach involves executing the sample in a controlled environment to observe its behavior?',
+    options: [
+      'Static analysis',
+      'Dynamic analysis',
+      'Hybrid analysis',
+      'Signature-based analysis'
+    ],
+    answer: 'B',
+    explanation: 'Dynamic analysis involves executing malware in a controlled sandbox environment to observe its runtime behavior, system interactions, and network communications.',
+    examObjective: '4.5 Explain the key aspects of digital forensics',
+    keywords: ['malware analysis', 'dynamic analysis', 'sandbox', 'behavioral analysis'],
+    studyNote: 'Malware analysis: Static (code examination), Dynamic (runtime behavior), Hybrid (both), Signature (pattern matching)'
+  },
+  {
+    id: 'so-023',
+    domain: 'security-operations',
+    subdomain: 'Security Testing',
+    scenario: 'Your organization conducts regular security assessments and wants to simulate real-world attack scenarios without prior knowledge of the internal systems.',
+    question: 'Which type of penetration testing provides the most realistic simulation of an external attacker with no inside knowledge?',
+    options: [
+      'White box testing',
+      'Gray box testing',
+      'Black box testing',
+      'Crystal box testing'
+    ],
+    answer: 'C',
+    explanation: 'Black box testing simulates an external attacker with no prior knowledge of the internal systems, providing the most realistic assessment of how an organization would defend against unknown threats.',
+    examObjective: '4.1 Given a scenario, apply common security techniques to computing resources',
+    keywords: ['penetration testing', 'black box', 'external attacker', 'realistic simulation'],
+    studyNote: 'Pen testing types: Black box (no knowledge), White box (full knowledge), Gray box (partial knowledge)'
+  },
+  {
+    id: 'so-024',
+    domain: 'security-operations',
+    subdomain: 'Backup and Recovery',
+    scenario: 'Your organization is developing a backup strategy that must ensure data can be recovered even if the primary and secondary backup systems are compromised.',
+    question: 'Which backup strategy provides the highest level of protection against ransomware and other destructive attacks?',
+    options: [
+      'Incremental backups to cloud storage',
+      'Air-gapped offline backups',
+      'Real-time database replication',
+      'Continuous data protection (CDP)'
+    ],
+    answer: 'B',
+    explanation: 'Air-gapped offline backups are physically disconnected from the network and cannot be accessed by ransomware or network-based attacks, providing the highest level of protection for backup data.',
+    examObjective: '4.2 Explain the security implications of proper hardware, software, and data asset management',
+    keywords: ['backup strategy', 'air-gapped', 'offline backups', 'ransomware protection'],
+    studyNote: 'Backup types: Full (complete), Incremental (changes), Differential (changes since full), Air-gapped (offline)'
+  },
+
+  // Additional Domain 5: Security Program Management - Expanded
+  {
+    id: 'spm-019',
+    domain: 'security-program-management',
+    subdomain: 'Compliance Frameworks',
+    scenario: 'Your financial services organization must demonstrate compliance with multiple regulatory frameworks while avoiding duplicative controls.',
+    question: 'Which approach allows organizations to map common controls across multiple compliance frameworks efficiently?',
+    options: [
+      'Control framework harmonization',
+      'Regulatory gap analysis',
+      'Compliance automation',
+      'Audit standardization'
+    ],
+    answer: 'A',
+    explanation: 'Control framework harmonization involves mapping and aligning common controls across multiple frameworks (e.g., SOX, PCI DSS, ISO 27001) to reduce duplication and streamline compliance efforts.',
+    examObjective: '5.1 Summarize elements of effective security governance',
+    keywords: ['control harmonization', 'compliance frameworks', 'common controls', 'efficiency'],
+    studyNote: 'Compliance efficiency: Harmonization (align controls), Automation (reduce manual work), Mapping (show relationships)'
+  },
+  {
+    id: 'spm-020',
+    domain: 'security-program-management',
+    subdomain: 'Vendor Risk Management',
+    scenario: 'Your organization is evaluating a cloud service provider that will process sensitive customer data and needs to assess their security posture.',
+    question: 'Which third-party security assessment provides independent verification of a service provider\'s security controls?',
+    options: [
+      'Self-assessment questionnaire',
+      'SOC 2 Type II report',
+      'Vendor security policy review',
+      'Contract security clauses'
+    ],
+    answer: 'B',
+    explanation: 'SOC 2 Type II reports provide independent third-party attestation of a service organization\'s security controls over a period of time, offering objective verification of security effectiveness.',
+    examObjective: '5.3 Explain types and purposes of audits and assessments',
+    keywords: ['SOC 2 Type II', 'third-party assessment', 'independent verification', 'vendor risk'],
+    studyNote: 'Vendor assessments: SOC 2 (service orgs), SOC 1 (financial controls), ISO 27001 (certification), Questionnaires (self-reported)'
+  },
+  {
+    id: 'spm-021',
+    domain: 'security-program-management',
+    subdomain: 'Security Training and Awareness',
+    scenario: 'Your organization wants to implement a security awareness program that changes employee behavior and reduces human-factor security risks.',
+    question: 'Which security awareness training approach is most effective at creating lasting behavioral change?',
+    options: [
+      'Annual mandatory training sessions',
+      'Simulated phishing campaigns with immediate feedback',
+      'Security policy distribution',
+      'Quarterly security newsletters'
+    ],
+    answer: 'B',
+    explanation: 'Simulated phishing campaigns with immediate feedback provide experiential learning that directly relates to real threats, creating stronger behavioral change than passive training methods.',
+    examObjective: '5.1 Summarize elements of effective security governance',
+    keywords: ['security awareness', 'behavioral change', 'simulated phishing', 'experiential learning'],
+    studyNote: 'Effective training: Experiential (hands-on), Targeted (role-specific), Continuous (ongoing), Measured (track behavior)'
+  },
+  {
+    id: 'spm-022',
+    domain: 'security-program-management',
+    subdomain: 'Privacy Impact Assessment',
+    scenario: 'Your organization is launching a new customer data analytics platform and needs to evaluate privacy risks before implementation.',
+    question: 'Which assessment methodology helps identify and mitigate privacy risks during system design and development?',
+    options: [
+      'Privacy Impact Assessment (PIA)',
+      'Data Loss Prevention (DLP) analysis',
+      'Business Impact Analysis (BIA)',
+      'Risk assessment matrix'
+    ],
+    answer: 'A',
+    explanation: 'Privacy Impact Assessments (PIAs) systematically identify privacy risks associated with new systems, processes, or programs and help implement appropriate privacy safeguards during design.',
+    examObjective: '5.4 Given a scenario, implement security awareness practices',
+    keywords: ['PIA', 'privacy impact assessment', 'privacy risks', 'system design'],
+    studyNote: 'Privacy assessments: PIA (privacy risks), DPIA (GDPR requirement), TIA (threshold assessment), Privacy by design'
+  },
+  {
+    id: 'spm-023',
+    domain: 'security-program-management',
+    subdomain: 'Security Metrics and KPIs',
+    scenario: 'Your security program needs to demonstrate value to executive leadership using metrics that align with business objectives.',
+    question: 'Which type of security metric best demonstrates the business value of security investments to executive leadership?',
+    options: [
+      'Technical metrics (e.g., number of patches applied)',
+      'Risk-based metrics (e.g., risk reduction achieved)',
+      'Compliance metrics (e.g., audit findings resolved)',
+      'Operational metrics (e.g., incident response time)'
+    ],
+    answer: 'B',
+    explanation: 'Risk-based metrics demonstrate how security investments reduce business risk and potential financial impact, which resonates with executive leadership\'s focus on business value and return on investment.',
+    examObjective: '5.1 Summarize elements of effective security governance',
+    keywords: ['security metrics', 'business value', 'risk reduction', 'executive reporting'],
+    studyNote: 'Metric types: Technical (operational), Risk-based (business impact), Compliance (regulatory), Process (efficiency)'
+  },
+  {
+    id: 'spm-024',
+    domain: 'security-program-management',
+    subdomain: 'Crisis Communication',
+    scenario: 'Your organization has experienced a significant data breach and needs to communicate with stakeholders while minimizing legal and reputational damage.',
+    question: 'Which principle is most important when communicating about a security incident to external stakeholders?',
+    options: [
+      'Providing complete technical details',
+      'Minimizing disclosure to avoid liability',
+      'Transparency within legal and regulatory constraints',
+      'Delaying communication until investigation is complete'
+    ],
+    answer: 'C',
+    explanation: 'Effective crisis communication balances transparency with legal and regulatory requirements, providing stakeholders with necessary information while protecting the organization from additional legal exposure.',
+    examObjective: '5.2 Explain elements of the risk management process',
+    keywords: ['crisis communication', 'transparency', 'stakeholder management', 'regulatory constraints'],
+    studyNote: 'Crisis communication: Transparency (build trust), Timeliness (meet requirements), Accuracy (avoid misinformation), Legal compliance'
   }
 ];
 
