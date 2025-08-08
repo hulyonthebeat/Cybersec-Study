@@ -1,0 +1,227 @@
+import { useState, useCallback, useEffect } from 'react';
+import { StudySession, Question, StudyModeConfig, ExamResult, UserProgress, SecurityDomain } from '../types/securityPlus';
+import { securityPlusQuestions } from '../data/securityPlusQuestions';
+
+const initialProgress: UserProgress = {
+  domainScores: {
+    'general-security-concepts': 0,
+    'threats-vulnerabilities-mitigations': 0,
+    'security-architecture': 0,
+    'security-operations': 0,
+    'security-program-management': 0
+  },
+  weakAreas: [],
+  strongAreas: [],
+  totalQuestionsAnswered: 0,
+  overallAccuracy: 0,
+  studyTime: 0
+};
+
+export function useSecurityPlusStudy() {
+  const [studySession, setStudySession] = useState<StudySession | null>(null);
+  const [userProgress, setUserProgress] = useState<UserProgress>(initialProgress);
+  const [currentQuestions, setCurrentQuestions] = useState<Question[]>([]);
+  const [sessionStartTime, setSessionStartTime] = useState<Date | null>(null);
+
+  // Load progress from localStorage on mount
+  useEffect(() => {
+    const savedProgress = localStorage.getItem('securityplus-progress');
+    if (savedProgress) {
+      setUserProgress(JSON.parse(savedProgress));
+    }
+  }, []);
+
+  // Save progress to localStorage whenever it changes
+  useEffect(() => {
+    localStorage.setItem('securityplus-progress', JSON.stringify(userProgress));
+  }, [userProgress]);
+
+  const shuffleArray = useCallback(<T,>(array: T[]): T[] => {
+    const shuffled = [...array];
+    for (let i = shuffled.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+    return shuffled;
+  }, []);
+
+  const filterQuestions = useCallback((config: StudyModeConfig): Question[] => {
+    let filtered = securityPlusQuestions.filter(q => 
+      config.domains.includes(q.domain) && 
+      q.difficulty === config.difficulty
+    );
+
+    if (config.randomizeQuestions) {
+      filtered = shuffleArray(filtered);
+    }
+
+    return filtered.slice(0, config.questionCount);
+  }, [shuffleArray]);
+
+  const startStudySession = useCallback((config: StudyModeConfig) => {
+    const questions = filterQuestions(config);
+    const session: StudySession = {
+      selectedDomains: config.domains,
+      difficulty: config.difficulty,
+      questionCount: Math.min(config.questionCount, questions.length),
+      currentQuestion: 0,
+      score: 0,
+      correctAnswers: 0,
+      timeStarted: new Date(),
+      timeLimit: config.timeLimit,
+      isActive: true,
+      showExplanations: config.showExplanations,
+      answeredQuestions: []
+    };
+
+    setStudySession(session);
+    setCurrentQuestions(questions);
+    setSessionStartTime(new Date());
+  }, [filterQuestions]);
+
+  const submitAnswer = useCallback((selectedAnswer: 'A' | 'B' | 'C' | 'D') => {
+    if (!studySession || !currentQuestions.length) return null;
+
+    const currentQ = currentQuestions[studySession.currentQuestion];
+    const isCorrect = selectedAnswer === currentQ.answer;
+    const timeSpent = sessionStartTime ? Date.now() - sessionStartTime.getTime() : 0;
+
+    const answeredQuestion = {
+      questionId: currentQ.id,
+      selectedAnswer,
+      isCorrect,
+      timeSpent
+    };
+
+    const updatedSession = {
+      ...studySession,
+      correctAnswers: studySession.correctAnswers + (isCorrect ? 1 : 0),
+      score: studySession.score + (isCorrect ? 1 : 0),
+      answeredQuestions: [...studySession.answeredQuestions, answeredQuestion]
+    };
+
+    setStudySession(updatedSession);
+
+    // Update user progress
+    setUserProgress(prev => ({
+      ...prev,
+      totalQuestionsAnswered: prev.totalQuestionsAnswered + 1,
+      overallAccuracy: ((prev.overallAccuracy * (prev.totalQuestionsAnswered - 1)) + (isCorrect ? 1 : 0)) / prev.totalQuestionsAnswered,
+      domainScores: {
+        ...prev.domainScores,
+        [currentQ.domain]: isCorrect ? prev.domainScores[currentQ.domain] + 1 : prev.domainScores[currentQ.domain]
+      }
+    }));
+
+    return { isCorrect, question: currentQ };
+  }, [studySession, currentQuestions, sessionStartTime]);
+
+  const nextQuestion = useCallback(() => {
+    if (!studySession) return;
+
+    const nextIndex = studySession.currentQuestion + 1;
+    if (nextIndex < currentQuestions.length) {
+      setStudySession(prev => prev ? { ...prev, currentQuestion: nextIndex } : null);
+      setSessionStartTime(new Date());
+    } else {
+      // Session complete
+      setStudySession(prev => prev ? { ...prev, isActive: false } : null);
+    }
+  }, [studySession, currentQuestions]);
+
+  const endSession = useCallback((): ExamResult | null => {
+    if (!studySession) return null;
+
+    const totalTime = sessionStartTime ? Date.now() - sessionStartTime.getTime() : 0;
+    const percentage = (studySession.correctAnswers / studySession.questionCount) * 100;
+
+    // Calculate domain breakdown
+    const domainBreakdown: Record<SecurityDomain, { attempted: number; correct: number; percentage: number }> = {
+      'general-security-concepts': { attempted: 0, correct: 0, percentage: 0 },
+      'threats-vulnerabilities-mitigations': { attempted: 0, correct: 0, percentage: 0 },
+      'security-architecture': { attempted: 0, correct: 0, percentage: 0 },
+      'security-operations': { attempted: 0, correct: 0, percentage: 0 },
+      'security-program-management': { attempted: 0, correct: 0, percentage: 0 }
+    };
+
+    studySession.answeredQuestions.forEach(answer => {
+      const question = currentQuestions.find(q => q.id === answer.questionId);
+      if (question) {
+        domainBreakdown[question.domain].attempted += 1;
+        if (answer.isCorrect) {
+          domainBreakdown[question.domain].correct += 1;
+        }
+      }
+    });
+
+    // Calculate percentages
+    Object.keys(domainBreakdown).forEach(domain => {
+      const d = domain as SecurityDomain;
+      if (domainBreakdown[d].attempted > 0) {
+        domainBreakdown[d].percentage = (domainBreakdown[d].correct / domainBreakdown[d].attempted) * 100;
+      }
+    });
+
+    const result: ExamResult = {
+      sessionId: Date.now().toString(),
+      totalQuestions: studySession.questionCount,
+      correctAnswers: studySession.correctAnswers,
+      score: studySession.score,
+      percentage,
+      timeSpent: totalTime,
+      domainBreakdown,
+      isPassing: percentage >= 75, // Security+ passing score is typically 750/900 (~83%)
+      recommendations: generateRecommendations(domainBreakdown, percentage)
+    };
+
+    // Update study time in progress
+    setUserProgress(prev => ({
+      ...prev,
+      studyTime: prev.studyTime + totalTime,
+      lastStudyDate: new Date()
+    }));
+
+    setStudySession(null);
+    return result;
+  }, [studySession, currentQuestions, sessionStartTime]);
+
+  const generateRecommendations = (
+    domainBreakdown: Record<SecurityDomain, { attempted: number; correct: number; percentage: number }>,
+    overallPercentage: number
+  ): string[] => {
+    const recommendations: string[] = [];
+
+    if (overallPercentage < 75) {
+      recommendations.push('Focus on fundamental concepts before attempting practice exams');
+    }
+
+    Object.entries(domainBreakdown).forEach(([domain, stats]) => {
+      if (stats.attempted > 0 && stats.percentage < 70) {
+        recommendations.push(`Strengthen knowledge in ${domain.replace(/-/g, ' ')}`);
+      }
+    });
+
+    if (overallPercentage >= 85) {
+      recommendations.push('Excellent performance! Consider taking practice exams to maintain readiness');
+    }
+
+    return recommendations;
+  };
+
+  const resetProgress = useCallback(() => {
+    setUserProgress(initialProgress);
+    localStorage.removeItem('securityplus-progress');
+  }, []);
+
+  return {
+    studySession,
+    userProgress,
+    currentQuestions,
+    currentQuestion: studySession && currentQuestions.length > 0 ? currentQuestions[studySession.currentQuestion] : null,
+    startStudySession,
+    submitAnswer,
+    nextQuestion,
+    endSession,
+    resetProgress
+  };
+}
