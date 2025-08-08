@@ -33,19 +33,7 @@ export default function SecurityPlusStudy() {
   const handleAnswer = (answer: 'A' | 'B' | 'C' | 'D') => {
     const result = submitAnswer(answer);
     setShowExplanation(true);
-    
-    // Auto-advance timing based on study mode
-    if (studySession?.mode === 'exam') {
-      // Exam mode - shorter delay for faster pacing
-      setTimeout(() => {
-        handleNextQuestion();
-      }, 2000);
-    } else {
-      // Practice/Review mode - longer delay to read explanation
-      setTimeout(() => {
-        handleNextQuestion();
-      }, 4000);
-    }
+    // No auto-advance - user must click "Next Question" button
   };
 
   const handleNextQuestion = () => {
@@ -174,7 +162,7 @@ export default function SecurityPlusStudy() {
               onAnswer={handleAnswer}
               showExplanation={showExplanation}
               timeLimit={studySession.timeLimit}
-              isExamMode={studySession.mode === 'exam'}
+              isExamMode={!studySession.showExplanations}
             />
 
             {showExplanation && (
