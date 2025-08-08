@@ -1,5 +1,5 @@
 import OpenAI from "openai";
-import { Question, SecurityDomain } from "../client/src/types/securityPlus";
+import { Question, SecurityDomain } from "./schema";
 
 // the newest OpenAI model is "gpt-4o" which was released May 13, 2024. do not change this unless explicitly requested by the user
 let openai: OpenAI | null = null;

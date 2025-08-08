@@ -16,7 +16,7 @@ export const questionSchema = z.object({
   id: z.string(),
   domain: securityDomainSchema,
   subdomain: z.string(),
-  difficulty: difficultyLevelSchema,
+  difficulty: difficultyLevelSchema.optional(),
   scenario: z.string(),
   question: z.string(),
   options: z.array(z.string()).length(4),

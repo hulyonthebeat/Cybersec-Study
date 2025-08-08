@@ -1,24 +1,8 @@
-// Security+ specific types
-export type SecurityDomain = 
-  | 'general-security-concepts'
-  | 'threats-vulnerabilities-mitigations' 
-  | 'security-architecture'
-  | 'security-operations'
-  | 'security-program-management';
+// Import shared types for consistency
+import { SecurityDomain, Question } from '@shared/schema';
 
-export interface Question {
-  id: string;
-  domain: SecurityDomain;
-  subdomain: string;
-  scenario: string;
-  question: string;
-  options: string[];
-  answer: 'A' | 'B' | 'C' | 'D';
-  explanation: string;
-  examObjective: string;
-  keywords: string[];
-  studyNote?: string;
-}
+// Re-export for backward compatibility
+export type { SecurityDomain, Question };
 
 export interface StudySession {
   selectedDomains: SecurityDomain[];

@@ -118,9 +118,11 @@ export function SecurityPlusQuestionCard({
           <Badge variant="outline" className="border-blue-500/30 text-blue-400">
             Question {questionNumber} of {totalQuestions}
           </Badge>
-          <Badge className={getDifficultyColor(question.difficulty)}>
-            {question.difficulty}
-          </Badge>
+          {question.difficulty && (
+            <Badge className={getDifficultyColor(question.difficulty)}>
+              {question.difficulty}
+            </Badge>
+          )}
         </div>
         
         {timeRemaining && (
