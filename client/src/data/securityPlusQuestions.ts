@@ -740,6 +740,907 @@ export const securityPlusQuestions: Question[] = [
     examObjective: '5.1 Summarize elements of effective security governance',
     keywords: ['security awareness', 'training effectiveness', 'simulated phishing', 'practical assessment', 'behavior change'],
     studyNote: 'Training Assessment: Simulated attacks (practical), metrics tracking (quantitative), feedback (qualitative), behavior observation'
+  },
+  // Additional questions to reach 90 total for full exam simulation
+  {
+    id: 'gsc-009',
+    domain: 'general-security-concepts',
+    subdomain: 'Authentication',
+    scenario: 'A company implements multi-factor authentication requiring something you know, something you have, and something you are.',
+    question: 'Which authentication factor type does a fingerprint scanner represent?',
+    options: [
+      'Something you know',
+      'Something you have',
+      'Something you are',
+      'Somewhere you are'
+    ],
+    answer: 'C',
+    explanation: 'Biometric authentication (fingerprints, retina scans, etc.) represents "something you are" - inherent biological characteristics.',
+    examObjective: '1.2 Summarize fundamental security concepts',
+    keywords: ['biometric', 'authentication factors', 'something you are', 'MFA'],
+    studyNote: 'Authentication Factors: Know (password), Have (token/card), Are (biometric), Where (location)'
+  },
+  {
+    id: 'tvm-009',
+    domain: 'threats-vulnerabilities-mitigations',
+    subdomain: 'Social Engineering',
+    scenario: 'An attacker calls employees pretending to be from IT support, asking them to install software that provides remote access to their computers.',
+    question: 'What type of social engineering attack is being described?',
+    options: [
+      'Phishing',
+      'Vishing',
+      'Pretexting',
+      'Baiting'
+    ],
+    answer: 'B',
+    explanation: 'Vishing (voice phishing) involves using telephone calls to trick victims into divulging sensitive information or performing actions.',
+    examObjective: '2.2 Explain common threat vectors and attack surfaces',
+    keywords: ['vishing', 'voice phishing', 'phone attack', 'social engineering'],
+    studyNote: 'Social Engineering: Phishing (email), Vishing (voice/phone), Smishing (SMS), Pretexting (fake scenario)'
+  },
+  {
+    id: 'sa-009',
+    domain: 'security-architecture',
+    subdomain: 'Network Security',
+    scenario: 'A network administrator wants to segment network traffic to prevent lateral movement of attackers.',
+    question: 'Which technology would be most effective for network segmentation?',
+    options: [
+      'NAT (Network Address Translation)',
+      'VLAN (Virtual Local Area Network)',
+      'DHCP (Dynamic Host Configuration Protocol)',
+      'DNS (Domain Name System)'
+    ],
+    answer: 'B',
+    explanation: 'VLANs create logical network segments that can isolate traffic and prevent unauthorized lateral movement between network segments.',
+    examObjective: '3.1 Compare and contrast security implications of different architecture models',
+    keywords: ['VLAN', 'network segmentation', 'lateral movement', 'traffic isolation'],
+    studyNote: 'Network Segmentation: VLANs (logical), Subnets (IP-based), Firewalls (rule-based), Air gaps (physical)'
+  },
+  {
+    id: 'so-009',
+    domain: 'security-operations',
+    subdomain: 'Incident Response',
+    scenario: 'During an incident response, the team needs to preserve evidence while minimizing business disruption.',
+    question: 'What is the correct order of volatility for data collection?',
+    options: [
+      'Hard drive, RAM, network traffic, logs',
+      'RAM, network traffic, hard drive, logs',
+      'Network traffic, RAM, logs, hard drive',
+      'Logs, hard drive, RAM, network traffic'
+    ],
+    answer: 'B',
+    explanation: 'Order of volatility prioritizes most volatile data first: RAM (lost on power off), network traffic (real-time), hard drive (persistent), logs (archived).',
+    examObjective: '4.2 Explain the importance of proactive threat hunting',
+    keywords: ['order of volatility', 'evidence collection', 'digital forensics', 'incident response'],
+    studyNote: 'Evidence Volatility: RAM → Cache → Network traffic → Disk → Backups → Printed materials'
+  },
+  {
+    id: 'spm-009',
+    domain: 'security-program-management',
+    subdomain: 'Risk Management',
+    scenario: 'A company discovers a critical vulnerability in their main application that could result in data breach.',
+    question: 'Which risk response strategy involves sharing the risk with another party?',
+    options: [
+      'Risk acceptance',
+      'Risk avoidance', 
+      'Risk mitigation',
+      'Risk transference'
+    ],
+    answer: 'D',
+    explanation: 'Risk transference involves shifting risk to another party, commonly through insurance, contracts, or outsourcing.',
+    examObjective: '5.4 Summarize risk management processes and concepts',
+    keywords: ['risk transference', 'risk sharing', 'insurance', 'third-party risk'],
+    studyNote: 'Risk Strategies: Accept (live with), Avoid (eliminate), Mitigate (reduce), Transfer (share/shift)'
+  },
+  {
+    id: 'gsc-010',
+    domain: 'general-security-concepts',
+    subdomain: 'Cryptography',
+    scenario: 'An organization needs to ensure message authenticity and non-repudiation in their communications.',
+    question: 'Which cryptographic technique provides both authentication and non-repudiation?',
+    options: [
+      'Symmetric encryption',
+      'Hashing',
+      'Digital signatures',
+      'Digital certificates'
+    ],
+    answer: 'C',
+    explanation: 'Digital signatures use the sender\'s private key to sign messages, providing authentication (proves sender identity) and non-repudiation (sender cannot deny sending).',
+    examObjective: '1.4 Explain the importance of using appropriate cryptographic solutions',
+    keywords: ['digital signatures', 'non-repudiation', 'authentication', 'cryptography'],
+    studyNote: 'Cryptographic Services: Confidentiality (encryption), Integrity (hashing), Authentication & Non-repudiation (digital signatures)'
+  },
+  {
+    id: 'tvm-010',
+    domain: 'threats-vulnerabilities-mitigations',
+    subdomain: 'Malware',
+    scenario: 'A security analyst discovers malware that spreads by exploiting network vulnerabilities without user interaction.',
+    question: 'What type of malware is described?',
+    options: [
+      'Virus',
+      'Trojan',
+      'Worm',
+      'Rootkit'
+    ],
+    answer: 'C',
+    explanation: 'Worms are self-replicating malware that spread across networks by exploiting vulnerabilities without requiring user interaction or host files.',
+    examObjective: '2.4 Given a scenario, analyze indicators of malicious activity',
+    keywords: ['worm', 'self-replicating', 'network propagation', 'vulnerability exploitation'],
+    studyNote: 'Malware Types: Virus (needs host file), Worm (self-spreading), Trojan (disguised), Rootkit (hidden access)'
+  },
+  {
+    id: 'sa-010',
+    domain: 'security-architecture',
+    subdomain: 'Cloud Security',
+    scenario: 'A company is migrating to cloud services and wants to maintain control over encryption keys.',
+    question: 'Which cloud service model provides the most control over security configurations?',
+    options: [
+      'Software as a Service (SaaS)',
+      'Platform as a Service (PaaS)',
+      'Infrastructure as a Service (IaaS)',
+      'Function as a Service (FaaS)'
+    ],
+    answer: 'C',
+    explanation: 'IaaS provides the most control as customers manage the operating system, applications, and security configurations while the provider manages physical infrastructure.',
+    examObjective: '3.2 Given a scenario, apply security principles to secure enterprise infrastructure',
+    keywords: ['IaaS', 'cloud control', 'shared responsibility', 'encryption keys'],
+    studyNote: 'Cloud Control Levels: IaaS (most control) → PaaS (platform managed) → SaaS (least control)'
+  },
+  {
+    id: 'so-010',
+    domain: 'security-operations',
+    subdomain: 'SIEM',
+    scenario: 'A SIEM system is generating too many false positive alerts, overwhelming the security team.',
+    question: 'What is the best approach to reduce false positives?',
+    options: [
+      'Disable all automated alerts',
+      'Increase alert thresholds',
+      'Tune correlation rules and baselines',
+      'Ignore low-priority alerts'
+    ],
+    answer: 'C',
+    explanation: 'Tuning correlation rules and establishing accurate baselines helps the SIEM better distinguish between normal and suspicious activities, reducing false positives.',
+    examObjective: '4.3 Explain the importance of proactive threat hunting',
+    keywords: ['SIEM tuning', 'false positives', 'correlation rules', 'baseline establishment'],
+    studyNote: 'SIEM Optimization: Baseline normal behavior → Tune rules → Adjust thresholds → Regular maintenance'
+  },
+  {
+    id: 'spm-010',
+    domain: 'security-program-management',
+    subdomain: 'Compliance',
+    scenario: 'A financial services company must comply with regulations requiring data retention for seven years.',
+    question: 'Which governance framework element addresses data retention requirements?',
+    options: [
+      'Data classification policy',
+      'Data retention policy',
+      'Data loss prevention policy',
+      'Data backup policy'
+    ],
+    answer: 'B',
+    explanation: 'Data retention policies specify how long different types of data must be kept to meet legal, regulatory, and business requirements.',
+    examObjective: '5.1 Summarize elements of effective security governance',
+    keywords: ['data retention', 'compliance', 'governance', 'regulatory requirements'],
+    studyNote: 'Data Policies: Classification (categorize), Retention (storage duration), DLP (prevent leakage), Backup (availability)'
+  },
+  {
+    id: 'gsc-011',
+    domain: 'general-security-concepts',
+    subdomain: 'Access Control',
+    scenario: 'A company implements a system where users can only access resources necessary for their job functions.',
+    question: 'Which access control principle is being applied?',
+    options: [
+      'Least privilege',
+      'Separation of duties',
+      'Need to know',
+      'Job rotation'
+    ],
+    answer: 'A',
+    explanation: 'Least privilege principle ensures users have only the minimum access rights necessary to perform their job functions, reducing security risks.',
+    examObjective: '1.2 Summarize fundamental security concepts',
+    keywords: ['least privilege', 'access control', 'minimum access', 'job functions'],
+    studyNote: 'Access Principles: Least Privilege (minimum access), Need-to-know (information basis), Separation of Duties (split responsibilities)'
+  },
+  {
+    id: 'tvm-011',
+    domain: 'threats-vulnerabilities-mitigations',
+    subdomain: 'Application Attacks',
+    scenario: 'An attacker injects malicious code into a web application\'s search field to extract database information.',
+    question: 'What type of attack is being described?',
+    options: [
+      'Cross-Site Scripting (XSS)',
+      'SQL Injection',
+      'Cross-Site Request Forgery (CSRF)',
+      'Buffer Overflow'
+    ],
+    answer: 'B',
+    explanation: 'SQL injection attacks involve inserting malicious SQL code into application inputs to manipulate database queries and extract unauthorized data.',
+    examObjective: '2.3 Explain various types of vulnerabilities',
+    keywords: ['SQL injection', 'database attack', 'malicious code injection', 'web application security'],
+    studyNote: 'Injection Attacks: SQL (database), XSS (client-side), LDAP (directory), Command (system)'
+  },
+  {
+    id: 'sa-011',
+    domain: 'security-architecture',
+    subdomain: 'Secure Communications',
+    scenario: 'Two organizations need to establish a secure communication channel over the internet.',
+    question: 'Which protocol provides the best security for site-to-site VPN connections?',
+    options: [
+      'PPTP',
+      'L2TP',
+      'IPSec',
+      'SSL/TLS'
+    ],
+    answer: 'C',
+    explanation: 'IPSec provides comprehensive security for VPN connections with strong encryption, authentication, and integrity protection at the network layer.',
+    examObjective: '3.3 Compare and contrast concepts and strategies to protect data',
+    keywords: ['IPSec', 'VPN', 'site-to-site', 'secure communications'],
+    studyNote: 'VPN Protocols: IPSec (most secure), SSL/TLS (web-based), L2TP (tunneling), PPTP (legacy/weak)'
+  },
+  {
+    id: 'so-011',
+    domain: 'security-operations',
+    subdomain: 'Vulnerability Management',
+    scenario: 'A vulnerability scan reveals a critical security flaw in a production server.',
+    question: 'What should be the immediate priority in vulnerability management?',
+    options: [
+      'Document the vulnerability for the next maintenance window',
+      'Assess the risk and business impact',
+      'Apply patches immediately without testing',
+      'Ignore if no exploit is publicly available'
+    ],
+    answer: 'B',
+    explanation: 'Risk assessment and business impact evaluation should be the immediate priority to determine appropriate response timeline and mitigation strategies.',
+    examObjective: '4.1 Given a scenario, use the appropriate tool to assess organizational security',
+    keywords: ['vulnerability management', 'risk assessment', 'business impact', 'critical vulnerabilities'],
+    studyNote: 'Vulnerability Response: Assess risk → Prioritize → Test patches → Deploy → Verify → Document'
+  },
+  {
+    id: 'spm-011',
+    domain: 'security-program-management',
+    subdomain: 'Business Continuity',
+    scenario: 'A natural disaster damages the primary data center, and operations must continue from an alternate site.',
+    question: 'Which business continuity strategy is being implemented?',
+    options: [
+      'Disaster recovery',
+      'Business impact analysis',
+      'Risk assessment',
+      'Hot site activation'
+    ],
+    answer: 'D',
+    explanation: 'Hot site activation involves switching operations to a fully operational alternate facility that can immediately take over business functions.',
+    examObjective: '5.3 Explain types and purposes of audits and assessments',
+    keywords: ['hot site', 'business continuity', 'alternate site', 'disaster recovery'],
+    studyNote: 'Recovery Sites: Hot (fully operational), Warm (partially equipped), Cold (basic infrastructure only)'
+  },
+  {
+    id: 'gsc-012',
+    domain: 'general-security-concepts',
+    subdomain: 'Security Controls',
+    scenario: 'A company implements security awareness training to educate employees about phishing attacks.',
+    question: 'What type of security control is security awareness training?',
+    options: [
+      'Preventive',
+      'Detective',
+      'Corrective',
+      'Compensating'
+    ],
+    answer: 'A',
+    explanation: 'Security awareness training is a preventive control because it aims to prevent security incidents by educating users before problems occur.',
+    examObjective: '1.1 Compare and contrast various types of security controls',
+    keywords: ['preventive control', 'security awareness', 'training', 'proactive security'],
+    studyNote: 'Control Functions: Preventive (stop before), Detective (identify during), Corrective (fix after), Compensating (alternative protection)'
+  },
+  {
+    id: 'tvm-012',
+    domain: 'threats-vulnerabilities-mitigations',
+    subdomain: 'Network Attacks',
+    scenario: 'An attacker intercepts and modifies data packets traveling between two systems without either party knowing.',
+    question: 'What type of attack is being described?',
+    options: [
+      'Denial of Service (DoS)',
+      'Man-in-the-Middle (MitM)',
+      'Replay attack',
+      'Session hijacking'
+    ],
+    answer: 'B',
+    explanation: 'Man-in-the-Middle attacks involve an attacker positioning themselves between communicating parties to intercept and potentially modify data.',
+    examObjective: '2.4 Given a scenario, analyze indicators of malicious activity',
+    keywords: ['man-in-the-middle', 'MitM', 'data interception', 'packet modification'],
+    studyNote: 'Network Attacks: MitM (intercept/modify), DoS (availability), Replay (retransmit), Hijacking (take over session)'
+  },
+  {
+    id: 'sa-012',
+    domain: 'security-architecture',
+    subdomain: 'Identity Management',
+    scenario: 'A large organization wants to implement single sign-on (SSO) across multiple applications.',
+    question: 'Which protocol is commonly used for web-based SSO implementations?',
+    options: [
+      'Kerberos',
+      'LDAP',
+      'SAML',
+      'RADIUS'
+    ],
+    answer: 'C',
+    explanation: 'SAML (Security Assertion Markup Language) is widely used for web-based SSO, enabling secure exchange of authentication and authorization data.',
+    examObjective: '3.8 Given a scenario, implement authentication and authorization solutions',
+    keywords: ['SAML', 'SSO', 'web-based authentication', 'identity management'],
+    studyNote: 'SSO Protocols: SAML (web-based), Kerberos (network-based), OAuth (authorization), OpenID Connect (authentication)'
+  },
+  {
+    id: 'so-012',
+    domain: 'security-operations',
+    subdomain: 'Digital Forensics',
+    scenario: 'A forensics investigator needs to create an exact copy of a hard drive for analysis.',
+    question: 'What process ensures the integrity of digital evidence during acquisition?',
+    options: [
+      'Data compression',
+      'Hash verification',
+      'File encryption',
+      'Data indexing'
+    ],
+    answer: 'B',
+    explanation: 'Hash verification using algorithms like MD5 or SHA creates digital fingerprints to prove evidence hasn\'t been altered during acquisition or analysis.',
+    examObjective: '4.5 Explain the key aspects of digital forensics',
+    keywords: ['hash verification', 'digital forensics', 'evidence integrity', 'acquisition'],
+    studyNote: 'Forensics Integrity: Hash (fingerprint) → Chain of custody → Write blockers → Documented procedures'
+  },
+  {
+    id: 'spm-012',
+    domain: 'security-program-management',
+    subdomain: 'Third-Party Risk',
+    scenario: 'A company is evaluating a new cloud service provider for handling sensitive customer data.',
+    question: 'Which document would best demonstrate the provider\'s security controls?',
+    options: [
+      'Service Level Agreement (SLA)',
+      'SOC 2 Type II Report',
+      'Privacy Policy',
+      'Terms of Service'
+    ],
+    answer: 'B',
+    explanation: 'SOC 2 Type II reports provide detailed assessment of a service provider\'s security, availability, and processing integrity controls over time.',
+    examObjective: '5.4 Summarize risk management processes and concepts',
+    keywords: ['SOC 2', 'third-party risk', 'cloud provider assessment', 'security controls'],
+    studyNote: 'Vendor Assessments: SOC reports (controls), SLAs (performance), Questionnaires (self-assessment), Audits (verification)'
+  },
+  {
+    id: 'gsc-013',
+    domain: 'general-security-concepts',
+    subdomain: 'Zero Trust',
+    scenario: 'An organization implements a security model that assumes no implicit trust and continuously validates every transaction.',
+    question: 'Which principle is fundamental to the Zero Trust security model?',
+    options: [
+      'Trust but verify',
+      'Never trust, always verify',
+      'Default allow',
+      'Perimeter-based security'
+    ],
+    answer: 'B',
+    explanation: 'Zero Trust operates on "never trust, always verify" principle, requiring continuous validation of all users, devices, and connections.',
+    examObjective: '1.2 Summarize fundamental security concepts',
+    keywords: ['Zero Trust', 'never trust always verify', 'continuous validation', 'security model'],
+    studyNote: 'Zero Trust Principles: Verify explicitly → Least privilege access → Assume breach → Continuous monitoring'
+  },
+  {
+    id: 'tvm-013',
+    domain: 'threats-vulnerabilities-mitigations',
+    subdomain: 'Social Engineering',
+    scenario: 'An attacker leaves infected USB drives in a company parking lot, hoping employees will pick them up and plug them into work computers.',
+    question: 'What type of social engineering attack is this?',
+    options: [
+      'Tailgating',
+      'Baiting',
+      'Pretexting',
+      'Quid pro quo'
+    ],
+    answer: 'B',
+    explanation: 'Baiting involves offering something enticing (like USB drives) to trigger curiosity and trick victims into taking actions that compromise security.',
+    examObjective: '2.2 Explain common threat vectors and attack surfaces',
+    keywords: ['baiting', 'USB drops', 'social engineering', 'physical security'],
+    studyNote: 'Physical Social Engineering: Baiting (enticing objects), Tailgating (following), Shoulder surfing (observing), Dumpster diving (waste)'
+  },
+  {
+    id: 'sa-013',
+    domain: 'security-architecture',
+    subdomain: 'Network Security',
+    scenario: 'A company wants to inspect and filter HTTPS traffic for malware without breaking encryption.',
+    question: 'Which technology enables deep packet inspection of encrypted traffic?',
+    options: [
+      'Network Address Translation (NAT)',
+      'SSL/TLS Inspection',
+      'Port Mirroring',
+      'Traffic Shaping'
+    ],
+    answer: 'B',
+    explanation: 'SSL/TLS inspection (SSL bumping) acts as a proxy, decrypting and re-encrypting traffic to inspect content while maintaining end-to-end encryption appearance.',
+    examObjective: '3.1 Compare and contrast security implications of different architecture models',
+    keywords: ['SSL inspection', 'encrypted traffic', 'deep packet inspection', 'TLS proxy'],
+    studyNote: 'Traffic Inspection: SSL/TLS inspection (decrypt/inspect/re-encrypt), DPI (deep analysis), Metadata analysis (no decryption)'
+  },
+  {
+    id: 'so-013',
+    domain: 'security-operations',
+    subdomain: 'Automation',
+    scenario: 'A security team wants to automatically respond to specific types of security alerts without human intervention.',
+    question: 'Which technology best enables automated incident response?',
+    options: [
+      'SIEM (Security Information and Event Management)',
+      'SOAR (Security Orchestration, Automation and Response)',
+      'IDS (Intrusion Detection System)',
+      'DLP (Data Loss Prevention)'
+    ],
+    answer: 'B',
+    explanation: 'SOAR platforms orchestrate and automate security processes, enabling automated responses to incidents through predefined playbooks and workflows.',
+    examObjective: '4.1 Given a scenario, use the appropriate tool to assess organizational security',
+    keywords: ['SOAR', 'automation', 'incident response', 'orchestration', 'playbooks'],
+    studyNote: 'Security Automation: SOAR (orchestration/response), SIEM (monitoring/alerting), IDS (detection), DLP (prevention)'
+  },
+  {
+    id: 'spm-013',
+    domain: 'security-program-management',
+    subdomain: 'Privacy',
+    scenario: 'A European company collects personal data from EU citizens and must comply with data protection regulations.',
+    question: 'Which regulation primarily governs this data collection?',
+    options: [
+      'CCPA (California Consumer Privacy Act)',
+      'GDPR (General Data Protection Regulation)',
+      'HIPAA (Health Insurance Portability and Accountability Act)',
+      'FERPA (Family Educational Rights and Privacy Act)'
+    ],
+    answer: 'B',
+    explanation: 'GDPR is the comprehensive EU regulation governing personal data protection and privacy for EU citizens, regardless of where processing occurs.',
+    examObjective: '5.4 Summarize risk management processes and concepts',
+    keywords: ['GDPR', 'EU privacy', 'personal data protection', 'data protection regulation'],
+    studyNote: 'Privacy Laws: GDPR (EU), CCPA (California), HIPAA (healthcare), FERPA (education), COPPA (children)'
+  },
+  {
+    id: 'gsc-014',
+    domain: 'general-security-concepts',
+    subdomain: 'PKI',
+    scenario: 'An organization needs to verify the authenticity of digital certificates used in their PKI infrastructure.',
+    question: 'Which PKI component is responsible for maintaining lists of revoked certificates?',
+    options: [
+      'Certificate Authority (CA)',
+      'Registration Authority (RA)',
+      'Certificate Revocation List (CRL)',
+      'Certificate Signing Request (CSR)'
+    ],
+    answer: 'C',
+    explanation: 'Certificate Revocation List (CRL) maintains a list of certificates that have been revoked before their expiration date and should not be trusted.',
+    examObjective: '1.4 Explain the importance of using appropriate cryptographic solutions',
+    keywords: ['CRL', 'certificate revocation', 'PKI', 'certificate validation'],
+    studyNote: 'PKI Components: CA (issues certs), RA (verifies identity), CRL (revoked list), OCSP (real-time status)'
+  },
+  {
+    id: 'tvm-014',
+    domain: 'threats-vulnerabilities-mitigations',
+    subdomain: 'Indicators of Compromise',
+    scenario: 'A security analyst notices unusual outbound network connections to unfamiliar IP addresses during off-hours.',
+    question: 'This observation is most likely an indicator of which type of compromise?',
+    options: [
+      'Insider threat',
+      'Data exfiltration',
+      'Denial of service attack',
+      'Physical security breach'
+    ],
+    answer: 'B',
+    explanation: 'Unusual outbound connections to unknown destinations during off-hours commonly indicate data exfiltration or command and control communications.',
+    examObjective: '2.4 Given a scenario, analyze indicators of malicious activity',
+    keywords: ['data exfiltration', 'unusual network traffic', 'outbound connections', 'IOC'],
+    studyNote: 'Network IOCs: Unusual outbound (exfiltration), Inbound scans (reconnaissance), DNS queries (C&C), Bandwidth spikes'
+  },
+  {
+    id: 'sa-014',
+    domain: 'security-architecture',
+    subdomain: 'Embedded Systems',
+    scenario: 'An IoT device manufacturer wants to ensure their devices remain secure throughout their operational lifecycle.',
+    question: 'Which security feature is most critical for IoT device security?',
+    options: [
+      'Default passwords',
+      'Firmware update capability',
+      'Open network protocols',
+      'Simplified user interfaces'
+    ],
+    answer: 'B',
+    explanation: 'Firmware update capability is critical for IoT security as it allows patching of vulnerabilities discovered after deployment throughout the device lifecycle.',
+    examObjective: '3.2 Given a scenario, apply security principles to secure enterprise infrastructure',
+    keywords: ['IoT security', 'firmware updates', 'embedded systems', 'device lifecycle'],
+    studyNote: 'IoT Security: Secure boot → Firmware updates → Network segmentation → Device authentication → Monitoring'
+  },
+  {
+    id: 'so-014',
+    domain: 'security-operations',
+    subdomain: 'Incident Response',
+    scenario: 'During a security incident, the response team needs to determine the scope and impact of a potential breach.',
+    question: 'Which phase of incident response focuses on determining what happened and how extensive the damage is?',
+    options: [
+      'Preparation',
+      'Identification',
+      'Containment',
+      'Recovery'
+    ],
+    answer: 'B',
+    explanation: 'The Identification phase involves analyzing the incident to determine scope, impact, and nature of the security event.',
+    examObjective: '4.2 Explain the importance of proactive threat hunting',
+    keywords: ['incident response', 'identification phase', 'scope determination', 'impact assessment'],
+    studyNote: 'IR Phases: Preparation → Identification → Containment → Eradication → Recovery → Lessons Learned'
+  },
+  {
+    id: 'spm-014',
+    domain: 'security-program-management',
+    subdomain: 'Audits',
+    scenario: 'An external auditor is reviewing a company\'s security controls to verify compliance with industry standards.',
+    question: 'What type of audit is being conducted?',
+    options: [
+      'Internal audit',
+      'Compliance audit',
+      'Operational audit',
+      'Financial audit'
+    ],
+    answer: 'B',
+    explanation: 'Compliance audits verify that an organization adheres to regulatory requirements, industry standards, and internal policies.',
+    examObjective: '5.3 Explain types and purposes of audits and assessments',
+    keywords: ['compliance audit', 'external auditor', 'industry standards', 'verification'],
+    studyNote: 'Audit Types: Compliance (standards), Internal (self-assessment), External (independent), Operational (processes)'
+  },
+  {
+    id: 'gsc-015',
+    domain: 'general-security-concepts',
+    subdomain: 'Security Controls',
+    scenario: 'A company installs security cameras to monitor and record activities in sensitive areas.',
+    question: 'What type of security control do security cameras represent?',
+    options: [
+      'Preventive',
+      'Detective',
+      'Corrective',
+      'Administrative'
+    ],
+    answer: 'B',
+    explanation: 'Security cameras are detective controls because they identify and record security events as they occur, enabling investigation and response.',
+    examObjective: '1.1 Compare and contrast various types of security controls',
+    keywords: ['detective control', 'security cameras', 'monitoring', 'surveillance'],
+    studyNote: 'Control Examples: Preventive (firewalls, locks), Detective (cameras, logs), Corrective (patches, backups), Administrative (policies)'
+  },
+  {
+    id: 'tvm-015',
+    domain: 'threats-vulnerabilities-mitigations',
+    subdomain: 'Application Attacks',
+    scenario: 'A web application allows users to upload profile pictures, but an attacker uploads a malicious script instead of an image.',
+    question: 'Which vulnerability does this exploit?',
+    options: [
+      'SQL Injection',
+      'Cross-Site Scripting (XSS)',
+      'Unrestricted File Upload',
+      'Cross-Site Request Forgery (CSRF)'
+    ],
+    answer: 'C',
+    explanation: 'Unrestricted file upload vulnerabilities occur when applications don\'t properly validate file types, allowing malicious files to be uploaded.',
+    examObjective: '2.3 Explain various types of vulnerabilities',
+    keywords: ['unrestricted file upload', 'malicious file upload', 'input validation', 'web application security'],
+    studyNote: 'Upload Security: File type validation → Size limits → Content scanning → Safe storage locations → Execution prevention'
+  },
+  {
+    id: 'sa-015',
+    domain: 'security-architecture',
+    subdomain: 'Cloud Security',
+    scenario: 'A company wants to ensure their cloud data is protected even if the cloud provider experiences a security breach.',
+    question: 'Which security measure provides the best protection against cloud provider breaches?',
+    options: [
+      'Multi-factor authentication',
+      'Client-side encryption',
+      'Network segmentation',
+      'Access logging'
+    ],
+    answer: 'B',
+    explanation: 'Client-side encryption ensures data is encrypted before being sent to the cloud provider, protecting it even if the provider is compromised.',
+    examObjective: '3.3 Compare and contrast concepts and strategies to protect data',
+    keywords: ['client-side encryption', 'cloud security', 'data protection', 'provider breach'],
+    studyNote: 'Cloud Data Protection: Client-side encryption → Key management → Data classification → Access controls → Monitoring'
+  },
+  {
+    id: 'so-015',
+    domain: 'security-operations',
+    subdomain: 'Vulnerability Management',
+    scenario: 'A vulnerability scanner reports thousands of findings across the organization\'s network.',
+    question: 'Which approach best prioritizes vulnerability remediation efforts?',
+    options: [
+      'Fix all critical vulnerabilities first',
+      'Use risk-based prioritization',
+      'Patch in order of discovery',
+      'Focus on public-facing systems only'
+    ],
+    answer: 'B',
+    explanation: 'Risk-based prioritization considers factors like exploitability, business impact, and asset criticality to determine the most effective remediation order.',
+    examObjective: '4.1 Given a scenario, use the appropriate tool to assess organizational security',
+    keywords: ['risk-based prioritization', 'vulnerability management', 'remediation planning', 'risk assessment'],
+    studyNote: 'Vulnerability Prioritization: Risk assessment → Business impact → Exploitability → Asset value → Available patches'
+  },
+  {
+    id: 'spm-015',
+    domain: 'security-program-management',
+    subdomain: 'Business Continuity',
+    scenario: 'A company tests their backup systems monthly to ensure they can restore operations if needed.',
+    question: 'What type of business continuity activity is being performed?',
+    options: [
+      'Business Impact Analysis',
+      'Risk Assessment', 
+      'Disaster Recovery Testing',
+      'Vulnerability Assessment'
+    ],
+    answer: 'C',
+    explanation: 'Disaster Recovery Testing validates that backup systems and recovery procedures work correctly and can restore operations when needed.',
+    examObjective: '5.3 Explain types and purposes of audits and assessments',
+    keywords: ['disaster recovery testing', 'backup validation', 'business continuity', 'recovery procedures'],
+    studyNote: 'BC Testing Types: Tabletop (discussion), Walkthrough (procedure review), Simulation (partial test), Full interruption (complete test)'
+  },
+  {
+    id: 'gsc-016',
+    domain: 'general-security-concepts',
+    subdomain: 'Authentication',
+    scenario: 'A user\'s password has been compromised, but the attacker still cannot access the account due to additional security requirements.',
+    question: 'Which security mechanism most likely prevented the unauthorized access?',
+    options: [
+      'Password complexity requirements',
+      'Account lockout policies',
+      'Multi-factor authentication',
+      'Password history requirements'
+    ],
+    answer: 'C',
+    explanation: 'Multi-factor authentication requires additional factors beyond passwords, preventing access even when passwords are compromised.',
+    examObjective: '1.2 Summarize fundamental security concepts',
+    keywords: ['multi-factor authentication', 'MFA', 'password compromise', 'additional factors'],
+    studyNote: 'MFA Benefits: Password compromise protection → Stronger authentication → Compliance requirements → User accountability'
+  },
+  {
+    id: 'tvm-016',
+    domain: 'threats-vulnerabilities-mitigations',
+    subdomain: 'Network Attacks',
+    scenario: 'An attacker floods a web server with more requests than it can handle, making it unavailable to legitimate users.',
+    question: 'What type of attack is being described?',
+    options: [
+      'Man-in-the-Middle',
+      'Denial of Service',
+      'Session Hijacking',
+      'ARP Poisoning'
+    ],
+    answer: 'B',
+    explanation: 'Denial of Service (DoS) attacks overwhelm systems with traffic or requests, making services unavailable to legitimate users.',
+    examObjective: '2.4 Given a scenario, analyze indicators of malicious activity',
+    keywords: ['denial of service', 'DoS', 'service unavailability', 'traffic flooding'],
+    studyNote: 'DoS Types: Volume (bandwidth), Protocol (connection exhaustion), Application (resource consumption), Distributed (DDoS)'
+  },
+  {
+    id: 'sa-016',
+    domain: 'security-architecture',
+    subdomain: 'Network Security',
+    scenario: 'A company wants to monitor all network traffic entering and leaving their network perimeter.',
+    question: 'Which security device is best suited for this purpose?',
+    options: [
+      'Router',
+      'Switch',
+      'Firewall',
+      'Network Tap'
+    ],
+    answer: 'D',
+    explanation: 'Network taps provide passive monitoring of all network traffic without impacting network performance or introducing single points of failure.',
+    examObjective: '3.1 Compare and contrast security implications of different architecture models',
+    keywords: ['network tap', 'traffic monitoring', 'passive monitoring', 'network perimeter'],
+    studyNote: 'Traffic Monitoring: Network taps (passive), SPAN ports (switch mirroring), Inline devices (active), Flow monitoring (metadata)'
+  },
+  {
+    id: 'so-016',
+    domain: 'security-operations',
+    subdomain: 'Digital Forensics',
+    scenario: 'A forensics investigator needs to ensure that digital evidence will be admissible in court proceedings.',
+    question: 'Which principle is most critical for maintaining legal admissibility of digital evidence?',
+    options: [
+      'Data compression',
+      'Chain of custody',
+      'File encryption',
+      'Metadata removal'
+    ],
+    answer: 'B',
+    explanation: 'Chain of custody documents who handled evidence, when, and how, ensuring its integrity and admissibility in legal proceedings.',
+    examObjective: '4.5 Explain the key aspects of digital forensics',
+    keywords: ['chain of custody', 'legal admissibility', 'evidence handling', 'digital forensics'],
+    studyNote: 'Evidence Admissibility: Chain of custody → Proper acquisition → Hash verification → Documentation → Expert testimony'
+  },
+  {
+    id: 'spm-016',
+    domain: 'security-program-management',
+    subdomain: 'Risk Management',
+    scenario: 'A company decides to discontinue using a software application that has known security vulnerabilities.',
+    question: 'Which risk response strategy is being implemented?',
+    options: [
+      'Risk acceptance',
+      'Risk mitigation',
+      'Risk transference',
+      'Risk avoidance'
+    ],
+    answer: 'D',
+    explanation: 'Risk avoidance involves eliminating the risk entirely by discontinuing the risky activity or removing the risk source.',
+    examObjective: '5.4 Summarize risk management processes and concepts',
+    keywords: ['risk avoidance', 'discontinuing software', 'vulnerability elimination', 'risk elimination'],
+    studyNote: 'Risk Response Examples: Avoid (discontinue), Accept (live with), Mitigate (controls), Transfer (insurance/outsource)'
+  },
+  {
+    id: 'gsc-017',
+    domain: 'general-security-concepts',
+    subdomain: 'Cryptography',
+    scenario: 'Two parties need to establish a shared secret key over an insecure communication channel.',
+    question: 'Which cryptographic method enables secure key exchange?',
+    options: [
+      'Symmetric encryption',
+      'Digital signatures',
+      'Diffie-Hellman key exchange',
+      'Hash functions'
+    ],
+    answer: 'C',
+    explanation: 'Diffie-Hellman key exchange allows two parties to establish a shared secret key over an insecure channel without transmitting the key itself.',
+    examObjective: '1.4 Explain the importance of using appropriate cryptographic solutions',
+    keywords: ['Diffie-Hellman', 'key exchange', 'shared secret', 'insecure channel'],
+    studyNote: 'Key Exchange Methods: Diffie-Hellman (mathematical), RSA (asymmetric), ECDH (elliptic curve), Pre-shared keys (manual)'
+  },
+  {
+    id: 'tvm-017',
+    domain: 'threats-vulnerabilities-mitigations',
+    subdomain: 'Social Engineering',
+    scenario: 'An attacker calls an employee pretending to be from the help desk and asks for their username and password to "verify account access".',
+    question: 'What social engineering technique is being used?',
+    options: [
+      'Pretexting',
+      'Baiting', 
+      'Tailgating',
+      'Shoulder surfing'
+    ],
+    answer: 'A',
+    explanation: 'Pretexting involves creating a fabricated scenario (pretending to be help desk) to gain trust and extract sensitive information.',
+    examObjective: '2.2 Explain common threat vectors and attack surfaces',
+    keywords: ['pretexting', 'fabricated scenario', 'impersonation', 'information extraction'],
+    studyNote: 'Social Engineering Techniques: Pretexting (fake scenario), Authority (position abuse), Urgency (time pressure), Familiarity (relationship)'
+  },
+  {
+    id: 'sa-017',
+    domain: 'security-architecture',
+    subdomain: 'Identity Management',
+    scenario: 'A company needs to manage user identities and access rights across multiple systems and applications.',
+    question: 'Which identity management concept centralizes authentication and authorization?',
+    options: [
+      'Local accounts',
+      'Shared accounts',
+      'Federated identity',
+      'Guest accounts'
+    ],
+    answer: 'C',
+    explanation: 'Federated identity enables centralized identity management across multiple systems, allowing users to authenticate once and access multiple resources.',
+    examObjective: '3.8 Given a scenario, implement authentication and authorization solutions',
+    keywords: ['federated identity', 'centralized management', 'single sign-on', 'identity federation'],
+    studyNote: 'Identity Models: Local (system-specific), Centralized (directory-based), Federated (trust relationships), Distributed (multiple authorities)'
+  },
+  {
+    id: 'so-017',
+    domain: 'security-operations',
+    subdomain: 'SIEM',
+    scenario: 'A SIEM system needs to normalize log data from various sources to enable effective correlation and analysis.',
+    question: 'What is the primary benefit of log normalization in SIEM systems?',
+    options: [
+      'Reduced storage requirements',
+      'Faster log transmission',
+      'Consistent data format for analysis',
+      'Improved encryption strength'
+    ],
+    answer: 'C',
+    explanation: 'Log normalization converts different log formats into a consistent structure, enabling effective correlation, analysis, and reporting across diverse data sources.',
+    examObjective: '4.3 Explain the importance of proactive threat hunting',
+    keywords: ['log normalization', 'consistent format', 'data correlation', 'SIEM analysis'],
+    studyNote: 'SIEM Data Processing: Collection → Normalization → Correlation → Analysis → Alerting → Reporting'
+  },
+  {
+    id: 'spm-017',
+    domain: 'security-program-management',
+    subdomain: 'Security Awareness',
+    scenario: 'An organization implements ongoing security awareness training to keep employees updated on emerging threats.',
+    question: 'Which approach is most effective for maintaining security awareness?',
+    options: [
+      'Annual training sessions only',
+      'Continuous, regular training updates',
+      'One-time orientation training',
+      'Training only after security incidents'
+    ],
+    answer: 'B',
+    explanation: 'Continuous, regular training keeps security awareness current with evolving threats and reinforces security behaviors over time.',
+    examObjective: '5.1 Summarize elements of effective security governance',
+    keywords: ['continuous training', 'regular updates', 'security awareness', 'ongoing education'],
+    studyNote: 'Training Effectiveness: Regular updates → Interactive content → Real-world scenarios → Performance measurement → Behavioral reinforcement'
+  },
+  {
+    id: 'gsc-018',
+    domain: 'general-security-concepts',
+    subdomain: 'Security Controls',
+    scenario: 'A company implements backup systems that automatically create copies of critical data to ensure business continuity.',
+    question: 'What type of security control do backup systems represent?',
+    options: [
+      'Preventive',
+      'Detective',
+      'Corrective',
+      'Deterrent'
+    ],
+    answer: 'C',
+    explanation: 'Backup systems are corrective controls because they restore operations and data after security incidents or system failures occur.',
+    examObjective: '1.1 Compare and contrast various types of security controls',
+    keywords: ['corrective control', 'backup systems', 'business continuity', 'recovery'],
+    studyNote: 'Control Functions: Corrective controls restore/recover after incidents (backups, patches, incident response)'
+  },
+  {
+    id: 'tvm-018',
+    domain: 'threats-vulnerabilities-mitigations',
+    subdomain: 'Indicators of Compromise',
+    scenario: 'A security analyst notices multiple failed login attempts from various IP addresses targeting the same user account.',
+    question: 'This pattern most likely indicates which type of attack?',
+    options: [
+      'Password spraying',
+      'Brute force attack',
+      'Dictionary attack',
+      'Credential stuffing'
+    ],
+    answer: 'B',
+    explanation: 'Brute force attacks involve multiple failed login attempts against a specific account, often from various sources to avoid detection.',
+    examObjective: '2.4 Given a scenario, analyze indicators of malicious activity',
+    keywords: ['brute force', 'failed login attempts', 'multiple IPs', 'account targeting'],
+    studyNote: 'Login Attack Patterns: Brute force (one account), Password spraying (one password/many accounts), Credential stuffing (known credentials)'
+  },
+  {
+    id: 'sa-018',
+    domain: 'security-architecture',
+    subdomain: 'Cloud Security',
+    scenario: 'A company wants to ensure their cloud infrastructure automatically scales security controls with workload demands.',
+    question: 'Which cloud security principle addresses this requirement?',
+    options: [
+      'Defense in depth',
+      'Least privilege',
+      'Security automation',
+      'Data classification'
+    ],
+    answer: 'C',
+    explanation: 'Security automation enables automatic scaling of security controls and responses based on workload demands and threat conditions in cloud environments.',
+    examObjective: '3.2 Given a scenario, apply security principles to secure enterprise infrastructure',
+    keywords: ['security automation', 'automatic scaling', 'cloud security', 'dynamic controls'],
+    studyNote: 'Cloud Security Principles: Automation → Scalability → Elasticity → Self-healing → Continuous monitoring'
+  },
+  {
+    id: 'so-018',
+    domain: 'security-operations',
+    subdomain: 'Vulnerability Management',
+    scenario: 'A security team discovers a zero-day vulnerability with no available patch from the vendor.',
+    question: 'Which approach best addresses zero-day vulnerabilities?',
+    options: [
+      'Wait for vendor patch release',
+      'Implement compensating controls',
+      'Ignore until exploit is discovered',
+      'Disconnect affected systems immediately'
+    ],
+    answer: 'B',
+    explanation: 'Compensating controls provide alternative protection measures when primary controls (patches) are not available for zero-day vulnerabilities.',
+    examObjective: '4.1 Given a scenario, use the appropriate tool to assess organizational security',
+    keywords: ['zero-day vulnerability', 'compensating controls', 'alternative protection', 'risk mitigation'],
+    studyNote: 'Zero-day Response: Compensating controls → Network segmentation → Enhanced monitoring → Vendor communication → Emergency procedures'
+  },
+  {
+    id: 'spm-018',
+    domain: 'security-program-management',
+    subdomain: 'Risk Management',
+    scenario: 'A company conducts regular assessments to identify potential security risks across their organization.',
+    question: 'Which risk management process involves systematically identifying potential threats and vulnerabilities?',
+    options: [
+      'Risk assessment',
+      'Risk mitigation',
+      'Risk monitoring',
+      'Risk communication'
+    ],
+    answer: 'A',
+    explanation: 'Risk assessment is the systematic process of identifying, analyzing, and evaluating potential risks, threats, and vulnerabilities to organizational assets.',
+    examObjective: '5.4 Summarize risk management processes and concepts',
+    keywords: ['risk assessment', 'threat identification', 'vulnerability analysis', 'systematic evaluation'],
+    studyNote: 'Risk Management Process: Identify → Assess → Analyze → Evaluate → Treat → Monitor → Review'
   }
 ];
 
