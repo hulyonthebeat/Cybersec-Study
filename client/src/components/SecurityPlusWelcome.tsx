@@ -12,7 +12,7 @@ interface SecurityPlusWelcomeProps {
 
 export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) {
   const [selectedDomains, setSelectedDomains] = useState<SecurityDomain[]>([]);
-  const [studyMode, setStudyMode] = useState<'practice' | 'exam' | 'review'>('practice');
+  const [studyMode, setStudyMode] = useState<'practice' | 'review'>('practice');
   const [questionCount, setQuestionCount] = useState(20);
 
   const handleDomainToggle = (domain: SecurityDomain) => {
@@ -29,17 +29,31 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
   };
 
   const handleStartStudy = () => {
+    // For practice/review modes, require domain selection
     if (selectedDomains.length === 0) return;
 
     const config: StudyModeConfig = {
       mode: studyMode,
       domains: selectedDomains,
       questionCount,
-      timeLimit: studyMode === 'exam' ? 90 * 60 * 1000 : undefined, // 90 minutes for exam mode
-      showExplanations: studyMode !== 'exam',
+      timeLimit: undefined,
+      showExplanations: true, // Always show explanations for practice/review
       randomizeQuestions: true
     };
 
+    onStartStudy(config);
+  };
+
+  const handleExamSimulation = () => {
+    const allDomains = Object.keys(securityDomains) as SecurityDomain[];
+    const config: StudyModeConfig = {
+      mode: 'exam',
+      domains: allDomains,
+      questionCount: 90,
+      timeLimit: 90 * 60 * 1000,
+      showExplanations: false,
+      randomizeQuestions: true
+    };
     onStartStudy(config);
   };
 
@@ -89,16 +103,12 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
             </button>
             
             <button
-              onClick={() => setStudyMode('exam')}
-              className={`p-4 rounded-lg border-2 transition-all ${
-                studyMode === 'exam' 
-                  ? 'border-red-500 bg-red-500/20' 
-                  : 'border-gray-600 hover:border-gray-500'
-              }`}
+              onClick={handleExamSimulation}
+              className="p-4 rounded-lg border-2 transition-all border-red-500 bg-red-500/20 hover:bg-red-500/30"
             >
               <Clock className="w-8 h-8 mx-auto mb-2 text-red-400" />
-              <h3 className="font-semibold text-white">Exam Simulation</h3>
-              <p className="text-sm text-gray-400">Timed without explanations</p>
+              <h3 className="font-semibold text-white">Start Exam Simulation</h3>
+              <p className="text-sm text-gray-400">90 questions • 90 minutes • All domains</p>
             </button>
             
             <button
@@ -118,7 +128,7 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
       </Card>
 
       {/* Domain Selection */}
-      <Card className="bg-gray-900/50 border-gray-700">
+        <Card className="bg-gray-900/50 border-gray-700">
         <CardHeader>
           <div className="flex justify-between items-center">
             <CardTitle className="text-white">Security+ Domains</CardTitle>
@@ -187,15 +197,6 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
                   <option value={90}>90 Questions (Full Exam)</option>
                 </select>
               </div>
-              
-              {studyMode === 'exam' && (
-                <div className="bg-yellow-900/20 border border-yellow-600/30 rounded-lg p-3">
-                  <p className="text-yellow-400 text-sm">
-                    <Clock className="w-4 h-4 inline mr-1" />
-                    Exam mode includes 90-minute time limit and no explanations during questions
-                  </p>
-                </div>
-              )}
             </div>
           </CardContent>
         </Card>
@@ -207,7 +208,7 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
           disabled={selectedDomains.length === 0}
           className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 text-lg font-semibold disabled:opacity-50 disabled:cursor-not-allowed"
         >
-          Start {studyMode === 'exam' ? 'Exam Simulation' : studyMode === 'review' ? 'Review Session' : 'Practice Session'}
+          Start {studyMode === 'review' ? 'Review Session' : 'Practice Session'}
         </Button>
         
         {selectedDomains.length === 0 && (
