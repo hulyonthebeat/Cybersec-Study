@@ -1,0 +1,283 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Red Team vs. Blue Team — Security+ Prep Game
+Author: ChatGPT
+Run: python red_vs_blue_security_plus.py
+"""
+
+import random
+import sys
+import os
+from typing import List, Dict
+from dataclasses import dataclass
+
+CLEAR = "cls" if os.name == "nt" else "clear"
+
+def clear():
+    try:
+        os.system(CLEAR)
+    except Exception:
+        pass
+
+BANNER = r"""
+██████╗ ███████╗██████╗     ████████╗███████╗ █████╗ ██████╗ ██╗   ██╗
+██╔══██╗██╔════╝██╔══██╗    ╚══██╔══╝██╔════╝██╔══██╗██╔══██╗╚██╗ ██╔╝
+██████╔╝█████╗  ██████╔╝       ██║   █████╗  ███████║██████╔╝ ╚████╔╝ 
+██╔══██╗██╔══╝  ██╔══██╗       ██║   ██╔══╝  ██╔══██║██╔═══╝   ╚██╔╝  
+██║  ██║███████╗██████╔╝       ██║   ███████╗██║  ██║██║        ██║   
+╚═╝  ╚═╝╚══════╝╚═════╝        ╚═╝   ╚══════╝╚═╝  ╚═╝╚═╝        ╚═╝   
+                   Security+ (SY0-701) Practice — Red vs Blue
+"""
+
+RULES = """
+You are BLUE TEAM. I am RED TEAM.
+
+• I launch one attack per round.
+• You pick the BEST countermeasure (A/B/C/D).
+• +1 point for each blocked attack.
+• -1 point for each successful breach.
+• 3 consecutive blocks = Red Team retreats (win).
+• 3 total breaches = System compromised (lose).
+• You can choose Level 1 (Basic), Level 2 (Intermediate), or Level 3 (Advanced).
+
+Type A, B, C, or D (or 'Q' to quit). Good luck!
+"""
+
+@dataclass
+class Card:
+    level: int
+    prompt: str
+    options: List[str]
+    answer: str  # 'A', 'B', 'C', or 'D'
+    explanation: str
+
+def build_deck() -> List[Card]:
+    deck: List[Card] = []
+
+    # Level 1 — Basics
+    deck.append(Card(
+        level=1,
+        prompt="Phishing email spoofed as your CEO urges you to open a 'quarterly bonus' link.",
+        options=[
+            "Disable SSL/TLS domain-wide",
+            "Run user awareness training and report campaign",
+            "Increase RAID level for mail server",
+            "Implement BGP anycast"
+        ],
+        answer='B',
+        explanation="Security awareness + phishing reporting addresses social engineering."
+    ))
+    deck.append(Card(
+        level=1,
+        prompt="Workstation shows repeated failed logins followed by a successful one outside business hours.",
+        options=[
+            "Implement account lockout and review audit logs",
+            "Replace HDD with SSD",
+            "Disable Wi-Fi on the router",
+            "Turn off DNSSEC"
+        ],
+        answer='A',
+        explanation="Account lockout policies and audit log review mitigate brute force and detect compromise."
+    ))
+    deck.append(Card(
+        level=1,
+        prompt="Public-facing web app vulnerable to SQL injection.",
+        options=[
+            "Apply WAF rules and parameterized queries",
+            "Enable FTP access for admins",
+            "Use MD5 to hash HTML pages",
+            "Disable HTTPS for performance"
+        ],
+        answer='A',
+        explanation="WAF + parameterized queries directly mitigate SQL injection."
+    ))
+
+    # Level 2 — Intermediate
+    deck.append(Card(
+        level=2,
+        prompt="Suspicious ARP traffic; users complain of intermittent TLS certificate warnings.",
+        options=[
+            "Enable port security and dynamic ARP inspection (DAI) on switches",
+            "Disable TLS 1.2",
+            "Move all clients to a guest VLAN",
+            "Use RAID-10 on core switch"
+        ],
+        answer='A',
+        explanation="DAI + port security mitigate ARP spoofing/poisoning, a MITM precursor."
+    ))
+    deck.append(Card(
+        level=2,
+        prompt="Ransomware detected encrypting file shares.",
+        options=[
+            "Isolate host, disable SMB, restore from offline backups",
+            "Rotate SSL certificates",
+            "Deploy GRE tunnels",
+            "Upgrade to Wi-Fi 6E"
+        ],
+        answer='A',
+        explanation="Containment + disabling SMB + restoring from offline backups is correct IR flow."
+    ))
+    deck.append(Card(
+        level=2,
+        prompt="Developer checked API key into a public Git repo.",
+        options=[
+            "Revoke/rotate the key, implement secret scanning & pre-commit hooks",
+            "Enable Telnet access for quick fixes",
+            "Compress the repo",
+            "Switch to MD5 for faster hashing"
+        ],
+        answer='A',
+        explanation="Key rotation + secret scanning and hooks prevent recurrence."
+    ))
+
+    # Level 3 — Advanced
+    deck.append(Card(
+        level=3,
+        prompt="Users receive 'certificate not trusted' errors for your internal portal after a CA change.",
+        options=[
+            "Update trust store and ensure full cert chain is presented",
+            "Disable OCSP",
+            "Switch site to HTTP only",
+            "Shorten DHCP lease time"
+        ],
+        answer='A',
+        explanation="Trust errors stem from missing/unknown intermediates or roots."
+    ))
+    deck.append(Card(
+        level=3,
+        prompt="You must securely exchange symmetric keys with remote partners.",
+        options=[
+            "Use RSA/ECC to exchange the key; then use AES for bulk data",
+            "Use Base64 to obfuscate the key",
+            "Store the key in DNS TXT records",
+            "Transmit the key over HTTP with Gzip"
+        ],
+        answer='A',
+        explanation="Asymmetric crypto for key exchange, symmetric for data."
+    ))
+    deck.append(Card(
+        level=3,
+        prompt="A software update file was modified in transit. You need integrity verification.",
+        options=[
+            "Distribute a SHA-256 hash/signature and verify before install",
+            "Use gzip compression",
+            "Rely on CDN caching",
+            "Use longer file names"
+        ],
+        answer='A',
+        explanation="Hash/signature verification ensures integrity."
+    ))
+    deck.append(Card(
+        level=3,
+        prompt="Mutual authentication required between client and server.",
+        options=[
+            "Implement mTLS with client certs and a private PKI",
+            "Use HTTP Basic Auth over HTTP",
+            "Rely on IP whitelisting",
+            "Use WEP for link security"
+        ],
+        answer='A',
+        explanation="mTLS with client certs provides mutual authentication."
+    ))
+    deck.append(Card(
+        level=3,
+        prompt="Rogue Wi-Fi AP mimicking your SSID detected.",
+        options=[
+            "Enable 802.1X/EAP-TLS and use WIPS for rogue AP detection",
+            "Switch to WPA2-PSK",
+            "Lower transmit power",
+            "Replace switches with hubs"
+        ],
+        answer='A',
+        explanation="Enterprise 802.1X with certs + WIPS detects rogue APs."
+    ))
+
+    return deck
+
+def choose_level() -> int:
+    while True:
+        print("Choose difficulty:")
+        print("[1] Level 1 — Basic")
+        print("[2] Level 2 — Intermediate")
+        print("[3] Level 3 — Advanced")
+        choice = input("> ").strip()
+        if choice in ("1", "2", "3"):
+            return int(choice)
+        if choice.lower() in ("q", "quit", "exit"):
+            sys.exit(0)
+        clear()
+        print("Invalid choice.")
+
+def play():
+    deck = build_deck()
+    score = 0
+    streak = 0
+    breaches = 0
+
+    clear()
+    print(BANNER)
+    print(RULES)
+    level = choose_level()
+    level_cards = [c for c in deck if c.level <= level]
+    random.shuffle(level_cards)
+
+    round_num = 1
+    while True:
+        if streak >= 3:
+            print("\n🔥 BLUE TEAM WIN — Red Team retreats!")
+            break
+        if breaches >= 3:
+            print("\n💀 SYSTEM COMPROMISED — Red Team wins!")
+            break
+
+        if not level_cards:
+            level_cards = [c for c in deck if c.level <= level]
+            random.shuffle(level_cards)
+
+        card = level_cards.pop()
+        print(f"\n=== Round {round_num} ===")
+        print(f"Attack: {card.prompt}\n")
+        letters = ['A','B','C','D']
+        for i, opt in enumerate(card.options):
+            print(f"  {letters[i]}) {opt}")
+
+        while True:
+            ans = input("\nYour move (A/B/C/D or Q): ").strip().upper()
+            if ans in ('A','B','C','D'):
+                break
+            if ans in ('Q','QUIT','EXIT'):
+                print("\nExiting game.")
+                return
+            print("Enter A, B, C, D, or Q.")
+
+        if ans == card.answer:
+            score += 1
+            streak += 1
+            print("\n✅ BLOCKED! +1 point")
+        else:
+            score -= 1
+            streak = 0
+            breaches += 1
+            print("\n❌ BREACH! -1 point")
+
+        print(f"Explanation: {card.explanation}")
+        print(f"Score: {score} | Streak: {streak} | Breaches: {breaches}/3")
+
+        round_num += 1
+        if input("\nPress Enter for next round or Q to quit: ").strip().lower() in ("q","quit","exit"):
+            print("\nGame over. Thanks for playing!")
+            break
+
+def main():
+    clear()
+    print(BANNER)
+    print(RULES)
+    input("Press Enter to start...")
+    play()
+
+if __name__ == "__main__":
+    try:
+        main()
+    except KeyboardInterrupt:
+        print("\n\nInterrupted. See you next time, Blue Team!")
