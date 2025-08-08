@@ -22,6 +22,8 @@ export function useSecurityPlusStudy() {
   const [userProgress, setUserProgress] = useState<UserProgress>(initialProgress);
   const [currentQuestions, setCurrentQuestions] = useState<Question[]>([]);
   const [sessionStartTime, setSessionStartTime] = useState<Date | null>(null);
+  const [generatedQuestions, setGeneratedQuestions] = useState<Question[]>([]);
+  const [isGeneratingQuestions, setIsGeneratingQuestions] = useState(false);
 
   // Load progress from localStorage on mount
   useEffect(() => {
@@ -55,10 +57,67 @@ export function useSecurityPlusStudy() {
     return shuffled;
   }, []);
 
-  const filterQuestions = useCallback((config: StudyModeConfig): Question[] => {
-    let filtered = securityPlusQuestions.filter(q => 
+  // Generate new questions using AI when existing ones are exhausted
+  const generateQuestions = useCallback(async (domains: SecurityDomain[], count: number): Promise<Question[]> => {
+    setIsGeneratingQuestions(true);
+    try {
+      const allExistingQuestions = [...securityPlusQuestions, ...generatedQuestions];
+      const existingQuestionIds = allExistingQuestions.map(q => q.id);
+      
+      const newQuestions: Question[] = [];
+      
+      // Generate questions for each domain proportionally
+      for (const domain of domains) {
+        const questionsPerDomain = Math.ceil(count / domains.length);
+        
+        const response = await fetch('/api/generate-questions', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            domain,
+            existingQuestionIds,
+            count: questionsPerDomain
+          })
+        });
+        
+        if (!response.ok) {
+          throw new Error(`Failed to generate questions for ${domain}`);
+        }
+        
+        const data = await response.json();
+        newQuestions.push(...data.questions);
+      }
+      
+      // Store generated questions for future use
+      setGeneratedQuestions(prev => [...prev, ...newQuestions]);
+      
+      return newQuestions;
+    } catch (error) {
+      console.error('Error generating questions:', error);
+      throw error;
+    } finally {
+      setIsGeneratingQuestions(false);
+    }
+  }, [generatedQuestions]);
+
+  const filterQuestions = useCallback(async (config: StudyModeConfig): Promise<Question[]> => {
+    // Combine static and generated questions
+    const allQuestions = [...securityPlusQuestions, ...generatedQuestions];
+    let filtered = allQuestions.filter(q => 
       config.domains.includes(q.domain)
     );
+
+    // If we don't have enough questions, generate more
+    if (filtered.length < config.questionCount) {
+      try {
+        const needed = config.questionCount - filtered.length;
+        const newQuestions = await generateQuestions(config.domains, needed);
+        filtered = [...filtered, ...newQuestions];
+      } catch (error) {
+        console.error('Failed to generate questions:', error);
+        // Continue with existing questions if generation fails
+      }
+    }
 
     // Always randomize questions for exam-like experience
     filtered = shuffleArray(filtered);
@@ -78,38 +137,32 @@ export function useSecurityPlusStudy() {
       };
     });
 
-    // Ensure we have enough questions, if not, repeat some questions to reach the desired count
-    if (filtered.length < config.questionCount) {
-      // Repeat questions if we don't have enough
-      const needed = config.questionCount - filtered.length;
-      const additional = [];
-      for (let i = 0; i < needed; i++) {
-        additional.push(filtered[i % filtered.length]);
-      }
-      filtered = [...filtered, ...additional];
-    }
-    
     return filtered.slice(0, config.questionCount);
-  }, [shuffleArray]);
+  }, [shuffleArray, generatedQuestions, generateQuestions]);
 
-  const startStudySession = useCallback((config: StudyModeConfig) => {
-    const questions = filterQuestions(config);
-    const session: StudySession = {
-      selectedDomains: config.domains,
-      questionCount: Math.min(config.questionCount, questions.length),
-      currentQuestion: 0,
-      score: 0,
-      correctAnswers: 0,
-      timeStarted: new Date(),
-      timeLimit: config.timeLimit,
-      isActive: true,
-      showExplanations: config.showExplanations,
-      answeredQuestions: []
-    };
+  const startStudySession = useCallback(async (config: StudyModeConfig) => {
+    try {
+      const questions = await filterQuestions(config);
+      const session: StudySession = {
+        selectedDomains: config.domains,
+        questionCount: Math.min(config.questionCount, questions.length),
+        currentQuestion: 0,
+        score: 0,
+        correctAnswers: 0,
+        timeStarted: new Date(),
+        timeLimit: config.timeLimit,
+        isActive: true,
+        showExplanations: config.showExplanations,
+        answeredQuestions: []
+      };
 
-    setStudySession(session);
-    setCurrentQuestions(questions);
-    setSessionStartTime(new Date());
+      setStudySession(session);
+      setCurrentQuestions(questions);
+      setSessionStartTime(new Date());
+    } catch (error) {
+      console.error('Failed to start study session:', error);
+      throw error;
+    }
   }, [filterQuestions]);
 
   const submitAnswer = useCallback((selectedAnswer: 'A' | 'B' | 'C' | 'D') => {
@@ -255,6 +308,8 @@ export function useSecurityPlusStudy() {
     submitAnswer,
     nextQuestion,
     endSession,
-    resetProgress
+    resetProgress,
+    isGeneratingQuestions,
+    generatedQuestions
   };
 }

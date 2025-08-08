@@ -21,13 +21,24 @@ export default function SecurityPlusStudy() {
     startStudySession,
     submitAnswer,
     nextQuestion,
-    endSession
+    endSession,
+    isGeneratingQuestions
   } = useSecurityPlusStudy();
 
-  const handleStartStudy = (config: StudyModeConfig) => {
-    startStudySession(config);
-    setCurrentScreen('study');
-    setShowExplanation(false);
+  const [isStartingSession, setIsStartingSession] = useState(false);
+
+  const handleStartStudy = async (config: StudyModeConfig) => {
+    setIsStartingSession(true);
+    try {
+      await startStudySession(config);
+      setCurrentScreen('study');
+      setShowExplanation(false);
+    } catch (error) {
+      console.error('Failed to start study session:', error);
+      // Could add error handling UI here
+    } finally {
+      setIsStartingSession(false);
+    }
   };
 
   const handleAnswer = (answer: 'A' | 'B' | 'C' | 'D') => {
@@ -150,7 +161,11 @@ export default function SecurityPlusStudy() {
       {/* Main Content */}
       <main className="container mx-auto px-4 py-8">
         {currentScreen === 'welcome' && (
-          <SecurityPlusWelcome onStartStudy={handleStartStudy} />
+          <SecurityPlusWelcome 
+            onStartStudy={handleStartStudy} 
+            isStartingSession={isStartingSession}
+            isGeneratingQuestions={isGeneratingQuestions}
+          />
         )}
 
         {currentScreen === 'study' && studySession && currentQuestion && (

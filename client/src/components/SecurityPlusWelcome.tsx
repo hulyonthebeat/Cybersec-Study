@@ -7,10 +7,12 @@ import { securityDomains } from '../data/securityPlusQuestions';
 import { BookOpen, Target, Clock, Trophy } from 'lucide-react';
 
 interface SecurityPlusWelcomeProps {
-  onStartStudy: (config: StudyModeConfig) => void;
+  onStartStudy: (config: StudyModeConfig) => Promise<void>;
+  isStartingSession?: boolean;
+  isGeneratingQuestions?: boolean;
 }
 
-export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) {
+export function SecurityPlusWelcome({ onStartStudy, isStartingSession = false, isGeneratingQuestions = false }: SecurityPlusWelcomeProps) {
   const [selectedDomains, setSelectedDomains] = useState<SecurityDomain[]>([]);
   const [studyMode, setStudyMode] = useState<'practice' | 'exam'>('practice');
   const [questionCount, setQuestionCount] = useState(20);
@@ -29,7 +31,7 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
     setSelectedDomains(allDomains);
   };
 
-  const handleStartStudy = () => {
+  const handleStartStudy = async () => {
     // For practice/review modes, require domain selection
     if (selectedDomains.length === 0) return;
 
@@ -42,7 +44,7 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
       randomizeQuestions: true
     };
 
-    onStartStudy(config);
+    await onStartStudy(config);
   };
 
   const handleExamSimulation = () => {
@@ -50,7 +52,7 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
     setShowExamConfirmation(true);
   };
 
-  const startExamSimulation = () => {
+  const startExamSimulation = async () => {
     const allDomains = Object.keys(securityDomains) as SecurityDomain[];
     const config: StudyModeConfig = {
       mode: 'exam',
@@ -60,7 +62,7 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
       showExplanations: false,
       randomizeQuestions: true
     };
-    onStartStudy(config);
+    await onStartStudy(config);
   };
 
   const cancelExamSimulation = () => {
@@ -194,10 +196,10 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
       <div className="text-center">
         <Button
           onClick={handleStartStudy}
-          disabled={selectedDomains.length === 0}
+          disabled={selectedDomains.length === 0 || isStartingSession || isGeneratingQuestions}
           className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 text-lg font-semibold disabled:opacity-50 disabled:cursor-not-allowed"
         >
-          Start Practice Session
+          {isStartingSession || isGeneratingQuestions ? 'Preparing Questions...' : 'Start Practice Session'}
         </Button>
         
         {selectedDomains.length === 0 && (
@@ -227,9 +229,10 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
                 </Button>
                 <Button
                   onClick={startExamSimulation}
-                  className="bg-red-600 hover:bg-red-700 text-white"
+                  disabled={isStartingSession || isGeneratingQuestions}
+                  className="bg-red-600 hover:bg-red-700 text-white disabled:opacity-50"
                 >
-                  Start Exam
+                  {isStartingSession || isGeneratingQuestions ? 'Preparing...' : 'Start Exam'}
                 </Button>
               </div>
             </div>

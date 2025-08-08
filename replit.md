@@ -4,6 +4,7 @@ This is a comprehensive Security+ SY0-701 exam preparation application that cove
 
 ## Recent Updates (August 2025)
 - **Expanded 120-Question Exam Bank**: Enhanced from 90 to 120 questions with unique, non-repetitive content covering advanced Security+ topics
+- **AI-Powered Question Generation**: Automatic generation of unlimited unique Security+ questions using OpenAI when existing questions are exhausted
 - **Enhanced Randomization**: Implemented crypto-based randomization for truly random question and answer option shuffling
 - **Streamlined Study Modes**: Removed "Review" mode, focusing on Practice (with explanations) and Exam Simulation (timed, no explanations)
 - **Exam Confirmation Dialog**: Added confirmation modal before starting exam simulation with clear expectations
@@ -30,7 +31,8 @@ Preferred communication style: Simple, everyday language.
 - **Component-Level State**: Individual component state for UI interactions and form handling
 
 ## Study Application Architecture
-- **Comprehensive Question Bank**: 90 realistic questions covering all 5 Security+ domains at exam-appropriate difficulty
+- **Comprehensive Question Bank**: 120 realistic questions covering all 5 Security+ domains at exam-appropriate difficulty
+- **AI Question Generation**: Automatic creation of unlimited additional questions using OpenAI when the base question pool is exhausted
 - **Dual Study Mode System**: Practice mode (with explanations, domain selection, custom question counts) and Exam Simulation (90 questions, 90 minutes, all domains)
 - **Domain Selection**: Users can select specific domains for practice sessions from General Security, Threats/Vulnerabilities, Security Architecture, Operations, and Program Management
 - **Flexible Question Counts**: Practice sessions support 10, 20, 30, 50, or 90 questions with exact count delivery
