@@ -14,7 +14,9 @@ const initialProgress: UserProgress = {
   strongAreas: [],
   totalQuestionsAnswered: 0,
   overallAccuracy: 0,
-  studyTime: 0
+  studyTime: 0,
+  usedQuestionIds: new Set<string>(),
+  sessionHistory: []
 };
 
 export function useSecurityPlusStudy() {
@@ -29,13 +31,29 @@ export function useSecurityPlusStudy() {
   useEffect(() => {
     const savedProgress = localStorage.getItem('securityplus-progress');
     if (savedProgress) {
-      setUserProgress(JSON.parse(savedProgress));
+      const parsed = JSON.parse(savedProgress);
+      // Convert usedQuestionIds array back to Set if it exists
+      if (parsed.usedQuestionIds && Array.isArray(parsed.usedQuestionIds)) {
+        parsed.usedQuestionIds = new Set(parsed.usedQuestionIds);
+      } else if (!parsed.usedQuestionIds) {
+        parsed.usedQuestionIds = new Set<string>();
+      }
+      // Ensure sessionHistory exists
+      if (!parsed.sessionHistory) {
+        parsed.sessionHistory = [];
+      }
+      setUserProgress(parsed);
     }
   }, []);
 
   // Save progress to localStorage whenever it changes
   useEffect(() => {
-    localStorage.setItem('securityplus-progress', JSON.stringify(userProgress));
+    const progressToSave = {
+      ...userProgress,
+      // Convert Set to array for JSON serialization
+      usedQuestionIds: userProgress.usedQuestionIds ? Array.from(userProgress.usedQuestionIds) : []
+    };
+    localStorage.setItem('securityplus-progress', JSON.stringify(progressToSave));
   }, [userProgress]);
 
   const shuffleArray = useCallback(<T,>(array: T[]): T[] => {
@@ -103,27 +121,42 @@ export function useSecurityPlusStudy() {
   const filterQuestions = useCallback(async (config: StudyModeConfig): Promise<Question[]> => {
     // Combine static and generated questions
     const allQuestions = [...securityPlusQuestions, ...generatedQuestions];
-    let filtered = allQuestions.filter(q => 
-      config.domains.includes(q.domain)
+    
+    // Filter by domains and exclude ALL previously used questions
+    let availableQuestions = allQuestions.filter(q => 
+      config.domains.includes(q.domain) && !userProgress.usedQuestionIds.has(q.id)
     );
 
-    // If we don't have enough questions, generate more
-    if (filtered.length < config.questionCount) {
+    // If we don't have enough unused questions, generate entirely new ones
+    if (availableQuestions.length < config.questionCount) {
       try {
-        const needed = config.questionCount - filtered.length;
+        const needed = config.questionCount - availableQuestions.length;
+        console.log(`Need ${needed} new questions. Generating...`);
+        
+        // Pass ALL existing question IDs (used + unused) to ensure complete uniqueness
+        const allExistingIds = [...securityPlusQuestions, ...generatedQuestions].map(q => q.id);
         const newQuestions = await generateQuestions(config.domains, needed);
-        filtered = [...filtered, ...newQuestions];
+        
+        // Verify new questions don't duplicate existing ones
+        const verifiedNewQuestions = newQuestions.filter(q => 
+          !allExistingIds.includes(q.id) && !userProgress.usedQuestionIds.has(q.id)
+        );
+        
+        availableQuestions = [...availableQuestions, ...verifiedNewQuestions];
       } catch (error) {
         console.error('Failed to generate questions:', error);
-        // Continue with existing questions if generation fails
+        // If generation fails and we have some unused questions, use what we have
+        if (availableQuestions.length === 0) {
+          throw new Error('No questions available and generation failed');
+        }
       }
     }
 
     // Always randomize questions for exam-like experience
-    filtered = shuffleArray(filtered);
+    availableQuestions = shuffleArray(availableQuestions);
     
     // Also shuffle the answer options for each question to prevent pattern memorization
-    filtered = filtered.map(question => {
+    const shuffledQuestions = availableQuestions.map(question => {
       const originalCorrectIndex = ['A', 'B', 'C', 'D'].indexOf(question.answer);
       const correctOption = question.options[originalCorrectIndex];
       const shuffledOptions = shuffleArray(question.options);
@@ -137,8 +170,31 @@ export function useSecurityPlusStudy() {
       };
     });
 
-    return filtered.slice(0, config.questionCount);
-  }, [shuffleArray, generatedQuestions, generateQuestions]);
+    // Return exactly the number of questions requested
+    const selectedQuestions = shuffledQuestions.slice(0, config.questionCount);
+    
+    // Mark these questions as used immediately to prevent reuse
+    const sessionId = Date.now().toString();
+    const questionIds = selectedQuestions.map(q => q.id);
+    
+    setUserProgress(prev => {
+      const newUsedIds = new Set(prev.usedQuestionIds);
+      questionIds.forEach(id => newUsedIds.add(id));
+      
+      return {
+        ...prev,
+        usedQuestionIds: newUsedIds,
+        sessionHistory: [...prev.sessionHistory, {
+          sessionId,
+          timestamp: new Date(),
+          questionIds,
+          score: 0 // Will be updated when session completes
+        }]
+      };
+    });
+
+    return selectedQuestions;
+  }, [shuffleArray, generatedQuestions, generateQuestions, userProgress.usedQuestionIds]);
 
   const startStudySession = useCallback(async (config: StudyModeConfig) => {
     try {
@@ -260,11 +316,14 @@ export function useSecurityPlusStudy() {
       recommendations: generateRecommendations(domainBreakdown, percentage)
     };
 
-    // Update study time in progress
+    // Update study time and session history with final score
     setUserProgress(prev => ({
       ...prev,
       studyTime: prev.studyTime + totalTime,
-      lastStudyDate: new Date()
+      lastStudyDate: new Date(),
+      sessionHistory: prev.sessionHistory.map(session => 
+        session.sessionId === result.sessionId ? { ...session, score: percentage } : session
+      )
     }));
 
     setStudySession(null);
@@ -299,6 +358,40 @@ export function useSecurityPlusStudy() {
     localStorage.removeItem('securityplus-progress');
   }, []);
 
+  // Get session statistics
+  const getSessionStats = useCallback(() => {
+    const totalAvailableQuestions = securityPlusQuestions.length + generatedQuestions.length;
+    const usedQuestionsCount = userProgress.usedQuestionIds.size;
+    const remainingQuestions = totalAvailableQuestions - usedQuestionsCount;
+    
+    return {
+      totalSessions: userProgress.sessionHistory.length,
+      totalQuestionsUsed: usedQuestionsCount,
+      totalQuestionsAvailable: totalAvailableQuestions,
+      remainingQuestions,
+      canGenerateMore: true, // AI generation means unlimited questions
+      lastSessionDate: userProgress.lastStudyDate,
+      averageScore: userProgress.sessionHistory.length > 0 
+        ? userProgress.sessionHistory.reduce((sum, session) => sum + session.score, 0) / userProgress.sessionHistory.length 
+        : 0
+    };
+  }, [userProgress, generatedQuestions]);
+
+  // Check if we need to generate questions for a specific config
+  const checkQuestionAvailability = useCallback((config: StudyModeConfig) => {
+    const allQuestions = [...securityPlusQuestions, ...generatedQuestions];
+    const availableQuestions = allQuestions.filter(q => 
+      config.domains.includes(q.domain) && !userProgress.usedQuestionIds.has(q.id)
+    );
+    
+    return {
+      available: availableQuestions.length,
+      needed: config.questionCount,
+      willNeedGeneration: availableQuestions.length < config.questionCount,
+      questionsToGenerate: Math.max(0, config.questionCount - availableQuestions.length)
+    };
+  }, [userProgress.usedQuestionIds, generatedQuestions]);
+
   return {
     studySession,
     userProgress,
@@ -310,6 +403,8 @@ export function useSecurityPlusStudy() {
     endSession,
     resetProgress,
     isGeneratingQuestions,
-    generatedQuestions
+    generatedQuestions,
+    getSessionStats,
+    checkQuestionAvailability
   };
 }

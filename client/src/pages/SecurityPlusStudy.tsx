@@ -22,7 +22,9 @@ export default function SecurityPlusStudy() {
     submitAnswer,
     nextQuestion,
     endSession,
-    isGeneratingQuestions
+    isGeneratingQuestions,
+    getSessionStats,
+    resetProgress
   } = useSecurityPlusStudy();
 
   const [isStartingSession, setIsStartingSession] = useState(false);
@@ -165,6 +167,8 @@ export default function SecurityPlusStudy() {
             onStartStudy={handleStartStudy} 
             isStartingSession={isStartingSession}
             isGeneratingQuestions={isGeneratingQuestions}
+            sessionStats={getSessionStats()}
+            onResetProgress={resetProgress}
           />
         )}
 

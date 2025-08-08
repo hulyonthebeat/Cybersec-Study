@@ -46,6 +46,13 @@ export interface UserProgress {
   overallAccuracy: number;
   studyTime: number;
   lastStudyDate?: Date;
+  usedQuestionIds: Set<string>; // Track all questions ever used across all sessions
+  sessionHistory: Array<{
+    sessionId: string;
+    timestamp: Date;
+    questionIds: string[];
+    score: number;
+  }>;
 }
 
 export interface StudyModeConfig {

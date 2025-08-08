@@ -4,15 +4,33 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { SecurityDomain, StudyModeConfig } from '../types/securityPlus';
 import { securityDomains } from '../data/securityPlusQuestions';
-import { BookOpen, Target, Clock, Trophy } from 'lucide-react';
+import { BookOpen, Target, Clock, Trophy, BarChart3, RefreshCw } from 'lucide-react';
+
+interface SessionStats {
+  totalSessions: number;
+  totalQuestionsUsed: number;
+  totalQuestionsAvailable: number;
+  remainingQuestions: number;
+  canGenerateMore: boolean;
+  lastSessionDate?: Date;
+  averageScore: number;
+}
 
 interface SecurityPlusWelcomeProps {
   onStartStudy: (config: StudyModeConfig) => Promise<void>;
   isStartingSession?: boolean;
   isGeneratingQuestions?: boolean;
+  sessionStats?: SessionStats;
+  onResetProgress?: () => void;
 }
 
-export function SecurityPlusWelcome({ onStartStudy, isStartingSession = false, isGeneratingQuestions = false }: SecurityPlusWelcomeProps) {
+export function SecurityPlusWelcome({ 
+  onStartStudy, 
+  isStartingSession = false, 
+  isGeneratingQuestions = false, 
+  sessionStats, 
+  onResetProgress 
+}: SecurityPlusWelcomeProps) {
   const [selectedDomains, setSelectedDomains] = useState<SecurityDomain[]>([]);
   const [studyMode, setStudyMode] = useState<'practice' | 'exam'>('practice');
   const [questionCount, setQuestionCount] = useState(20);
@@ -72,7 +90,64 @@ export function SecurityPlusWelcome({ onStartStudy, isStartingSession = false, i
 
   return (
     <div className="max-w-6xl mx-auto space-y-8">
+      {/* Session Statistics */}
+      {sessionStats && sessionStats.totalSessions > 0 && (
+        <Card className="bg-gray-800/50 border-gray-700">
+          <CardHeader>
+            <div className="flex justify-between items-center">
+              <CardTitle className="text-white flex items-center gap-2">
+                <BarChart3 className="w-5 h-5" />
+                Your Progress
+              </CardTitle>
+              {onResetProgress && (
+                <Button
+                  onClick={onResetProgress}
+                  variant="outline"
+                  size="sm"
+                  className="border-red-600 text-red-400 hover:bg-red-600/20"
+                >
+                  <RefreshCw className="w-4 h-4 mr-2" />
+                  Reset Progress
+                </Button>
+              )}
+            </div>
+          </CardHeader>
+          <CardContent>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div className="text-center">
+                <p className="text-3xl font-bold text-green-400">{sessionStats.totalSessions}</p>
+                <p className="text-sm text-gray-400">Study Sessions</p>
+              </div>
+              
+              <div className="text-center">
+                <p className="text-3xl font-bold text-blue-400">{sessionStats.totalQuestionsUsed}</p>
+                <p className="text-sm text-gray-400">Questions Completed</p>
+              </div>
+              
+              <div className="text-center">
+                <p className="text-3xl font-bold text-yellow-400">
+                  {sessionStats.averageScore > 0 ? `${sessionStats.averageScore.toFixed(1)}%` : 'N/A'}
+                </p>
+                <p className="text-sm text-gray-400">Average Score</p>
+              </div>
+            </div>
+          </CardContent>
+        </Card>
+      )}
 
+      {/* Unique Questions Info */}
+      <div className="bg-green-900/20 border border-green-700 rounded-lg p-4">
+        <div className="flex items-start gap-3">
+          <RefreshCw className="w-5 h-5 text-green-400 mt-0.5 flex-shrink-0" />
+          <div>
+            <h3 className="text-green-300 font-semibold">Always Fresh Content</h3>
+            <p className="text-green-200/80 text-sm mt-1">
+              Every study session uses completely unique questions. Our AI generates unlimited new questions 
+              when needed, ensuring you never see the same question twice across any session.
+            </p>
+          </div>
+        </div>
+      </div>
 
       {/* Study Mode Selection */}
       <Card className="bg-gray-900/50 border-gray-700">
