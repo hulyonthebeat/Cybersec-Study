@@ -205,18 +205,42 @@ export function SecurityPlusQuestionCard({
         </CardContent>
       </Card>
 
-      {/* Explanation */}
-      {hasSubmitted && showExplanation && (
+      {/* Explanation - Always show after submission */}
+      {hasSubmitted && (
         <Card className="bg-gray-900/50 border-gray-700">
           <CardHeader>
             <div className="flex items-center gap-2">
-              <BookOpen className="w-5 h-5 text-blue-400" />
-              <span className="font-semibold text-blue-400">Explanation</span>
+              {selectedAnswer === question.answer ? (
+                <CheckCircle className="w-5 h-5 text-green-400" />
+              ) : (
+                <XCircle className="w-5 h-5 text-red-400" />
+              )}
+              <span className={`font-semibold ${selectedAnswer === question.answer ? 'text-green-400' : 'text-red-400'}`}>
+                {selectedAnswer === question.answer ? 'Correct!' : 'Incorrect'}
+              </span>
             </div>
           </CardHeader>
           <CardContent>
             <div className="space-y-4">
-              <p className="text-gray-300 leading-relaxed">{question.explanation}</p>
+              {/* Result Summary */}
+              <div className={`p-4 rounded-lg border-l-4 ${
+                selectedAnswer === question.answer 
+                  ? 'bg-green-900/20 border-green-500' 
+                  : 'bg-red-900/20 border-red-500'
+              }`}>
+                <p className={`font-medium ${selectedAnswer === question.answer ? 'text-green-400' : 'text-red-400'}`}>
+                  {selectedAnswer === question.answer 
+                    ? `You selected "${selectedAnswer ? question.options[['A', 'B', 'C', 'D'].indexOf(selectedAnswer)] : 'N/A'}" - This is correct!`
+                    : `You selected "${selectedAnswer ? question.options[['A', 'B', 'C', 'D'].indexOf(selectedAnswer)] : 'N/A'}" - The correct answer is "${question.options[['A', 'B', 'C', 'D'].indexOf(question.answer)]}"`
+                  }
+                </p>
+              </div>
+
+              {/* Detailed Explanation */}
+              <div>
+                <h4 className="font-semibold text-blue-400 mb-2">Why this is the correct answer:</h4>
+                <p className="text-gray-300 leading-relaxed">{question.explanation}</p>
+              </div>
               
               {question.studyNote && (
                 <div className="bg-blue-900/20 border-l-4 border-blue-500 p-4 rounded-r-lg">
