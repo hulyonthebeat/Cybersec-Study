@@ -12,7 +12,7 @@ interface SecurityPlusWelcomeProps {
 
 export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) {
   const [selectedDomains, setSelectedDomains] = useState<SecurityDomain[]>([]);
-  const [studyMode, setStudyMode] = useState<'practice'>('practice');
+  const [studyMode, setStudyMode] = useState<'practice' | 'exam'>('practice');
   const [questionCount, setQuestionCount] = useState(20);
   const [showExamConfirmation, setShowExamConfirmation] = useState(false);
 
@@ -46,6 +46,7 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
   };
 
   const handleExamSimulation = () => {
+    setStudyMode('exam');
     setShowExamConfirmation(true);
   };
 
@@ -60,6 +61,11 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
       randomizeQuestions: true
     };
     onStartStudy(config);
+  };
+
+  const cancelExamSimulation = () => {
+    setStudyMode('practice');
+    setShowExamConfirmation(false);
   };
 
   return (
@@ -109,7 +115,11 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
             
             <button
               onClick={handleExamSimulation}
-              className="p-4 rounded-lg border-2 transition-all border-red-500 bg-red-500/20 hover:bg-red-500/30"
+              className={`p-4 rounded-lg border-2 transition-all ${
+                studyMode === 'exam' 
+                  ? 'border-red-500 bg-red-500/20' 
+                  : 'border-gray-600 hover:border-gray-500'
+              }`}
             >
               <Clock className="w-8 h-8 mx-auto mb-2 text-red-400" />
               <h3 className="font-semibold text-white">Exam Simulation</h3>
@@ -227,7 +237,7 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
               </p>
               <div className="flex gap-3 justify-center">
                 <Button
-                  onClick={() => setShowExamConfirmation(false)}
+                  onClick={cancelExamSimulation}
                   variant="outline"
                   className="border-gray-600 text-gray-300 hover:bg-gray-700"
                 >
