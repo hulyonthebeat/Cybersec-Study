@@ -3,11 +3,13 @@
 This is a comprehensive Security+ SY0-701 exam preparation application that covers all official CompTIA exam objectives. The application helps users study and prepare for the Security+ certification exam with interactive questions, progress tracking, and domain-specific study modes covering all 5 exam domains. Originally started as a Red Team vs Blue Team game, it has been completely redesigned to align with the official CompTIA SY0-701 exam structure and objectives.
 
 ## Recent Updates (August 2025)
+- **Full 90-Question Exam Bank**: Expanded from 40 to 90 questions to support complete exam simulations
 - **Enhanced Randomization**: Implemented crypto-based randomization for truly random question and answer option shuffling
-- **Difficulty Level Removal**: Simplified to focus on real-world Security+ exam expectations without artificial difficulty tiers
-- **Expanded Question Bank**: Added 32 additional realistic exam-style questions across all 5 domains
+- **Streamlined Study Modes**: Removed "Review" mode, focusing on Practice (with explanations) and Exam Simulation (timed, no explanations)
+- **Exam Confirmation Dialog**: Added confirmation modal before starting exam simulation with clear expectations
+- **Accurate Question Counts**: Practice sessions now deliver exact number of questions selected (10, 20, 30, 50, or 90)
+- **Auto-Start Exam Mode**: Exam simulation automatically uses all 5 domains with 90 questions and 90-minute timer
 - **Answer Shuffling**: Questions now randomize answer positions to prevent pattern memorization
-- **Exam-like Experience**: Every study session provides fresh question combinations and layouts
 
 # User Preferences
 
@@ -28,9 +30,10 @@ Preferred communication style: Simple, everyday language.
 - **Component-Level State**: Individual component state for UI interactions and form handling
 
 ## Study Application Architecture
-- **Comprehensive Question Bank**: Extensive question database covering all 5 Security+ domains with 3 difficulty levels
-- **Study Mode System**: Multiple study modes including Practice (with explanations), Exam Simulation (timed), and Review (weak areas)
-- **Domain Selection**: Users can select specific domains or combinations from General Security, Threats/Vulnerabilities, Security Architecture, Operations, and Program Management
+- **Comprehensive Question Bank**: 90 realistic questions covering all 5 Security+ domains at exam-appropriate difficulty
+- **Dual Study Mode System**: Practice mode (with explanations, domain selection, custom question counts) and Exam Simulation (90 questions, 90 minutes, all domains)
+- **Domain Selection**: Users can select specific domains for practice sessions from General Security, Threats/Vulnerabilities, Security Architecture, Operations, and Program Management
+- **Flexible Question Counts**: Practice sessions support 10, 20, 30, 50, or 90 questions with exact count delivery
 - **Progress Tracking**: Performance analytics with domain-specific scoring, weak area identification, and study recommendations
 
 ## Component Structure

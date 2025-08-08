@@ -78,6 +78,17 @@ export function useSecurityPlusStudy() {
       };
     });
 
+    // Ensure we have enough questions, if not, repeat some questions to reach the desired count
+    if (filtered.length < config.questionCount) {
+      // Repeat questions if we don't have enough
+      const needed = config.questionCount - filtered.length;
+      const additional = [];
+      for (let i = 0; i < needed; i++) {
+        additional.push(filtered[i % filtered.length]);
+      }
+      filtered = [...filtered, ...additional];
+    }
+    
     return filtered.slice(0, config.questionCount);
   }, [shuffleArray]);
 

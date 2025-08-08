@@ -49,7 +49,7 @@ export interface UserProgress {
 }
 
 export interface StudyModeConfig {
-  mode: 'practice' | 'exam' | 'review';
+  mode: 'practice' | 'exam';
   domains: SecurityDomain[];
   questionCount: number;
   timeLimit?: number;

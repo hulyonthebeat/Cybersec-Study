@@ -12,8 +12,9 @@ interface SecurityPlusWelcomeProps {
 
 export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) {
   const [selectedDomains, setSelectedDomains] = useState<SecurityDomain[]>([]);
-  const [studyMode, setStudyMode] = useState<'practice' | 'review'>('practice');
+  const [studyMode, setStudyMode] = useState<'practice'>('practice');
   const [questionCount, setQuestionCount] = useState(20);
+  const [showExamConfirmation, setShowExamConfirmation] = useState(false);
 
   const handleDomainToggle = (domain: SecurityDomain) => {
     setSelectedDomains(prev => 
@@ -45,6 +46,10 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
   };
 
   const handleExamSimulation = () => {
+    setShowExamConfirmation(true);
+  };
+
+  const startExamSimulation = () => {
     const allDomains = Object.keys(securityDomains) as SecurityDomain[];
     const config: StudyModeConfig = {
       mode: 'exam',
@@ -88,14 +93,10 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
           </CardTitle>
         </CardHeader>
         <CardContent>
-          <div className="grid grid-cols-3 gap-4">
+          <div className="grid grid-cols-2 gap-4">
             <button
               onClick={() => setStudyMode('practice')}
-              className={`p-4 rounded-lg border-2 transition-all ${
-                studyMode === 'practice' 
-                  ? 'border-blue-500 bg-blue-500/20' 
-                  : 'border-gray-600 hover:border-gray-500'
-              }`}
+              className="p-4 rounded-lg border-2 transition-all border-blue-500 bg-blue-500/20"
             >
               <BookOpen className="w-8 h-8 mx-auto mb-2 text-blue-400" />
               <h3 className="font-semibold text-white">Practice</h3>
@@ -107,21 +108,8 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
               className="p-4 rounded-lg border-2 transition-all border-red-500 bg-red-500/20 hover:bg-red-500/30"
             >
               <Clock className="w-8 h-8 mx-auto mb-2 text-red-400" />
-              <h3 className="font-semibold text-white">Start Exam Simulation</h3>
+              <h3 className="font-semibold text-white">Exam Simulation</h3>
               <p className="text-sm text-gray-400">90 questions • 90 minutes • All domains</p>
-            </button>
-            
-            <button
-              onClick={() => setStudyMode('review')}
-              className={`p-4 rounded-lg border-2 transition-all ${
-                studyMode === 'review' 
-                  ? 'border-green-500 bg-green-500/20' 
-                  : 'border-gray-600 hover:border-gray-500'
-              }`}
-            >
-              <Trophy className="w-8 h-8 mx-auto mb-2 text-green-400" />
-              <h3 className="font-semibold text-white">Review</h3>
-              <p className="text-sm text-gray-400">Focus on weak areas</p>
             </button>
           </div>
         </CardContent>
@@ -208,13 +196,44 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
           disabled={selectedDomains.length === 0}
           className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 text-lg font-semibold disabled:opacity-50 disabled:cursor-not-allowed"
         >
-          Start {studyMode === 'review' ? 'Review Session' : 'Practice Session'}
+          Start Practice Session
         </Button>
         
         {selectedDomains.length === 0 && (
           <p className="text-red-400 text-sm mt-2">Please select at least one domain to continue</p>
         )}
       </div>
+
+      {/* Exam Confirmation Modal */}
+      {showExamConfirmation && (
+        <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-50">
+          <div className="bg-gray-800 rounded-xl p-6 max-w-md mx-4 border border-gray-700">
+            <div className="text-center">
+              <Clock className="w-12 h-12 text-red-400 mx-auto mb-4" />
+              <h3 className="text-xl font-bold text-white mb-2">Ready for Exam Simulation?</h3>
+              <p className="text-gray-300 mb-6">
+                You're about to start a full Security+ practice exam with 90 questions and a 90-minute time limit. 
+                No explanations will be shown during the exam.
+              </p>
+              <div className="flex gap-3 justify-center">
+                <Button
+                  onClick={() => setShowExamConfirmation(false)}
+                  variant="outline"
+                  className="border-gray-600 text-gray-300 hover:bg-gray-700"
+                >
+                  Cancel
+                </Button>
+                <Button
+                  onClick={startExamSimulation}
+                  className="bg-red-600 hover:bg-red-700 text-white"
+                >
+                  Start Exam
+                </Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
