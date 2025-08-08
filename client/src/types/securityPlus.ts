@@ -6,13 +6,10 @@ export type SecurityDomain =
   | 'security-operations'
   | 'security-program-management';
 
-export type DifficultyLevel = 'basic' | 'intermediate' | 'advanced';
-
 export interface Question {
   id: string;
   domain: SecurityDomain;
   subdomain: string;
-  difficulty: DifficultyLevel;
   scenario: string;
   question: string;
   options: string[];
@@ -25,7 +22,6 @@ export interface Question {
 
 export interface StudySession {
   selectedDomains: SecurityDomain[];
-  difficulty: DifficultyLevel;
   questionCount: number;
   currentQuestion: number;
   score: number;
@@ -55,7 +51,6 @@ export interface UserProgress {
 export interface StudyModeConfig {
   mode: 'practice' | 'exam' | 'review';
   domains: SecurityDomain[];
-  difficulty: DifficultyLevel;
   questionCount: number;
   timeLimit?: number;
   showExplanations: boolean;

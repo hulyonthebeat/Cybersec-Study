@@ -47,8 +47,7 @@ export function useSecurityPlusStudy() {
 
   const filterQuestions = useCallback((config: StudyModeConfig): Question[] => {
     let filtered = securityPlusQuestions.filter(q => 
-      config.domains.includes(q.domain) && 
-      q.difficulty === config.difficulty
+      config.domains.includes(q.domain)
     );
 
     if (config.randomizeQuestions) {
@@ -62,7 +61,6 @@ export function useSecurityPlusStudy() {
     const questions = filterQuestions(config);
     const session: StudySession = {
       selectedDomains: config.domains,
-      difficulty: config.difficulty,
       questionCount: Math.min(config.questionCount, questions.length),
       currentQuestion: 0,
       score: 0,

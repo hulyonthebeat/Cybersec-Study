@@ -2,8 +2,8 @@ import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { SecurityDomain, DifficultyLevel, StudyModeConfig } from '../types/securityPlus';
-import { securityDomains, difficultyLevels } from '../data/securityPlusQuestions';
+import { SecurityDomain, StudyModeConfig } from '../types/securityPlus';
+import { securityDomains } from '../data/securityPlusQuestions';
 import { BookOpen, Target, Clock, Trophy } from 'lucide-react';
 
 interface SecurityPlusWelcomeProps {
@@ -12,7 +12,6 @@ interface SecurityPlusWelcomeProps {
 
 export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) {
   const [selectedDomains, setSelectedDomains] = useState<SecurityDomain[]>([]);
-  const [difficulty, setDifficulty] = useState<DifficultyLevel>('basic');
   const [studyMode, setStudyMode] = useState<'practice' | 'exam' | 'review'>('practice');
   const [questionCount, setQuestionCount] = useState(20);
 
@@ -35,7 +34,6 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
     const config: StudyModeConfig = {
       mode: studyMode,
       domains: selectedDomains,
-      difficulty,
       questionCount,
       timeLimit: studyMode === 'exam' ? 90 * 60 * 1000 : undefined, // 90 minutes for exam mode
       showExplanations: studyMode !== 'exam',
@@ -166,36 +164,8 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
         </CardContent>
       </Card>
 
-      {/* Difficulty and Options */}
-      <div className="grid md:grid-cols-2 gap-6">
-        <Card className="bg-gray-900/50 border-gray-700">
-          <CardHeader>
-            <CardTitle className="text-white">Difficulty Level</CardTitle>
-          </CardHeader>
-          <CardContent>
-            <div className="space-y-3">
-              {Object.entries(difficultyLevels).map(([key, level]) => (
-                <button
-                  key={key}
-                  onClick={() => setDifficulty(key as DifficultyLevel)}
-                  className={`w-full p-3 rounded-lg border-2 text-left transition-all ${
-                    difficulty === key
-                      ? 'border-blue-500 bg-blue-500/20'
-                      : 'border-gray-600 hover:border-gray-500'
-                  }`}
-                >
-                  <div className="flex justify-between items-center">
-                    <span className="font-medium text-white">{level.name}</span>
-                    <span className={level.color}>●</span>
-                  </div>
-                  <p className="text-sm text-gray-400">{level.description}</p>
-                </button>
-              ))}
-            </div>
-          </CardContent>
-        </Card>
-
-        <Card className="bg-gray-900/50 border-gray-700">
+      {/* Study Options */}
+      <Card className="bg-gray-900/50 border-gray-700">
           <CardHeader>
             <CardTitle className="text-white">Study Options</CardTitle>
           </CardHeader>
@@ -229,7 +199,6 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
             </div>
           </CardContent>
         </Card>
-      </div>
 
       {/* Start Button */}
       <div className="text-center">
