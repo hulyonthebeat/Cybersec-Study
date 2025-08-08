@@ -96,7 +96,11 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
           <div className="grid grid-cols-2 gap-4">
             <button
               onClick={() => setStudyMode('practice')}
-              className="p-4 rounded-lg border-2 transition-all border-blue-500 bg-blue-500/20"
+              className={`p-4 rounded-lg border-2 transition-all ${
+                studyMode === 'practice' 
+                  ? 'border-blue-500 bg-blue-500/20' 
+                  : 'border-gray-600 hover:border-gray-500'
+              }`}
             >
               <BookOpen className="w-8 h-8 mx-auto mb-2 text-blue-400" />
               <h3 className="font-semibold text-white">Practice</h3>
@@ -115,7 +119,8 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
         </CardContent>
       </Card>
 
-      {/* Domain Selection */}
+      {/* Domain Selection - Only shown for practice mode */}
+      {studyMode === 'practice' && (
         <Card className="bg-gray-900/50 border-gray-700">
         <CardHeader>
           <div className="flex justify-between items-center">
@@ -161,8 +166,10 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
           </div>
         </CardContent>
       </Card>
+      )}
 
-      {/* Study Options */}
+      {/* Study Options - Only shown for practice mode */}
+      {studyMode === 'practice' && (
       <Card className="bg-gray-900/50 border-gray-700">
           <CardHeader>
             <CardTitle className="text-white">Study Options</CardTitle>
@@ -188,8 +195,10 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
             </div>
           </CardContent>
         </Card>
+      )}
 
-      {/* Start Button */}
+      {/* Start Button - Only shown for practice mode */}
+      {studyMode === 'practice' && (
       <div className="text-center">
         <Button
           onClick={handleStartStudy}
@@ -203,6 +212,7 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
           <p className="text-red-400 text-sm mt-2">Please select at least one domain to continue</p>
         )}
       </div>
+      )}
 
       {/* Exam Confirmation Modal */}
       {showExamConfirmation && (
