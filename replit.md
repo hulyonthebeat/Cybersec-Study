@@ -2,6 +2,13 @@
 
 This is a comprehensive Security+ SY0-701 exam preparation application that covers all official CompTIA exam objectives. The application helps users study and prepare for the Security+ certification exam with interactive questions, progress tracking, and domain-specific study modes covering all 5 exam domains. Originally started as a Red Team vs Blue Team game, it has been completely redesigned to align with the official CompTIA SY0-701 exam structure and objectives.
 
+## Recent Updates (August 2025)
+- **Enhanced Randomization**: Implemented crypto-based randomization for truly random question and answer option shuffling
+- **Difficulty Level Removal**: Simplified to focus on real-world Security+ exam expectations without artificial difficulty tiers
+- **Expanded Question Bank**: Added 32 additional realistic exam-style questions across all 5 domains
+- **Answer Shuffling**: Questions now randomize answer positions to prevent pattern memorization
+- **Exam-like Experience**: Every study session provides fresh question combinations and layouts
+
 # User Preferences
 
 Preferred communication style: Simple, everyday language.

@@ -38,8 +38,18 @@ export function useSecurityPlusStudy() {
 
   const shuffleArray = useCallback(<T,>(array: T[]): T[] => {
     const shuffled = [...array];
+    // Use crypto.getRandomValues for better randomization if available
+    const getRandomValue = () => {
+      if (typeof crypto !== 'undefined' && crypto.getRandomValues) {
+        const array = new Uint32Array(1);
+        crypto.getRandomValues(array);
+        return array[0] / (0xffffffff + 1);
+      }
+      return Math.random();
+    };
+    
     for (let i = shuffled.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
+      const j = Math.floor(getRandomValue() * (i + 1));
       [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
     }
     return shuffled;
@@ -50,9 +60,23 @@ export function useSecurityPlusStudy() {
       config.domains.includes(q.domain)
     );
 
-    if (config.randomizeQuestions) {
-      filtered = shuffleArray(filtered);
-    }
+    // Always randomize questions for exam-like experience
+    filtered = shuffleArray(filtered);
+    
+    // Also shuffle the answer options for each question to prevent pattern memorization
+    filtered = filtered.map(question => {
+      const originalCorrectIndex = ['A', 'B', 'C', 'D'].indexOf(question.answer);
+      const correctOption = question.options[originalCorrectIndex];
+      const shuffledOptions = shuffleArray(question.options);
+      const newCorrectIndex = shuffledOptions.indexOf(correctOption);
+      const newCorrectAnswer = ['A', 'B', 'C', 'D'][newCorrectIndex] as 'A' | 'B' | 'C' | 'D';
+      
+      return {
+        ...question,
+        options: shuffledOptions,
+        answer: newCorrectAnswer
+      };
+    });
 
     return filtered.slice(0, config.questionCount);
   }, [shuffleArray]);
