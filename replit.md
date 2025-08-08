@@ -1,6 +1,6 @@
 # Overview
 
-This is a Security+ (SY0-701) preparation game called "Red Team vs Blue Team". It's an interactive cybersecurity educational application where users play as the Blue Team defending against simulated Red Team attacks through multiple choice questions. The game features three difficulty levels (Basic, Intermediate, Advanced) and tracks user performance with scoring, streaks, and breach counting mechanics.
+This is a comprehensive Security+ SY0-701 exam preparation application that covers all official CompTIA exam objectives. The application helps users study and prepare for the Security+ certification exam with interactive questions, progress tracking, and domain-specific study modes covering all 5 exam domains. Originally started as a Red Team vs Blue Team game, it has been completely redesigned to align with the official CompTIA SY0-701 exam structure and objectives.
 
 # User Preferences
 
@@ -20,20 +20,23 @@ Preferred communication style: Simple, everyday language.
 - **TanStack React Query**: Server state management and caching (configured but minimal API usage in current implementation)
 - **Component-Level State**: Individual component state for UI interactions and form handling
 
-## Game Logic Architecture
-- **Question Bank System**: Static question database organized by difficulty levels (1-3) with categorized cybersecurity scenarios
-- **Game State Machine**: Manages game flow through screens (level selection → game → game over) with scoring mechanics
-- **Scoring System**: Points-based system with streak counting, breach tracking, and win/lose conditions
+## Study Application Architecture
+- **Comprehensive Question Bank**: Extensive question database covering all 5 Security+ domains with 3 difficulty levels
+- **Study Mode System**: Multiple study modes including Practice (with explanations), Exam Simulation (timed), and Review (weak areas)
+- **Domain Selection**: Users can select specific domains or combinations from General Security, Threats/Vulnerabilities, Security Architecture, Operations, and Program Management
+- **Progress Tracking**: Performance analytics with domain-specific scoring, weak area identification, and study recommendations
 
 ## Component Structure
-- **Screen-Based Navigation**: Main screens for level selection, gameplay, and game over states
-- **Modular UI Components**: Reusable components for attack cards, feedback displays, and game headers
-- **Responsive Design**: Mobile-first approach with responsive layouts and touch-friendly interfaces
+- **Screen-Based Navigation**: Main screens for welcome/configuration, study session, and results analysis
+- **Modular Study Components**: Reusable components for question cards, domain selection, progress tracking, and results display
+- **Interactive Question System**: Scenario-based question cards with multiple choice answers, explanations, and performance feedback
+- **Responsive Design**: Mobile-first approach with responsive layouts optimized for study sessions on any device
 
 ## Data Layer
-- **Local Data Storage**: Questions and game state stored in browser memory (no persistence)
-- **Type Safety**: Full TypeScript coverage with Zod schemas for runtime validation
-- **Static Assets**: Game content loaded from local question bank with no external API dependencies
+- **Comprehensive Question Database**: Extensive library of Security+ questions organized by domain and difficulty level
+- **Study Session Management**: Real-time tracking of user progress, answers, and performance metrics
+- **Type Safety**: Full TypeScript coverage with Zod schemas for runtime validation of study data
+- **Static Content**: Question banks and study materials loaded from local storage with no external dependencies
 
 ## Backend Architecture
 - **Express.js Server**: Minimal REST API server with middleware for development
@@ -63,4 +66,4 @@ Preferred communication style: Simple, everyday language.
 - **Environment Variables**: DATABASE_URL configuration ready for database connectivity
 - **Migration System**: Drizzle migrations configured for schema management
 
-The application is designed as a client-heavy game with minimal server dependencies, focusing on educational content delivery and user interaction rather than data persistence or user accounts.
+The application is designed as a comprehensive exam preparation tool with minimal server dependencies, focusing on educational content delivery, interactive study sessions, and detailed performance analytics rather than data persistence or user accounts. All study progress and performance data is managed in-browser for immediate feedback and analysis.
