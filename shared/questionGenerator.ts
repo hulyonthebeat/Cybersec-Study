@@ -2,7 +2,18 @@ import OpenAI from "openai";
 import { Question, SecurityDomain } from "../client/src/types/securityPlus";
 
 // the newest OpenAI model is "gpt-4o" which was released May 13, 2024. do not change this unless explicitly requested by the user
-const openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
+let openai: OpenAI | null = null;
+
+function getOpenAIClient(): OpenAI {
+  if (!openai) {
+    const apiKey = process.env.OPENAI_API_KEY;
+    if (!apiKey) {
+      throw new Error('OPENAI_API_KEY environment variable is not set');
+    }
+    openai = new OpenAI({ apiKey });
+  }
+  return openai;
+}
 
 export interface GenerationRequest {
   domain: SecurityDomain;
@@ -127,7 +138,8 @@ OUTPUT FORMAT: Return a JSON array with this exact structure:
 Ensure questions are exam-appropriate difficulty and cover different aspects of the domain.`;
 
   try {
-    const response = await openai.chat.completions.create({
+    const openaiClient = getOpenAIClient();
+    const response = await openaiClient.chat.completions.create({
       model: "gpt-4o",
       messages: [
         {
