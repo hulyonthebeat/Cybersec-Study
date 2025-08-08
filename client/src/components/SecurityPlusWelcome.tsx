@@ -70,25 +70,7 @@ export function SecurityPlusWelcome({ onStartStudy }: SecurityPlusWelcomeProps) 
 
   return (
     <div className="max-w-6xl mx-auto space-y-8">
-      {/* Header */}
-      <div className="text-center space-y-4">
-        <div className="flex items-center justify-center gap-4 mb-6">
-          <div className="bg-blue-600/20 p-4 rounded-xl">
-            <BookOpen className="w-12 h-12 text-blue-400" />
-          </div>
-          <div>
-            <h1 className="text-4xl font-bold text-white">Security+ SY0-701</h1>
-            <p className="text-xl text-gray-400">Comprehensive Exam Preparation</p>
-          </div>
-        </div>
-        
-        <div className="bg-gradient-to-r from-blue-900/50 to-purple-900/50 rounded-xl p-6 border border-blue-800/30">
-          <p className="text-gray-300 text-lg leading-relaxed">
-            Master all five Security+ domains with scenario-based questions aligned to CompTIA's official SY0-701 exam objectives. 
-            Practice with real-world cybersecurity scenarios and build the knowledge needed to pass your certification.
-          </p>
-        </div>
-      </div>
+
 
       {/* Study Mode Selection */}
       <Card className="bg-gray-900/50 border-gray-700">
