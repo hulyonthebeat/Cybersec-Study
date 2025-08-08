@@ -156,6 +156,7 @@ export default function SecurityPlusStudy() {
         {currentScreen === 'study' && studySession && currentQuestion && (
           <div className="space-y-6">
             <SecurityPlusQuestionCard
+              key={`question-${studySession.currentQuestion}-${currentQuestion?.id}`}
               question={currentQuestion}
               questionNumber={studySession.currentQuestion + 1}
               totalQuestions={studySession.questionCount}

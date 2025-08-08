@@ -29,6 +29,13 @@ export function SecurityPlusQuestionCard({
   const [timeRemaining, setTimeRemaining] = useState(timeLimit);
   const [startTime] = useState(Date.now());
 
+  // Reset state when question changes
+  useEffect(() => {
+    setSelectedAnswer(null);
+    setHasSubmitted(false);
+    setTimeRemaining(timeLimit);
+  }, [question.id, timeLimit]);
+
   useEffect(() => {
     if (!timeLimit) return;
 
