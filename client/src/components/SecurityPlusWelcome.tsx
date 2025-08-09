@@ -266,9 +266,7 @@ export function SecurityPlusWelcome({
           {isStartingSession || isGeneratingQuestions ? 'Preparing Questions...' : 'Start Practice Session'}
         </Button>
         
-        {selectedDomains.length === 0 && (
-          <p className="text-red-400 text-sm mt-2">Please select at least one domain to continue</p>
-        )}
+
       </div>
       )}
 
