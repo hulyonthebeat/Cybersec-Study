@@ -206,6 +206,17 @@ export default function SecurityPlusStudy() {
           />
         )}
       </main>
+      
+      {/* Footer */}
+      <footer className="border-t border-gray-700 bg-gray-900/50 mt-12">
+        <div className="container mx-auto px-4 py-4">
+          <div className="text-center">
+            <p className="text-xs text-gray-500">
+              Questions powered by OpenAI
+            </p>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }
