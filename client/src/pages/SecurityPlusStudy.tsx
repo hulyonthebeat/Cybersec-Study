@@ -29,18 +29,9 @@ export default function SecurityPlusStudy() {
 
   const [isStartingSession, setIsStartingSession] = useState(false);
 
-  const handleStartContinuousSession = async () => {
+  const handleStartStudy = async (config: StudyModeConfig) => {
     setIsStartingSession(true);
     try {
-      // Create a continuous session config - start with reasonable number, endless until user ends
-      const config: StudyModeConfig = {
-        mode: 'practice',
-        domains: ['general-security-concepts', 'threats-vulnerabilities-mitigations', 'security-architecture', 'security-operations', 'security-program-management'],
-        questionCount: 999, // Large number for continuous session
-        timeLimit: undefined,
-        showExplanations: true,
-        randomizeQuestions: true
-      };
       await startStudySession(config);
       setCurrentScreen('study');
       setShowExplanation(false);
@@ -173,8 +164,9 @@ export default function SecurityPlusStudy() {
       <main className="container mx-auto px-4 py-8">
         {currentScreen === 'welcome' && (
           <SecurityPlusWelcome 
-            onStartContinuousSession={handleStartContinuousSession} 
+            onStartStudy={handleStartStudy} 
             isStartingSession={isStartingSession}
+            isGeneratingQuestions={isGeneratingQuestions}
             sessionStats={getSessionStats()}
             onResetProgress={resetProgress}
           />

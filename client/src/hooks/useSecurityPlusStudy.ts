@@ -119,24 +119,37 @@ export function useSecurityPlusStudy() {
   }, [generatedQuestions]);
 
   const filterQuestions = useCallback(async (config: StudyModeConfig): Promise<Question[]> => {
-    // Use only static questions to avoid API quota issues
-    const allQuestions = [...securityPlusQuestions];
+    // Combine static and generated questions
+    const allQuestions = [...securityPlusQuestions, ...generatedQuestions];
     
-    // Filter by domains and exclude previously used questions
+    // Filter by domains and exclude ALL previously used questions
     let availableQuestions = allQuestions.filter(q => 
       config.domains.includes(q.domain) && !userProgress.usedQuestionIds.has(q.id)
     );
 
-    // If no unused questions available, reset and use all questions again
-    if (availableQuestions.length === 0) {
-      console.log('All questions used, resetting for continuous session...');
-      availableQuestions = allQuestions.filter(q => config.domains.includes(q.domain));
-      
-      // Clear used questions for continuous session
-      setUserProgress(prev => ({
-        ...prev,
-        usedQuestionIds: new Set()
-      }));
+    // If we don't have enough unused questions, generate entirely new ones
+    if (availableQuestions.length < config.questionCount) {
+      try {
+        const needed = config.questionCount - availableQuestions.length;
+        console.log(`Need ${needed} new questions. Generating...`);
+        
+        // Pass ALL existing question IDs (used + unused) to ensure complete uniqueness
+        const allExistingIds = [...securityPlusQuestions, ...generatedQuestions].map(q => q.id);
+        const newQuestions = await generateQuestions(config.domains, needed);
+        
+        // Verify new questions don't duplicate existing ones
+        const verifiedNewQuestions = newQuestions.filter(q => 
+          !allExistingIds.includes(q.id) && !userProgress.usedQuestionIds.has(q.id)
+        );
+        
+        availableQuestions = [...availableQuestions, ...verifiedNewQuestions];
+      } catch (error) {
+        console.error('Failed to generate questions:', error);
+        // If generation fails and we have some unused questions, use what we have
+        if (availableQuestions.length === 0) {
+          throw new Error('No questions available and generation failed');
+        }
+      }
     }
 
     // Always randomize questions for exam-like experience
@@ -157,8 +170,8 @@ export function useSecurityPlusStudy() {
       };
     });
 
-    // For continuous sessions, don't limit the number - return all available
-    const selectedQuestions = shuffledQuestions;
+    // Return exactly the number of questions requested
+    const selectedQuestions = shuffledQuestions.slice(0, config.questionCount);
     
     // Mark these questions as used immediately to prevent reuse
     const sessionId = Date.now().toString();
