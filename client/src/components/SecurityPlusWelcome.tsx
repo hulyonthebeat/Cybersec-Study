@@ -136,18 +136,7 @@ export function SecurityPlusWelcome({
       )}
 
       {/* Unique Questions Info */}
-      <div className="bg-green-900/20 border border-green-700 rounded-lg p-4">
-        <div className="flex items-start gap-3">
-          <RefreshCw className="w-5 h-5 text-green-400 mt-0.5 flex-shrink-0" />
-          <div>
-            <h3 className="text-green-300 font-semibold">Always Fresh Content</h3>
-            <p className="text-green-200/80 text-sm mt-1">
-              Every study session uses completely unique questions. Our AI generates unlimited new questions 
-              when needed, ensuring you never see the same question twice across any session.
-            </p>
-          </div>
-        </div>
-      </div>
+
 
       {/* Study Mode Selection */}
       <Card className="bg-gray-900/50 border-gray-700">
