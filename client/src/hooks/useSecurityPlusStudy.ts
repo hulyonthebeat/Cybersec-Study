@@ -264,7 +264,7 @@ export function useSecurityPlusStudy() {
     const nextIndex = studySession.currentQuestion + 1;
     if (nextIndex < currentQuestions.length) {
       setStudySession(prev => prev ? { ...prev, currentQuestion: nextIndex } : null);
-      setSessionStartTime(new Date());
+      // Don't reset sessionStartTime - keep track of individual question start time separately
     } else {
       // Session complete
       setStudySession(prev => prev ? { ...prev, isActive: false } : null);
@@ -274,7 +274,8 @@ export function useSecurityPlusStudy() {
   const endSession = useCallback((): ExamResult | null => {
     if (!studySession) return null;
 
-    const totalTime = sessionStartTime ? Date.now() - sessionStartTime.getTime() : 0;
+    // Calculate total time from session start, not from last question
+    const totalTime = Date.now() - studySession.timeStarted.getTime();
     const percentage = (studySession.correctAnswers / studySession.questionCount) * 100;
 
     // Calculate domain breakdown
