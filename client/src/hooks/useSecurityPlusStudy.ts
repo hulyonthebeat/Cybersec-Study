@@ -1,6 +1,5 @@
 import { useState, useCallback, useEffect } from 'react';
 import { StudySession, Question, StudyModeConfig, ExamResult, UserProgress, SecurityDomain } from '../types/securityPlus';
-import { securityPlusQuestions } from '../data/securityPlusQuestions';
 
 const initialProgress: UserProgress = {
   domainScores: {
@@ -75,12 +74,11 @@ export function useSecurityPlusStudy() {
     return shuffled;
   }, []);
 
-  // Generate new questions using AI when existing ones are exhausted
+  // Generate new questions using OpenAI API
   const generateQuestions = useCallback(async (domains: SecurityDomain[], count: number): Promise<Question[]> => {
     setIsGeneratingQuestions(true);
     try {
-      const allExistingQuestions = [...securityPlusQuestions, ...generatedQuestions];
-      const existingQuestionIds = allExistingQuestions.map(q => q.id);
+      const existingQuestionIds = generatedQuestions.map(q => q.id);
       
       const newQuestions: Question[] = [];
       
@@ -119,82 +117,60 @@ export function useSecurityPlusStudy() {
   }, [generatedQuestions]);
 
   const filterQuestions = useCallback(async (config: StudyModeConfig): Promise<Question[]> => {
-    // Combine static and generated questions
-    const allQuestions = [...securityPlusQuestions, ...generatedQuestions];
+    // Always generate fresh questions from OpenAI for each session
+    console.log(`Generating ${config.questionCount} new questions from OpenAI...`);
     
-    // Filter by domains and exclude ALL previously used questions
-    let availableQuestions = allQuestions.filter(q => 
-      config.domains.includes(q.domain) && !userProgress.usedQuestionIds.has(q.id)
-    );
+    try {
+      // Generate all questions fresh from OpenAI
+      const newQuestions = await generateQuestions(config.domains, config.questionCount);
+      
+      // Randomize questions for exam-like experience
+      const randomizedQuestions = shuffleArray(newQuestions);
+      
+      // Shuffle the answer options for each question to prevent pattern memorization
+      const shuffledQuestions = randomizedQuestions.map(question => {
+        const originalCorrectIndex = ['A', 'B', 'C', 'D'].indexOf(question.answer);
+        const correctOption = question.options[originalCorrectIndex];
+        const shuffledOptions = shuffleArray(question.options);
+        const newCorrectIndex = shuffledOptions.indexOf(correctOption);
+        const newCorrectAnswer = ['A', 'B', 'C', 'D'][newCorrectIndex] as 'A' | 'B' | 'C' | 'D';
+        
+        return {
+          ...question,
+          options: shuffledOptions,
+          answer: newCorrectAnswer
+        };
+      });
 
-    // If we don't have enough unused questions, generate entirely new ones
-    if (availableQuestions.length < config.questionCount) {
-      try {
-        const needed = config.questionCount - availableQuestions.length;
-        console.log(`Need ${needed} new questions. Generating...`);
+      // Return exactly the number of questions requested
+      const selectedQuestions = shuffledQuestions.slice(0, config.questionCount);
+      
+      // Mark these questions as used to track progress
+      const sessionId = Date.now().toString();
+      const questionIds = selectedQuestions.map(q => q.id);
+      
+      setUserProgress(prev => {
+        const newUsedIds = new Set(prev.usedQuestionIds);
+        questionIds.forEach(id => newUsedIds.add(id));
         
-        // Pass ALL existing question IDs (used + unused) to ensure complete uniqueness
-        const allExistingIds = [...securityPlusQuestions, ...generatedQuestions].map(q => q.id);
-        const newQuestions = await generateQuestions(config.domains, needed);
-        
-        // Verify new questions don't duplicate existing ones
-        const verifiedNewQuestions = newQuestions.filter(q => 
-          !allExistingIds.includes(q.id) && !userProgress.usedQuestionIds.has(q.id)
-        );
-        
-        availableQuestions = [...availableQuestions, ...verifiedNewQuestions];
-      } catch (error) {
-        console.error('Failed to generate questions:', error);
-        // If generation fails and we have some unused questions, use what we have
-        if (availableQuestions.length === 0) {
-          throw new Error('No questions available and generation failed');
-        }
-      }
+        return {
+          ...prev,
+          usedQuestionIds: newUsedIds,
+          sessionHistory: [...prev.sessionHistory, {
+            sessionId,
+            timestamp: new Date(),
+            questionIds,
+            score: 0 // Will be updated when session completes
+          }]
+        };
+      });
+
+      return selectedQuestions;
+    } catch (error) {
+      console.error('Failed to generate questions:', error);
+      throw new Error('Failed to generate questions from OpenAI. Please check your API key and try again.');
     }
-
-    // Always randomize questions for exam-like experience
-    availableQuestions = shuffleArray(availableQuestions);
-    
-    // Also shuffle the answer options for each question to prevent pattern memorization
-    const shuffledQuestions = availableQuestions.map(question => {
-      const originalCorrectIndex = ['A', 'B', 'C', 'D'].indexOf(question.answer);
-      const correctOption = question.options[originalCorrectIndex];
-      const shuffledOptions = shuffleArray(question.options);
-      const newCorrectIndex = shuffledOptions.indexOf(correctOption);
-      const newCorrectAnswer = ['A', 'B', 'C', 'D'][newCorrectIndex] as 'A' | 'B' | 'C' | 'D';
-      
-      return {
-        ...question,
-        options: shuffledOptions,
-        answer: newCorrectAnswer
-      };
-    });
-
-    // Return exactly the number of questions requested
-    const selectedQuestions = shuffledQuestions.slice(0, config.questionCount);
-    
-    // Mark these questions as used immediately to prevent reuse
-    const sessionId = Date.now().toString();
-    const questionIds = selectedQuestions.map(q => q.id);
-    
-    setUserProgress(prev => {
-      const newUsedIds = new Set(prev.usedQuestionIds);
-      questionIds.forEach(id => newUsedIds.add(id));
-      
-      return {
-        ...prev,
-        usedQuestionIds: newUsedIds,
-        sessionHistory: [...prev.sessionHistory, {
-          sessionId,
-          timestamp: new Date(),
-          questionIds,
-          score: 0 // Will be updated when session completes
-        }]
-      };
-    });
-
-    return selectedQuestions;
-  }, [shuffleArray, generatedQuestions, generateQuestions, userProgress.usedQuestionIds]);
+  }, [shuffleArray, generateQuestions, userProgress.usedQuestionIds]);
 
   const startStudySession = useCallback(async (config: StudyModeConfig) => {
     try {
@@ -361,7 +337,7 @@ export function useSecurityPlusStudy() {
 
   // Get session statistics
   const getSessionStats = useCallback(() => {
-    const totalAvailableQuestions = securityPlusQuestions.length + generatedQuestions.length;
+    const totalAvailableQuestions = generatedQuestions.length;
     const usedQuestionsCount = userProgress.usedQuestionIds.size;
     const remainingQuestions = totalAvailableQuestions - usedQuestionsCount;
     
@@ -380,16 +356,15 @@ export function useSecurityPlusStudy() {
 
   // Check if we need to generate questions for a specific config
   const checkQuestionAvailability = useCallback((config: StudyModeConfig) => {
-    const allQuestions = [...securityPlusQuestions, ...generatedQuestions];
-    const availableQuestions = allQuestions.filter(q => 
+    const availableQuestions = generatedQuestions.filter(q => 
       config.domains.includes(q.domain) && !userProgress.usedQuestionIds.has(q.id)
     );
     
     return {
       available: availableQuestions.length,
       needed: config.questionCount,
-      willNeedGeneration: availableQuestions.length < config.questionCount,
-      questionsToGenerate: Math.max(0, config.questionCount - availableQuestions.length)
+      willNeedGeneration: true, // Always generate fresh questions from OpenAI
+      questionsToGenerate: config.questionCount
     };
   }, [userProgress.usedQuestionIds, generatedQuestions]);
 

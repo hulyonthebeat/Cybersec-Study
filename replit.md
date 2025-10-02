@@ -2,15 +2,16 @@
 
 This is a comprehensive Security+ SY0-701 exam preparation application that covers all official CompTIA exam objectives. The application helps users study and prepare for the Security+ certification exam with interactive questions, progress tracking, and domain-specific study modes covering all 5 exam domains. Originally started as a Red Team vs Blue Team game, it has been completely redesigned to align with the official CompTIA SY0-701 exam structure and objectives.
 
-## Recent Updates (August 2025)
-- **Expanded 120-Question Exam Bank**: Enhanced from 90 to 120 questions with unique, non-repetitive content covering advanced Security+ topics
-- **AI-Powered Question Generation**: Automatic generation of unlimited unique Security+ questions using OpenAI when existing questions are exhausted
+## Recent Updates (October 2025)
+- **100% OpenAI-Powered Questions**: All questions are now dynamically generated using OpenAI GPT-4o for unlimited unique content
+- **Fresh Questions Every Session**: Each study session generates completely new questions from OpenAI API
 - **Enhanced Randomization**: Implemented crypto-based randomization for truly random question and answer option shuffling
 - **Streamlined Study Modes**: Removed "Review" mode, focusing on Practice (with explanations) and Exam Simulation (timed, no explanations)
 - **Exam Confirmation Dialog**: Added confirmation modal before starting exam simulation with clear expectations
 - **Accurate Question Counts**: Practice sessions now deliver exact number of questions selected (10, 20, 30, 50, or 90)
 - **Auto-Start Exam Mode**: Exam simulation automatically uses all 5 domains with 90 questions and 90-minute timer
 - **Answer Shuffling**: Questions now randomize answer positions to prevent pattern memorization
+- **Fixed Time Statistics**: Corrected time tracking to accurately reflect total session duration
 
 # User Preferences
 
@@ -31,8 +32,8 @@ Preferred communication style: Simple, everyday language.
 - **Component-Level State**: Individual component state for UI interactions and form handling
 
 ## Study Application Architecture
-- **Comprehensive Question Bank**: 120 realistic questions covering all 5 Security+ domains at exam-appropriate difficulty
-- **AI Question Generation**: Automatic creation of unlimited additional questions using OpenAI when the base question pool is exhausted
+- **OpenAI-Powered Question Generation**: All questions are generated dynamically using GPT-4o API following official CompTIA Security+ SY0-701 exam format
+- **Unlimited Unique Questions**: Every study session generates completely fresh questions ensuring no repetition across sessions
 - **Dual Study Mode System**: Practice mode (with explanations, domain selection, custom question counts) and Exam Simulation (90 questions, 90 minutes, all domains)
 - **Domain Selection**: Users can select specific domains for practice sessions from General Security, Threats/Vulnerabilities, Security Architecture, Operations, and Program Management
 - **Flexible Question Counts**: Practice sessions support 10, 20, 30, 50, or 90 questions with exact count delivery
@@ -45,10 +46,11 @@ Preferred communication style: Simple, everyday language.
 - **Responsive Design**: Mobile-first approach with responsive layouts optimized for study sessions on any device
 
 ## Data Layer
-- **Comprehensive Question Database**: 120 unique Security+ questions organized by domain and difficulty level, ensuring no repetitive content
+- **Dynamic Question Generation**: Questions generated on-demand from OpenAI API for each study session
+- **Question Caching**: Generated questions are cached in memory to avoid duplicate API calls within a session
 - **Study Session Management**: Real-time tracking of user progress, answers, and performance metrics
 - **Type Safety**: Full TypeScript coverage with Zod schemas for runtime validation of study data
-- **Static Content**: Question banks and study materials loaded from local storage with no external dependencies
+- **OpenAI Integration**: GPT-4o model generates exam-appropriate questions following CompTIA Security+ SY0-701 standards
 
 ## Backend Architecture
 - **Express.js Server**: Minimal REST API server with middleware for development
