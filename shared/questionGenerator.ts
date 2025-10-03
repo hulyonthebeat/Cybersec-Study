@@ -1,5 +1,7 @@
 import OpenAI from "openai";
 import { Question, SecurityDomain } from "./schema";
+import * as fs from 'fs';
+import * as path from 'path';
 
 // the newest OpenAI model is "gpt-4o" which was released May 13, 2024. do not change this unless explicitly requested by the user
 let openai: OpenAI | null = null;
@@ -32,6 +34,188 @@ export interface GeneratedQuestionData {
   keywords: string[];
   studyNote?: string;
 }
+
+// Professor Messer's teaching key points for each domain
+const professorMesserContent = {
+  'general-security-concepts': `Key Teaching Points from Professor Messer's SY0-701 Course:
+    
+    Security Controls Categories:
+    - Technical: OS controls, firewalls, anti-virus (implemented using systems)
+    - Managerial: Security policies, SOPs (administrative controls)
+    - Operational: Security guards, awareness programs (implemented by people)
+    - Physical: Guard shacks, fences, locks, badge readers
+    
+    Security Control Types:
+    - Preventive: Block access (firewall rules, door locks, security policies)
+    - Deterrent: Discourage intrusion (splash screens, warning signs)
+    - Detective: Identify and log intrusions (system logs, motion detectors)
+    - Corrective: Apply control after detection (backups, incident policies)
+    - Compensating: Alternative controls when existing ones insufficient
+    - Directive: Direct towards compliance (policies, training, signs)
+    
+    CIA Triad:
+    - Confidentiality: Encryption, access controls, 2FA to prevent disclosure
+    - Integrity: Hashing, digital signatures, certificates to prevent modification
+    - Availability: Redundancy, fault tolerance, patching for uptime
+    
+    Non-repudiation: Proof of integrity and origin using digital signatures with private/public key pairs
+    
+    AAA Framework: Authentication (who you are), Authorization (what you're allowed), Accounting (tracking actions)
+    
+    Zero Trust: Never trust, always verify - continuous authentication, least privilege access
+    
+    Change Management: Formal process for updates/modifications with approval, testing, documentation
+    
+    Cryptographic Solutions:
+    - PKI: Symmetric (same key) vs Asymmetric (key pairs)
+    - Hashing: MD5, SHA (data integrity verification)
+    - Digital Signatures: Sign with private key, verify with public key
+    - Certificates: X.509, Certificate Authorities, CRL/OCSP for revocation`,
+    
+  'threats-vulnerabilities-mitigations': `Key Teaching Points from Professor Messer's SY0-701 Course:
+    
+    Threat Actors:
+    - Nation states: APTs, highly sophisticated, government-backed
+    - Organized crime: Financial motivation, ransomware
+    - Hacktivists: Political/social causes
+    - Insider threats: Employees with access and knowledge
+    - Shadow IT: Unauthorized systems/apps
+    
+    Attack Vectors:
+    - Social Engineering: Phishing (email), smishing (SMS), vishing (voice), pretexting, impersonation
+    - Messages: Malicious links, infected attachments
+    - Removable media: USB drops, infected drives
+    - Cloud vulnerabilities: Misconfigurations, shared responsibility gaps
+    
+    Common Vulnerabilities:
+    - Memory injection: DLL injection, buffer overflow, race conditions
+    - SQL injection: Unsanitized database queries
+    - XSS: Cross-site scripting attacks
+    - Zero-day: Unknown vulnerabilities, no patch available
+    - Supply chain: Third-party vendor compromises
+    
+    Malware Types:
+    - Virus: Requires human interaction to spread
+    - Worm: Self-replicates across network
+    - Trojan: Disguised as legitimate software
+    - Ransomware: Encrypts data, demands payment
+    - Spyware: Monitors and exfiltrates data
+    
+    Mitigation Techniques:
+    - Network segmentation: VLANs, zero trust architecture
+    - Patching: Regular updates, vulnerability management
+    - Hardening: Disable unnecessary services, least functionality
+    - EDR/XDR: Endpoint detection and response`,
+    
+  'security-architecture': `Key Teaching Points from Professor Messer's SY0-701 Course:
+    
+    Cloud Infrastructure Models:
+    - IaaS: Infrastructure (servers, storage, network)
+    - PaaS: Platform (development environment, no OS management)
+    - SaaS: Software (applications, minimal admin)
+    - Shared responsibility: Security duties split between provider and customer
+    
+    Secure Infrastructure:
+    - Network segmentation: Physical/logical separation, micro-segmentation
+    - Jump servers: Controlled access to secure zones
+    - IDS/IPS: Signature-based and anomaly detection
+    - VPN: Site-to-site, remote access, split tunnel vs full tunnel
+    
+    Firewall Types:
+    - Packet filtering: Layer 3/4, basic allow/deny
+    - Stateful: Tracks connection states
+    - Application/Layer 7: Deep packet inspection, content filtering
+    - NGFW: Next-gen with IPS, malware detection, application awareness
+    
+    Data Protection:
+    - Data states: At rest (storage encryption), in transit (TLS/VPN), in use (processor encryption)
+    - DLP: Data loss prevention - pattern matching, blocking transfers
+    - Masking/tokenization: Hide sensitive data
+    
+    Resiliency & Recovery:
+    - Redundancy: RAID, clustering, load balancing
+    - Backups: Full, incremental, differential - 3-2-1 rule
+    - MTTR/MTBF: Mean time to repair/failure
+    - BCP/DRP: Business continuity and disaster recovery planning`,
+    
+  'security-operations': `Key Teaching Points from Professor Messer's SY0-701 Course:
+    
+    Hardening:
+    - Disable unnecessary services and ports
+    - Apply security baselines and templates
+    - Remove default accounts, change default passwords
+    - Enable host-based firewalls
+    
+    Vulnerability Management:
+    - Scanning: Credentialed vs non-credentialed
+    - CVSS scores: Common Vulnerability Scoring System
+    - Remediation: Patching, compensating controls, accept risk
+    - Threat intelligence: OSINT, commercial feeds, ISACs
+    
+    Security Monitoring:
+    - SIEM: Security Information and Event Management - log aggregation, correlation
+    - SOAR: Security Orchestration, Automation and Response
+    - NetFlow/sFlow: Network traffic analysis
+    - File integrity monitoring: Detect unauthorized changes
+    
+    Identity and Access Management:
+    - Authentication factors: Something you know/have/are, somewhere you are
+    - MFA: Multi-factor authentication mandatory for privileged accounts
+    - SSO: Single sign-on with federation (SAML, OAuth)
+    - PAM: Privileged access management - just-in-time access
+    
+    Incident Response Process:
+    - Preparation: IR plan, tools, team roles
+    - Identification: Detect and analyze incident
+    - Containment: Isolate affected systems
+    - Eradication: Remove threat
+    - Recovery: Restore operations
+    - Lessons learned: Post-incident review
+    
+    Digital Forensics:
+    - Order of volatility: CPU cache > RAM > disk > backups
+    - Chain of custody: Document evidence handling
+    - Legal hold: Preserve data for litigation`,
+    
+  'security-program-management': `Key Teaching Points from Professor Messer's SY0-701 Course:
+    
+    Security Governance:
+    - Security policies: High-level organizational directives
+    - Standards: Mandatory requirements and specifications
+    - Procedures: Detailed step-by-step instructions
+    - Guidelines: Recommended practices (not mandatory)
+    
+    Risk Management:
+    - Risk identification: Asset inventory, threat modeling
+    - Risk analysis: Qualitative (low/medium/high) vs Quantitative (ALE, SLE, ARO)
+    - Risk response: Accept, transfer (insurance), mitigate, avoid
+    - Risk register: Centralized tracking of identified risks
+    
+    Third-Party Risk:
+    - Vendor assessment: Security questionnaires, audits
+    - SLA: Service Level Agreement - performance guarantees
+    - MOU/MOA: Memorandum of Understanding/Agreement
+    - BPA: Business Partnership Agreement
+    - Supply chain security: Multi-tier vendor risks
+    
+    Compliance & Regulations:
+    - GDPR: EU data privacy, consent, right to be forgotten
+    - HIPAA: Healthcare data protection
+    - PCI DSS: Payment card security standards
+    - SOX: Financial reporting controls
+    
+    Audits & Assessments:
+    - Internal: Self-assessment by organization
+    - External: Third-party independent audit
+    - Penetration testing: Known environment, unknown, partially known
+    - Attestation: SOC 2 Type I (design) vs Type II (effectiveness)
+    
+    Security Awareness Training:
+    - Phishing simulations and reporting
+    - Data handling procedures
+    - Password hygiene
+    - Social engineering recognition`
+};
 
 const domainInfo = {
   'general-security-concepts': {
@@ -104,38 +288,55 @@ export async function generateSecurityPlusQuestions(request: GenerationRequest):
     throw new Error(`Unknown domain: ${request.domain}`);
   }
 
+  const messerContent = professorMesserContent[request.domain] || '';
+
   const prompt = `Generate ${request.count} unique Security+ SY0-701 exam questions for the "${domain.name}" domain.
 
+AUTHORITATIVE SOURCE - PROFESSOR MESSER'S SY0-701 COURSE MATERIAL:
+${messerContent}
+
+Use the above Professor Messer content as your PRIMARY reference when creating questions. Questions should:
+- Align with Professor Messer's teaching approach and terminology
+- Test understanding of the specific concepts he emphasizes
+- Use realistic scenarios that apply these concepts
+- Follow his exam preparation guidance
+
 REQUIREMENTS:
-- Follow the official CompTIA Security+ SY0-701 exam format
-- Questions must be scenario-based with realistic workplace situations
+- Follow the official CompTIA Security+ SY0-701 exam format exactly
+- Questions MUST be scenario-based with realistic workplace situations
 - Each question should have exactly 4 multiple choice options (A, B, C, D)
-- One correct answer with detailed explanation
+- One correct answer with detailed explanation referencing Professor Messer's teaching points
 - Include relevant exam objective from: ${domain.objectives.join(', ')}
 - Use subdomains from: ${domain.subdomains.join(', ')}
 - Questions should test practical application, not just memorization
-- Avoid duplicating these existing question topics (create completely new scenarios)
+- Create completely new scenarios that haven't been used before
 
 DOMAIN FOCUS: ${domain.name} (${domain.percentage}% of exam)
+
+QUESTION QUALITY STANDARDS:
+- Use Professor Messer's specific terminology and explanations
+- Include distractors that test common misconceptions
+- Explanations should teach the concept, not just state the answer
+- Real-world scenarios that mirror actual Security+ exam questions
 
 OUTPUT FORMAT: Return a JSON array with this exact structure:
 {
   "questions": [
     {
-      "subdomain": "specific subdomain name",
+      "subdomain": "specific subdomain name from Professor Messer's content",
       "scenario": "detailed workplace scenario description",
       "question": "clear, specific question based on the scenario",
       "options": ["option A", "option B", "option C", "option D"],
       "answer": "A" | "B" | "C" | "D",
-      "explanation": "detailed explanation of why the answer is correct and others are wrong",
+      "explanation": "detailed explanation referencing Professor Messer's teaching points",
       "examObjective": "specific CompTIA objective from the list above",
       "keywords": ["keyword1", "keyword2", "keyword3"],
-      "studyNote": "optional study tip or memory aid"
+      "studyNote": "study tip using Professor Messer's memory aids or teaching style"
     }
   ]
 }
 
-Ensure questions are exam-appropriate difficulty and cover different aspects of the domain.`;
+Generate questions that Professor Messer himself would approve of for SY0-701 exam preparation.`;
 
   try {
     const openaiClient = getOpenAIClient();
@@ -144,7 +345,7 @@ Ensure questions are exam-appropriate difficulty and cover different aspects of 
       messages: [
         {
           role: "system",
-          content: "You are an expert Security+ exam question writer with deep knowledge of CompTIA SY0-701 objectives. Generate realistic, high-quality exam questions that test practical security knowledge."
+          content: "You are Professor Messer, the renowned Security+ instructor. You have deep expertise in CompTIA SY0-701 exam objectives and create questions that align perfectly with your teaching methodology. Your questions test practical understanding using real-world scenarios, include clear explanations that reinforce learning, and follow the exact format students will see on the actual exam."
         },
         {
           role: "user",
