@@ -79,25 +79,30 @@ export function useSecurityPlusStudy() {
     setIsGeneratingQuestions(true);
     try {
       const existingQuestionIds = generatedQuestions.map(q => q.id);
-      
-      const newQuestions: Question[] = [];
       const MAX_QUESTIONS_PER_REQUEST = 12; // Reduced to ensure OpenAI completes full responses
       
-      // Generate questions for each domain proportionally
-      for (const domain of domains) {
+      // Generate questions for all domains in parallel
+      const domainPromises = domains.map(async (domain) => {
         const questionsPerDomain = Math.ceil(count / domains.length);
+        const domainQuestions: Question[] = [];
         
-        // If questions needed exceed max, make multiple requests
+        // Create batches for this domain
+        const batches: number[] = [];
         let remainingQuestions = questionsPerDomain;
         while (remainingQuestions > 0) {
           const batchSize = Math.min(remainingQuestions, MAX_QUESTIONS_PER_REQUEST);
-          
+          batches.push(batchSize);
+          remainingQuestions -= batchSize;
+        }
+        
+        // Generate all batches for this domain in parallel
+        const batchPromises = batches.map(async (batchSize) => {
           const response = await fetch('/api/generate-questions', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
               domain,
-              existingQuestionIds: [...existingQuestionIds, ...newQuestions.map(q => q.id)],
+              existingQuestionIds: [...existingQuestionIds, ...domainQuestions.map(q => q.id)],
               count: batchSize
             })
           });
@@ -107,10 +112,15 @@ export function useSecurityPlusStudy() {
           }
           
           const data = await response.json();
-          newQuestions.push(...data.questions);
-          remainingQuestions -= batchSize;
-        }
-      }
+          return data.questions;
+        });
+        
+        const batchResults = await Promise.all(batchPromises);
+        return batchResults.flat();
+      });
+      
+      const domainResults = await Promise.all(domainPromises);
+      const newQuestions = domainResults.flat();
       
       // Store generated questions for future use
       setGeneratedQuestions(prev => [...prev, ...newQuestions]);
