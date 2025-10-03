@@ -16,11 +16,11 @@ export async function registerRoutes(app: Express): Promise<Server> {
 
       console.log(`[API] Generating ${count} questions for domain: ${domain}`);
 
-      // Validate input
-      if (!domain || !Array.isArray(existingQuestionIds) || !count || count < 1 || count > 30) {
+      // Validate input  
+      if (!domain || !Array.isArray(existingQuestionIds) || !count || count < 1 || count > 12) {
         console.error('[API] Invalid request parameters');
         return res.status(400).json({ 
-          error: "Invalid request. Provide domain, existingQuestionIds array, and count (1-30)" 
+          error: "Invalid request. Provide domain, existingQuestionIds array, and count (1-12)" 
         });
       }
 
@@ -42,7 +42,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
       const request: GenerationRequest = {
         domain,
         existingQuestionIds,
-        count: Math.min(count, 30) // Limit to 30 questions per request
+        count: Math.min(count, 12) // Limit to 12 questions per request for reliable completion
       };
 
       const startTime = Date.now();
