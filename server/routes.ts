@@ -15,10 +15,11 @@ export async function registerRoutes(app: Express): Promise<Server> {
       };
 
       console.log(`[API] Generating ${count} questions for domain: ${domain}`);
+      console.log(`[API] Request validation - domain: ${domain}, existingQuestionIds: ${Array.isArray(existingQuestionIds)} (length: ${existingQuestionIds?.length}), count: ${count}`);
 
       // Validate input  
       if (!domain || !Array.isArray(existingQuestionIds) || !count || count < 1 || count > 20) {
-        console.error('[API] Invalid request parameters');
+        console.error(`[API] Invalid request parameters - domain: ${!!domain}, isArray: ${Array.isArray(existingQuestionIds)}, count: ${count}, count>0: ${count > 0}, count<=20: ${count <= 20}`);
         return res.status(400).json({ 
           error: "Invalid request. Provide domain, existingQuestionIds array, and count (1-20)" 
         });
