@@ -81,27 +81,35 @@ export function useSecurityPlusStudy() {
       const existingQuestionIds = generatedQuestions.map(q => q.id);
       
       const newQuestions: Question[] = [];
+      const MAX_QUESTIONS_PER_REQUEST = 30;
       
       // Generate questions for each domain proportionally
       for (const domain of domains) {
         const questionsPerDomain = Math.ceil(count / domains.length);
         
-        const response = await fetch('/api/generate-questions', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            domain,
-            existingQuestionIds,
-            count: questionsPerDomain
-          })
-        });
-        
-        if (!response.ok) {
-          throw new Error(`Failed to generate questions for ${domain}`);
+        // If questions needed exceed max, make multiple requests
+        let remainingQuestions = questionsPerDomain;
+        while (remainingQuestions > 0) {
+          const batchSize = Math.min(remainingQuestions, MAX_QUESTIONS_PER_REQUEST);
+          
+          const response = await fetch('/api/generate-questions', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              domain,
+              existingQuestionIds: [...existingQuestionIds, ...newQuestions.map(q => q.id)],
+              count: batchSize
+            })
+          });
+          
+          if (!response.ok) {
+            throw new Error(`Failed to generate questions for ${domain}`);
+          }
+          
+          const data = await response.json();
+          newQuestions.push(...data.questions);
+          remainingQuestions -= batchSize;
         }
-        
-        const data = await response.json();
-        newQuestions.push(...data.questions);
       }
       
       // Store generated questions for future use

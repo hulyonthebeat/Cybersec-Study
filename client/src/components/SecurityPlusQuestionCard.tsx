@@ -214,8 +214,8 @@ export function SecurityPlusQuestionCard({
         </CardContent>
       </Card>
 
-      {/* Explanation - Always show after submission */}
-      {hasSubmitted && (
+      {/* Explanation - Only show in practice mode */}
+      {hasSubmitted && !isExamMode && (
         <Card className="bg-gray-900/50 border-gray-700">
           <CardHeader>
             <div className="flex items-center gap-2">

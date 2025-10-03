@@ -14,10 +14,13 @@ export async function registerRoutes(app: Express): Promise<Server> {
         count: number;
       };
 
+      console.log(`[API] Generating ${count} questions for domain: ${domain}`);
+
       // Validate input
-      if (!domain || !Array.isArray(existingQuestionIds) || !count || count < 1 || count > 10) {
+      if (!domain || !Array.isArray(existingQuestionIds) || !count || count < 1 || count > 30) {
+        console.error('[API] Invalid request parameters');
         return res.status(400).json({ 
-          error: "Invalid request. Provide domain, existingQuestionIds array, and count (1-10)" 
+          error: "Invalid request. Provide domain, existingQuestionIds array, and count (1-30)" 
         });
       }
 
@@ -30,6 +33,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
       ];
 
       if (!validDomains.includes(domain)) {
+        console.error(`[API] Invalid domain: ${domain}`);
         return res.status(400).json({ 
           error: `Invalid domain. Must be one of: ${validDomains.join(', ')}` 
         });
@@ -38,16 +42,20 @@ export async function registerRoutes(app: Express): Promise<Server> {
       const request: GenerationRequest = {
         domain,
         existingQuestionIds,
-        count: Math.min(count, 10) // Limit to 10 questions per request
+        count: Math.min(count, 30) // Limit to 30 questions per request
       };
 
+      const startTime = Date.now();
       const questions = await generateSecurityPlusQuestions(request);
+      const duration = Date.now() - startTime;
+      
+      console.log(`[API] Successfully generated ${questions.length} questions in ${duration}ms`);
       
       res.json({ questions });
     } catch (error) {
-      console.error('Question generation error:', error);
+      console.error('[API] Question generation error:', error);
       res.status(500).json({ 
-        error: "Failed to generate questions. Please try again." 
+        error: error instanceof Error ? error.message : "Failed to generate questions. Please try again." 
       });
     }
   });
