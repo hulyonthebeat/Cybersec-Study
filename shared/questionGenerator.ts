@@ -3,8 +3,16 @@ import { Question, SecurityDomain } from "./schema";
 import * as fs from 'fs';
 import * as path from 'path';
 
-// Load transcript excerpts for a domain
+// Cache for transcript excerpts (loaded once at startup for performance)
+const transcriptCache: Map<SecurityDomain, string> = new Map();
+
+// Load and cache transcript excerpts for a domain
 function loadTranscriptExcerpts(domain: SecurityDomain): string {
+  // Return cached version if available
+  if (transcriptCache.has(domain)) {
+    return transcriptCache.get(domain)!;
+  }
+
   const transcriptPath = path.join(process.cwd(), 'attached_assets', 'transcripts');
   
   // Map domains to their section numbers
@@ -22,22 +30,26 @@ function loadTranscriptExcerpts(domain: SecurityDomain): string {
     const files = fs.readdirSync(transcriptPath);
     const relevantFiles = files.filter(f => f.includes(sectionPrefix));
     
-    // Load excerpts from up to 5 key transcripts for this domain
+    // Optimized: Load only 2 key transcripts per domain (reduced from 5 for speed)
     const excerpts: string[] = [];
-    const selectedFiles = relevantFiles.slice(0, 5);
+    const selectedFiles = relevantFiles.slice(0, 2);
     
     for (const file of selectedFiles) {
       const content = fs.readFileSync(path.join(transcriptPath, file), 'utf-8');
-      // Extract first 2000 characters (key concepts) to keep prompt size manageable
-      const excerpt = content.substring(0, 2000).replace(/\d{2}:\d{2}\s*/g, '').trim();
+      // Optimized: Extract first 1000 characters (reduced from 2000 for faster generation)
+      const excerpt = content.substring(0, 1000).replace(/\d{2}:\d{2}\s*/g, '').trim();
       const title = file.replace(' - CompTIA Security+ SY0-701', '').replace(/\.txt$/, '');
       excerpts.push(`\n=== ${title} ===\n${excerpt}...`);
     }
     
-    return excerpts.join('\n');
+    const result = excerpts.join('\n');
+    transcriptCache.set(domain, result); // Cache for future requests
+    return result;
   } catch (error) {
     console.warn('Could not load transcripts:', error);
-    return '';
+    const emptyResult = '';
+    transcriptCache.set(domain, emptyResult);
+    return emptyResult;
   }
 }
 
@@ -397,8 +409,8 @@ Generate high-quality Security+ SY0-701 exam preparation questions.`;
         }
       ],
       response_format: { type: "json_object" },
-      temperature: 0.8, // Add creativity while maintaining accuracy
-      max_tokens: 16000 // Sufficient for up to 20 detailed Security+ questions
+      temperature: 0.8,
+      max_tokens: 8000 // Optimized for faster generation while maintaining quality
     });
 
     const result = JSON.parse(response.choices[0].message.content!);

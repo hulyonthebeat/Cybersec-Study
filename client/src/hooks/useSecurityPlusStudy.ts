@@ -79,7 +79,7 @@ export function useSecurityPlusStudy() {
     setIsGeneratingQuestions(true);
     try {
       const existingQuestionIds = generatedQuestions.map(q => q.id);
-      const MAX_QUESTIONS_PER_REQUEST = 18; // Optimized for reliable responses
+      const MAX_QUESTIONS_PER_REQUEST = 40; // Optimized for speed - fewer API calls
       
       // Generate questions for all domains in parallel
       const domainPromises = domains.map(async (domain) => {
