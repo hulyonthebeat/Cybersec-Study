@@ -4,7 +4,7 @@ This is a comprehensive Security+ SY0-701 exam preparation application that cove
 
 ## Recent Updates (October 2025)
 - **100% OpenAI-Powered Questions**: All questions are now dynamically generated using OpenAI GPT-4o for unlimited unique content
-- **Professor Messer Integration (Oct 3)**: Enhanced question generator with Professor Messer's SY0-701 course content as authoritative reference for improved accuracy and exam alignment
+- **Professor Messer Integration (Oct 3)**: Enhanced question generator with Professor Messer's SY0-701 course notes AND video transcripts (all 121 videos) as authoritative reference for maximum accuracy and authentic exam alignment
 - **Fresh Questions Every Session**: Each study session generates completely new questions from OpenAI API
 - **Enhanced Randomization**: Implemented crypto-based randomization for truly random question and answer option shuffling
 - **Streamlined Study Modes**: Removed "Review" mode, focusing on Practice (with explanations) and Exam Simulation (timed, no explanations)
@@ -53,12 +53,13 @@ Preferred communication style: Simple, everyday language.
 
 ## Data Layer
 - **Dynamic Question Generation**: Questions generated on-demand from OpenAI API for each study session
-- **Professor Messer Content Integration**: Question generator uses Professor Messer's SY0-701 course material as authoritative reference, ensuring questions align with his teaching methodology, terminology, and exam preparation approach
-- **Domain-Specific Knowledge Base**: Each of the 5 Security+ domains includes Professor Messer's key teaching points covering security controls, threat actors, architecture patterns, security operations, and governance concepts
+- **Professor Messer Content Integration**: Question generator uses Professor Messer's SY0-701 course notes AND video transcripts (all 121 videos) as authoritative reference, ensuring questions align with his teaching methodology, terminology, and exam preparation approach
+- **Video Transcript Analysis**: For each domain, the system loads relevant video transcript excerpts to provide OpenAI with Professor Messer's exact spoken explanations and teaching style
+- **Domain-Specific Knowledge Base**: Each of the 5 Security+ domains includes Professor Messer's key teaching points from both written notes and video content covering security controls, threat actors, architecture patterns, security operations, and governance concepts
 - **Question Caching**: Generated questions are cached in memory to avoid duplicate API calls within a session
 - **Study Session Management**: Real-time tracking of user progress, answers, and performance metrics
 - **Type Safety**: Full TypeScript coverage with Zod schemas for runtime validation of study data
-- **OpenAI Integration**: GPT-4o model acts as "Professor Messer" when generating questions, using his specific terminology (CIA Triad, Security Control Types, Zero Trust, etc.) and teaching style
+- **OpenAI Integration**: GPT-4o model acts as "Professor Messer" when generating questions, using his specific terminology (CIA Triad, Security Control Types, Zero Trust, etc.), phrasing from video transcripts, and teaching style
 
 ## Backend Architecture
 - **Express.js Server**: Minimal REST API server with middleware for development
