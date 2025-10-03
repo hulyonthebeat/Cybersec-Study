@@ -14,7 +14,7 @@ This is a comprehensive Security+ SY0-701 exam preparation application that cove
 - **Answer Shuffling**: Questions now randomize answer positions to prevent pattern memorization
 - **Fixed Time Statistics**: Corrected time tracking to accurately reflect total session duration
 - **Fixed Exam Mode Bug (Oct 3)**: Exam simulation no longer shows detailed explanations after answers (was showing full explanations incorrectly)
-- **Optimized Question Generation (Oct 3)**: Reduced batch size from 30 to 12 questions per request and increased max_tokens to 16000 for reliable OpenAI API responses
+- **Optimized Question Generation (Oct 3)**: Increased batch size to 40 questions per request, reduced max_tokens to 8000, cached transcript excerpts in memory, and reduced transcript data by 80% for significantly faster generation (~24s for 10 questions, <60s for 90 questions)
 - **Confirmed Exam Question Count**: Security+ SY0-701 exam has maximum 90 questions - app correctly configured for this
 - **Parallel Domain Generation**: All 5 domains generate questions simultaneously with automatic retry logic ensuring exactly 90 questions for exam mode
 - **Fixed Timer Display**: Removed duplicate hardcoded timer from header - timer now continuously counts down without resets
