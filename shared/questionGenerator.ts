@@ -382,7 +382,7 @@ OUTPUT FORMAT: Return a JSON array with this exact structure:
       "subdomain": "specific subdomain name from Professor Messer's content",
       "scenario": "detailed workplace scenario description",
       "question": "clear, specific question based on the scenario",
-      "options": ["option A", "option B", "option C", "option D"],
+      "options": ["option text without letter prefix", "option text without letter prefix", "option text without letter prefix", "option text without letter prefix"],
       "answer": "A" | "B" | "C" | "D",
       "explanation": "clear educational explanation of why this answer is correct and why the other options are incorrect - do NOT mention Professor Messer or attribute information to him",
       "examObjective": "specific CompTIA objective from the list above",
@@ -391,6 +391,8 @@ OUTPUT FORMAT: Return a JSON array with this exact structure:
     }
   ]
 }
+
+IMPORTANT: Do NOT include letter prefixes (A., B., C., D.) in the option text. Just provide the answer text itself. The UI will add the letters automatically.
 
 Generate high-quality Security+ SY0-701 exam preparation questions.`;
 
@@ -425,13 +427,18 @@ Generate high-quality Security+ SY0-701 exam preparation questions.`;
       const timestamp = Date.now();
       const id = `${domainPrefix}-gen-${timestamp}-${index}`;
 
+      // Clean up options: remove any letter prefixes (A., B., C., D.) that OpenAI might have included
+      const cleanOptions = q.options.map(option => 
+        option.replace(/^[A-D][\.\)]\s*/, '').trim()
+      );
+
       return {
         id,
         domain: request.domain,
         subdomain: q.subdomain,
         scenario: q.scenario,
         question: q.question,
-        options: q.options,
+        options: cleanOptions,
         answer: q.answer,
         explanation: q.explanation,
         examObjective: q.examObjective,
