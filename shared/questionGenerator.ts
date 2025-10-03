@@ -78,7 +78,7 @@ export interface GeneratedQuestionData {
   scenario: string;
   question: string;
   options: string[];
-  answer: 'A' | 'B' | 'C' | 'D';
+  correctAnswerIndex: number;
   explanation: string;
   examObjective: string;
   keywords: string[];
@@ -382,8 +382,8 @@ OUTPUT FORMAT: Return a JSON array with this exact structure:
       "subdomain": "specific subdomain name from Professor Messer's content",
       "scenario": "detailed workplace scenario description",
       "question": "clear, specific question based on the scenario",
-      "options": ["option text without letter prefix", "option text without letter prefix", "option text without letter prefix", "option text without letter prefix"],
-      "answer": "A" | "B" | "C" | "D",
+      "options": ["concise answer", "concise answer", "concise answer", "concise answer"],
+      "correctAnswerIndex": 0 | 1 | 2 | 3,
       "explanation": "clear educational explanation of why this answer is correct and why the other options are incorrect - do NOT mention Professor Messer or attribute information to him",
       "examObjective": "specific CompTIA objective from the list above",
       "keywords": ["keyword1", "keyword2", "keyword3"],
@@ -392,7 +392,13 @@ OUTPUT FORMAT: Return a JSON array with this exact structure:
   ]
 }
 
-IMPORTANT: Do NOT include letter prefixes (A., B., C., D.) in the option text. Just provide the answer text itself. The UI will add the letters automatically.
+CRITICAL REQUIREMENTS FOR OPTIONS:
+- Do NOT include letter prefixes (A., B., C., D.) in the option text
+- Options should be CONCISE - just the answer term/technology/concept itself
+- Do NOT add explanations, descriptions, or additional context to options
+- Examples of GOOD options: "Phishing", "TLS", "Firewall rule", "AES-256"
+- Examples of BAD options: "Phishing; to steal credentials", "TLS (Transport Layer Security)", "Firewall rule; to block traffic"
+- Save all explanations and context for the "explanation" field only
 
 Generate high-quality Security+ SY0-701 exam preparation questions.`;
 
@@ -421,6 +427,11 @@ Generate high-quality Security+ SY0-701 exam preparation questions.`;
       throw new Error('Invalid response format from OpenAI');
     }
 
+    // Log first question for debugging
+    if (result.questions.length > 0) {
+      console.log('[QuestionGen] Sample question from OpenAI:', JSON.stringify(result.questions[0], null, 2));
+    }
+
     // Generate unique IDs and format questions
     const questions: Question[] = result.questions.map((q: GeneratedQuestionData, index: number) => {
       const domainPrefix = request.domain.split('-').map(word => word[0]).join('');
@@ -432,6 +443,11 @@ Generate high-quality Security+ SY0-701 exam preparation questions.`;
         option.replace(/^[A-D][\.\)]\s*/, '').trim()
       );
 
+      // Convert correctAnswerIndex (0-3) to letter (A-D)
+      const answerLetters: ('A' | 'B' | 'C' | 'D')[] = ['A', 'B', 'C', 'D'];
+      const answerIndex = Math.max(0, Math.min(3, q.correctAnswerIndex)); // Clamp to 0-3
+      const answer = answerLetters[answerIndex];
+
       return {
         id,
         domain: request.domain,
@@ -439,7 +455,7 @@ Generate high-quality Security+ SY0-701 exam preparation questions.`;
         scenario: q.scenario,
         question: q.question,
         options: cleanOptions,
-        answer: q.answer,
+        answer,
         explanation: q.explanation,
         examObjective: q.examObjective,
         keywords: q.keywords,
