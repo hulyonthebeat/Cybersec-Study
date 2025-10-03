@@ -153,7 +153,7 @@ Ensure questions are exam-appropriate difficulty and cover different aspects of 
       ],
       response_format: { type: "json_object" },
       temperature: 0.8, // Add creativity while maintaining accuracy
-      max_tokens: 16000 // Increased to reliably handle up to 30 detailed questions
+      max_tokens: 16000 // Sufficient for up to 20 detailed Security+ questions
     });
 
     const result = JSON.parse(response.choices[0].message.content!);

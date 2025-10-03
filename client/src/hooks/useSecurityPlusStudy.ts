@@ -79,7 +79,7 @@ export function useSecurityPlusStudy() {
     setIsGeneratingQuestions(true);
     try {
       const existingQuestionIds = generatedQuestions.map(q => q.id);
-      const MAX_QUESTIONS_PER_REQUEST = 12; // Reduced to ensure OpenAI completes full responses
+      const MAX_QUESTIONS_PER_REQUEST = 20; // Increased for faster generation with fewer API calls
       
       // Generate questions for all domains in parallel
       const domainPromises = domains.map(async (domain) => {
