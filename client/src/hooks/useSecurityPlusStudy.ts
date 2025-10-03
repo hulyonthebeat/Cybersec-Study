@@ -149,7 +149,7 @@ export function useSecurityPlusStudy() {
 
   const filterQuestions = useCallback(async (config: StudyModeConfig): Promise<Question[]> => {
     // Always generate fresh questions from OpenAI for each session
-    console.log(`Generating ${config.questionCount} new questions from OpenAI...`);
+    console.log(`Fetching ${config.questionCount} questions (database-first, OpenAI fallback)...`);
     
     try {
       // Generate all questions fresh from OpenAI
