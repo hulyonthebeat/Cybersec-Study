@@ -79,24 +79,24 @@ export function useSecurityPlusStudy() {
     setIsGeneratingQuestions(true);
     try {
       const existingQuestionIds = generatedQuestions.map(q => q.id);
-      const MAX_QUESTIONS_PER_REQUEST = 20; // Increased for faster generation with fewer API calls
+      const MAX_QUESTIONS_PER_REQUEST = 18; // Optimized for reliable responses
       
       // Generate questions for all domains in parallel
       const domainPromises = domains.map(async (domain) => {
         const questionsPerDomain = Math.ceil(count / domains.length);
         const domainQuestions: Question[] = [];
         
-        // Create batches for this domain
-        const batches: number[] = [];
-        let remainingQuestions = questionsPerDomain;
-        while (remainingQuestions > 0) {
-          const batchSize = Math.min(remainingQuestions, MAX_QUESTIONS_PER_REQUEST);
-          batches.push(batchSize);
-          remainingQuestions -= batchSize;
-        }
+        // Keep generating until we have enough questions
+        let attempts = 0;
+        const maxAttempts = 5;
         
-        // Generate all batches for this domain in parallel
-        const batchPromises = batches.map(async (batchSize) => {
+        while (domainQuestions.length < questionsPerDomain && attempts < maxAttempts) {
+          attempts++;
+          const needed = questionsPerDomain - domainQuestions.length;
+          const batchSize = Math.min(needed, MAX_QUESTIONS_PER_REQUEST);
+          
+          console.log(`[Generate] ${domain} attempt ${attempts}: need ${needed}, requesting ${batchSize}, have ${domainQuestions.length}`);
+          
           const response = await fetch('/api/generate-questions', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
@@ -108,19 +108,32 @@ export function useSecurityPlusStudy() {
           });
           
           if (!response.ok) {
+            const errorText = await response.text();
+            console.error(`[Generate] Failed for ${domain}:`, errorText);
             throw new Error(`Failed to generate questions for ${domain}`);
           }
           
           const data = await response.json();
-          return data.questions;
-        });
+          const questions = data.questions || [];
+          
+          console.log(`[Generate] ${domain} attempt ${attempts}: requested ${batchSize}, got ${questions.length}`);
+          
+          if (questions.length === 0) {
+            console.warn(`[Generate] OpenAI returned 0 questions for ${domain}, attempt ${attempts}/${maxAttempts}`);
+            break; // Stop if OpenAI returns nothing
+          }
+          
+          domainQuestions.push(...questions);
+        }
         
-        const batchResults = await Promise.all(batchPromises);
-        return batchResults.flat();
+        console.log(`[Generate] Domain ${domain}: target ${questionsPerDomain}, final count ${domainQuestions.length}, attempts ${attempts}`);
+        return domainQuestions;
       });
       
       const domainResults = await Promise.all(domainPromises);
       const newQuestions = domainResults.flat();
+      
+      console.log(`[Generate] Total: requested ${count}, got ${newQuestions.length}`);
       
       // Store generated questions for future use
       setGeneratedQuestions(prev => [...prev, ...newQuestions]);

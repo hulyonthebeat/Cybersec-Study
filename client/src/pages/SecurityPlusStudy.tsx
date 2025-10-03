@@ -128,13 +128,6 @@ export default function SecurityPlusStudy() {
                     <span className="text-white">{studySession.correctAnswers}</span>
                     <span className="text-gray-400">correct</span>
                   </div>
-                  
-                  {studySession.timeLimit && (
-                    <div className="flex items-center gap-1">
-                      <Clock className="w-4 h-4 text-blue-400" />
-                      <span className="text-white">90:00</span>
-                    </div>
-                  )}
                 </div>
               </div>
             )}
