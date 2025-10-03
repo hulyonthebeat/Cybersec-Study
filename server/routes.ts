@@ -3,9 +3,17 @@ import { createServer, type Server } from "http";
 import { storage } from "./storage";
 import { generateSecurityPlusQuestions, type GenerationRequest } from "../shared/questionGenerator";
 import { SecurityDomain } from "../client/src/types/securityPlus";
+import { neon } from '@neondatabase/serverless';
+import { drizzle } from 'drizzle-orm/neon-http';
+import { questions } from '../shared/schema';
+import { eq, sql as drizzleSql } from 'drizzle-orm';
+import type { Question } from '../shared/schema';
+
+const dbSql = neon(process.env.DATABASE_URL!);
+const db = drizzle(dbSql);
 
 export async function registerRoutes(app: Express): Promise<Server> {
-  // Question generation endpoint
+  // Question fetching endpoint (database first, OpenAI fallback)
   app.post("/api/generate-questions", async (req, res) => {
     try {
       const { domain, existingQuestionIds, count } = req.body as {
@@ -14,14 +22,13 @@ export async function registerRoutes(app: Express): Promise<Server> {
         count: number;
       };
 
-      console.log(`[API] Generating ${count} questions for domain: ${domain}`);
-      console.log(`[API] Request validation - domain: ${domain}, existingQuestionIds: ${Array.isArray(existingQuestionIds)} (length: ${existingQuestionIds?.length}), count: ${count}`);
+      console.log(`[API] Fetching ${count} questions for domain: ${domain}`);
 
       // Validate input  
-      if (!domain || !Array.isArray(existingQuestionIds) || !count || count < 1 || count > 18) {
-        console.error(`[API] Invalid request parameters - domain: ${!!domain}, isArray: ${Array.isArray(existingQuestionIds)}, count: ${count}`);
+      if (!domain || !Array.isArray(existingQuestionIds) || !count || count < 1) {
+        console.error(`[API] Invalid request parameters`);
         return res.status(400).json({ 
-          error: "Invalid request. Provide domain, existingQuestionIds array, and count (1-18)" 
+          error: "Invalid request. Provide domain, existingQuestionIds array, and count" 
         });
       }
 
@@ -40,23 +47,65 @@ export async function registerRoutes(app: Express): Promise<Server> {
         });
       }
 
-      const request: GenerationRequest = {
-        domain,
-        existingQuestionIds,
-        count: Math.min(count, 18) // Limit to 18 questions per request for reliable completion
-      };
-
       const startTime = Date.now();
-      const questions = await generateSecurityPlusQuestions(request);
+      let fetchedQuestions: Question[] = [];
+
+      // STEP 1: Try to fetch from database
+      try {
+        const dbQuestions = await db
+          .select()
+          .from(questions)
+          .where(eq(questions.domain, domain))
+          .orderBy(drizzleSql`RANDOM()`)
+          .limit(count);
+
+        // Convert database format to Question format
+        fetchedQuestions = dbQuestions
+          .filter(q => !existingQuestionIds.includes(q.id))
+          .map(q => ({
+            id: q.id,
+            domain: q.domain as SecurityDomain,
+            subdomain: q.subdomain,
+            scenario: q.scenario,
+            question: q.question,
+            options: [q.optionA, q.optionB, q.optionC, q.optionD],
+            answer: q.answer as 'A' | 'B' | 'C' | 'D',
+            explanation: q.explanation,
+            examObjective: q.examObjective,
+            keywords: JSON.parse(q.keywords),
+            studyNote: q.studyNote || undefined
+          }));
+
+        console.log(`[API] Found ${fetchedQuestions.length} questions in database for ${domain}`);
+      } catch (dbError) {
+        console.error('[API] Database error:', dbError);
+      }
+
+      // STEP 2: If not enough questions in database, use OpenAI fallback
+      if (fetchedQuestions.length < count) {
+        const remaining = count - fetchedQuestions.length;
+        console.log(`[API] Need ${remaining} more questions, using OpenAI fallback...`);
+
+        const request: GenerationRequest = {
+          domain,
+          existingQuestionIds: [...existingQuestionIds, ...fetchedQuestions.map(q => q.id)],
+          count: remaining
+        };
+
+        const generatedQuestions = await generateSecurityPlusQuestions(request);
+        fetchedQuestions.push(...generatedQuestions);
+        
+        console.log(`[API] Generated ${generatedQuestions.length} questions from OpenAI`);
+      }
+
       const duration = Date.now() - startTime;
+      console.log(`[API] Successfully fetched ${fetchedQuestions.length} questions in ${duration}ms`);
       
-      console.log(`[API] Successfully generated ${questions.length} questions in ${duration}ms`);
-      
-      res.json({ questions });
+      res.json({ questions: fetchedQuestions.slice(0, count) });
     } catch (error) {
-      console.error('[API] Question generation error:', error);
+      console.error('[API] Question fetch error:', error);
       res.status(500).json({ 
-        error: error instanceof Error ? error.message : "Failed to generate questions. Please try again." 
+        error: error instanceof Error ? error.message : "Failed to fetch questions. Please try again." 
       });
     }
   });
