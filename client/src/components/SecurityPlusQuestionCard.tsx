@@ -109,6 +109,25 @@ export function SecurityPlusQuestionCard({
     }
   };
 
+  const getCorrectAnswerText = () => {
+    const answerIndex = ['A', 'B', 'C', 'D'].indexOf(question.answer);
+    if (answerIndex === -1 || !question.options[answerIndex]) {
+      console.error('Invalid answer:', question.answer, 'Options:', question.options);
+      return 'Error: Invalid answer';
+    }
+    return question.options[answerIndex];
+  };
+
+  const getSelectedAnswerText = () => {
+    if (!selectedAnswer) return 'N/A';
+    const answerIndex = ['A', 'B', 'C', 'D'].indexOf(selectedAnswer);
+    if (answerIndex === -1 || !question.options[answerIndex]) {
+      console.error('Invalid selected answer:', selectedAnswer, 'Options:', question.options);
+      return 'Error: Invalid selection';
+    }
+    return question.options[answerIndex];
+  };
+
   return (
     <div className="max-w-4xl mx-auto space-y-6">
       {/* Question Header */}
@@ -231,15 +250,21 @@ export function SecurityPlusQuestionCard({
           <CardContent>
             <div className="space-y-4">
               {/* Result Summary */}
-              <div className={`p-4 rounded-lg border-l-4 ${
-                selectedAnswer === question.answer 
-                  ? 'bg-green-900/20 border-green-500' 
-                  : 'bg-red-900/20 border-red-500'
-              }`}>
-                <p className={`font-medium ${selectedAnswer === question.answer ? 'text-green-400' : 'text-red-400'}`}>
+              <div 
+                className={`p-4 rounded-lg border-l-4 ${
+                  selectedAnswer === question.answer 
+                    ? 'bg-green-900/20 border-green-500' 
+                    : 'bg-red-900/20 border-red-500'
+                }`}
+                data-testid="answer-feedback"
+              >
+                <p 
+                  className={`font-medium ${selectedAnswer === question.answer ? 'text-green-400' : 'text-red-400'}`}
+                  data-testid="answer-result-text"
+                >
                   {selectedAnswer === question.answer 
-                    ? `You selected "${selectedAnswer ? question.options[['A', 'B', 'C', 'D'].indexOf(selectedAnswer)] : 'N/A'}" - This is correct!`
-                    : `You selected "${selectedAnswer ? question.options[['A', 'B', 'C', 'D'].indexOf(selectedAnswer)] : 'N/A'}" - The correct answer is "${question.options[['A', 'B', 'C', 'D'].indexOf(question.answer)]}"`
+                    ? `You selected "${getSelectedAnswerText()}" - This is correct!`
+                    : `You selected "${getSelectedAnswerText()}" - The correct answer is "${getCorrectAnswerText()}"`
                   }
                 </p>
               </div>

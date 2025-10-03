@@ -349,7 +349,7 @@ REQUIREMENTS:
 - Follow the official CompTIA Security+ SY0-701 exam format exactly
 - Questions MUST be scenario-based with realistic workplace situations
 - Each question should have exactly 4 multiple choice options (A, B, C, D)
-- One correct answer with detailed explanation referencing Professor Messer's teaching points
+- One correct answer with clear educational explanation
 - Include relevant exam objective from: ${domain.objectives.join(', ')}
 - Use subdomains from: ${domain.subdomains.join(', ')}
 - Questions should test practical application, not just memorization
@@ -372,15 +372,15 @@ OUTPUT FORMAT: Return a JSON array with this exact structure:
       "question": "clear, specific question based on the scenario",
       "options": ["option A", "option B", "option C", "option D"],
       "answer": "A" | "B" | "C" | "D",
-      "explanation": "detailed explanation referencing Professor Messer's teaching points",
+      "explanation": "clear educational explanation of why this answer is correct and why the other options are incorrect - do NOT mention Professor Messer or attribute information to him",
       "examObjective": "specific CompTIA objective from the list above",
       "keywords": ["keyword1", "keyword2", "keyword3"],
-      "studyNote": "study tip using Professor Messer's memory aids or teaching style"
+      "studyNote": "helpful study tip or memory aid - do NOT mention Professor Messer"
     }
   ]
 }
 
-Generate questions that Professor Messer himself would approve of for SY0-701 exam preparation.`;
+Generate high-quality Security+ SY0-701 exam preparation questions.`;
 
   try {
     const openaiClient = getOpenAIClient();
@@ -389,7 +389,7 @@ Generate questions that Professor Messer himself would approve of for SY0-701 ex
       messages: [
         {
           role: "system",
-          content: "You are Professor Messer, the renowned Security+ instructor. You have deep expertise in CompTIA SY0-701 exam objectives and create questions that align perfectly with your teaching methodology. Your questions test practical understanding using real-world scenarios, include clear explanations that reinforce learning, and follow the exact format students will see on the actual exam."
+          content: "You are an expert Security+ SY0-701 exam question generator. You have deep expertise in CompTIA SY0-701 exam objectives and create high-quality practice questions. Your questions test practical understanding using real-world scenarios, include clear educational explanations that reinforce learning, and follow the exact format students will see on the actual exam. When providing explanations, explain concepts directly without attributing information to any specific instructor or source."
         },
         {
           role: "user",

@@ -18,6 +18,8 @@ This is a comprehensive Security+ SY0-701 exam preparation application that cove
 - **Confirmed Exam Question Count**: Security+ SY0-701 exam has maximum 90 questions - app correctly configured for this
 - **Parallel Domain Generation**: All 5 domains generate questions simultaneously with automatic retry logic ensuring exactly 90 questions for exam mode
 - **Fixed Timer Display**: Removed duplicate hardcoded timer from header - timer now continuously counts down without resets
+- **Direct Explanations (Oct 3)**: Removed Professor Messer attribution from answer explanations - explanations now provide direct educational content without mentioning the source material
+- **Fixed Answer Display Bug (Oct 3)**: Corrected issue where correct answer was showing as 'undefined' in feedback - now properly displays the actual answer text with error handling
 
 # User Preferences
 
