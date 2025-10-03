@@ -4,6 +4,7 @@ This is a comprehensive Security+ SY0-701 exam preparation application that cove
 
 ## Recent Updates (October 2025)
 - **100% OpenAI-Powered Questions**: All questions are now dynamically generated using OpenAI GPT-4o for unlimited unique content
+- **Professor Messer Integration (Oct 3)**: Enhanced question generator with Professor Messer's SY0-701 course content as authoritative reference for improved accuracy and exam alignment
 - **Fresh Questions Every Session**: Each study session generates completely new questions from OpenAI API
 - **Enhanced Randomization**: Implemented crypto-based randomization for truly random question and answer option shuffling
 - **Streamlined Study Modes**: Removed "Review" mode, focusing on Practice (with explanations) and Exam Simulation (timed, no explanations)
@@ -15,6 +16,8 @@ This is a comprehensive Security+ SY0-701 exam preparation application that cove
 - **Fixed Exam Mode Bug (Oct 3)**: Exam simulation no longer shows detailed explanations after answers (was showing full explanations incorrectly)
 - **Optimized Question Generation (Oct 3)**: Reduced batch size from 30 to 12 questions per request and increased max_tokens to 16000 for reliable OpenAI API responses
 - **Confirmed Exam Question Count**: Security+ SY0-701 exam has maximum 90 questions - app correctly configured for this
+- **Parallel Domain Generation**: All 5 domains generate questions simultaneously with automatic retry logic ensuring exactly 90 questions for exam mode
+- **Fixed Timer Display**: Removed duplicate hardcoded timer from header - timer now continuously counts down without resets
 
 # User Preferences
 
@@ -50,10 +53,12 @@ Preferred communication style: Simple, everyday language.
 
 ## Data Layer
 - **Dynamic Question Generation**: Questions generated on-demand from OpenAI API for each study session
+- **Professor Messer Content Integration**: Question generator uses Professor Messer's SY0-701 course material as authoritative reference, ensuring questions align with his teaching methodology, terminology, and exam preparation approach
+- **Domain-Specific Knowledge Base**: Each of the 5 Security+ domains includes Professor Messer's key teaching points covering security controls, threat actors, architecture patterns, security operations, and governance concepts
 - **Question Caching**: Generated questions are cached in memory to avoid duplicate API calls within a session
 - **Study Session Management**: Real-time tracking of user progress, answers, and performance metrics
 - **Type Safety**: Full TypeScript coverage with Zod schemas for runtime validation of study data
-- **OpenAI Integration**: GPT-4o model generates exam-appropriate questions following CompTIA Security+ SY0-701 standards
+- **OpenAI Integration**: GPT-4o model acts as "Professor Messer" when generating questions, using his specific terminology (CIA Triad, Security Control Types, Zero Trust, etc.) and teaching style
 
 ## Backend Architecture
 - **Express.js Server**: Minimal REST API server with middleware for development
