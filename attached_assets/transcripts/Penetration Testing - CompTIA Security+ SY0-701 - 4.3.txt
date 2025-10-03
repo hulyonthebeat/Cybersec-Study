@@ -1,0 +1,268 @@
+00:02 Penetration testing
+or pen testing
+00:04 is a process where we simulate
+an attack on our own systems.
+00:09 This is very similar to
+the process we follow
+00:11 with vulnerability scanning.
+00:13 Except with penetration
+testing, we're
+00:15 performing actual exploits
+to see if we can gain access.
+00:19 Some organizations perform
+standardized penetration
+00:22 testing on regular intervals.
+00:24 And this may be not only a
+good security best practice,
+00:27 but it may be mandated depending
+on the type of business it is.
+00:31 If you'd like a good overview
+of the pen testing process,
+00:34 I'd recommend looking into the
+National Institute of Standards
+00:37 and Technology.
+00:38 That would be NIST.
+00:39 They have a document
+called The Technical Guide
+00:41 to Information Security
+Testing and Assessment.
+00:44 If you'd like a
+download of that,
+00:46 there's a link available at
+professormesser.link/800115.
+00:52 Before anyone starts performing
+the first penetration test,
+00:55 we first need to understand
+the rules of engagement.
+00:58 The rules of engagement
+are a formal list
+01:00 of rules that are written out
+so that everyone understands
+01:03 the scope and the
+purpose of this testing.
+01:06 For example, it might
+be useful to know
+01:08 when penetration testing is
+allowed in your environment.
+01:11 The type of tests may be things
+like an on-site physical breach
+01:14 to see if someone can get
+into the actual building,
+01:17 or maybe someone's performing
+an internal penetration test
+01:20 or external test from
+outside of the facility.
+01:23 These rules of
+engagement might also
+01:25 define in what hours would
+be appropriate to perform
+01:29 these tests.
+01:29 Some organizations
+would prefer not
+01:31 having any type of pen testing
+occurring during business
+01:34 hours, and they might
+specify perhaps after 6:00 PM
+01:37 local time only.
+01:39 There are also
+detailed breakdowns
+01:41 of exactly what systems
+are allowed to be tested.
+01:44 For example, there might be
+specific IP address ranges.
+01:47 There might also be
+emergency contacts
+01:49 listed in the
+rules of engagement
+01:51 so that everyone
+knows who to contact
+01:53 in case of any questions.
+01:54 Occasionally, a
+penetration test will
+01:56 uncover sensitive information.
+01:58 So it's useful to know exactly
+how to handle that data,
+02:01 and we can document that also
+in the rules of engagement.
+02:04 And it's also important
+that everyone understands
+02:07 exactly what systems are
+in scope for this test
+02:10 and which systems
+are out of scope
+02:12 and should not be touched.
+02:13 We want to be sure that we're
+testing the right systems,
+02:16 but we also want to be sure that
+our production systems stay up
+02:19 and running.
+02:20 Now it's time to perform
+the penetration test.
+02:22 Our objective, of
+course, is to try
+02:24 to take advantage of these
+known vulnerabilities
+02:27 to gain access to a system.
+02:29 One of the challenges
+with this is the process
+02:31 of exploiting a vulnerability
+could also cause
+02:34 that system or service to fail.
+02:37 This is one of the
+reasons we document
+02:39 all of that information
+in our rules of engagement
+02:41 so that we're not bringing
+down any systems that
+02:43 might be considered critical.
+02:45 For example, during
+the process of trying
+02:47 to gain a privilege
+escalation, we
+02:48 might choose to use
+a buffer overflow.
+02:50 But unfortunately, that
+buffer overflow process
+02:53 may cause an instability
+in the system
+02:55 and cause that operating
+system to crash.
+02:57 And on a single system, there
+might be multiple exploits
+03:01 that you might want to try.
+03:02 You might want to use
+password brute force attacks.
+03:05 There could be
+social engineering.
+03:06 You might use
+database injections
+03:08 or perhaps buffer overflows.
+03:10 Some of these vulnerabilities
+are very technical
+03:13 and require access
+to the system,
+03:15 whereas others like
+social engineering
+03:17 may all be done over the phone.
+03:19 Ultimately, we want to
+see if we can gain access
+03:22 to these systems.
+03:23 If we can exploit
+those vulnerabilities,
+03:25 then it's entirely possible
+that a third-party attacker
+03:28 can do that as well.
+03:30 Getting access to a system
+is really the first step
+03:33 in a much larger process.
+03:35 Of course, we want to
+find an exploit that
+03:38 allows us to take advantage of
+a known vulnerability and gain
+03:41 access to a system.
+03:42 Once we gain access
+to the system,
+03:44 our work has really
+just started.
+03:46 At that point, we want to
+use that system as a jumping
+03:49 off point where we can laterally
+move from one device to another
+03:53 now that we are
+inside the network.
+03:55 We also want to be sure that
+we're able to get access
+03:58 to the system again.
+03:59 And we may not want to use that
+same vulnerability to do it,
+04:02 especially if we're
+concerned that they
+04:04 may close that vulnerability
+with a software patch.
+04:06 Instead, we may want to
+create a backdoor for ourself.
+04:10 We might want to add our
+own account on the system
+04:12 or change the default passwords
+for an existing account.
+04:15 If you're on the
+outside of a network,
+04:17 there are often firewalls
+and other security systems
+04:20 preventing access to the inside.
+04:22 But once you get that
+first inside access,
+04:25 you can use that
+as a pivot point
+04:27 to be able to gain access
+to other systems that
+04:30 are inside the network.
+04:32 Many attackers will set up that
+system as a relay or a proxy.
+04:36 So they would use that initial
+system as their starting point
+04:39 and use that as a way that they
+could jump to other systems
+04:42 within the same network.
+04:44 If you look through a list of
+CVEs or any vulnerability list,
+04:48 you'll see a constant flow of
+updated vulnerabilities that
+04:52 are made public.
+04:53 Although this vulnerability
+has been made public,
+04:56 there have been a lot of work
+prior to that date making sure
+04:59 that the software
+could be patched
+05:01 and perhaps releasing a
+patch for that vulnerability.
+05:04 This means a researcher had
+to identify that vulnerability
+05:07 and then show that
+vulnerability to the software
+05:10 developer or the manufacturer.
+05:12 From that point,
+the manufacturer
+05:14 will need to update their
+code, test the code,
+05:17 and then publish an updated
+version of that software
+05:20 without the vulnerability.
+05:22 This process
+obviously takes time.
+05:24 So it may be weeks or even
+months between the time
+05:27 that a researcher identifies
+a vulnerability to the time
+05:30 that a patch for that
+vulnerability is available.
+05:33 Only after the
+patch is released is
+05:35 that information made public
+and put into a CVE list.
+05:38 This process is often
+encouraged through the use
+05:41 of bug bounties.
+05:42 Bug bounties are rewards for
+someone finding a vulnerability
+05:46 in this software.
+05:47 Usually, it's the software
+developer or manufacturer
+05:50 that provides the funding
+for these bug bounties.
+05:52 The process usually
+works by the researcher
+05:55 identifying a vulnerability
+with that software
+05:57 and bringing it to the attention
+of the software developer.
+06:00 From there, the developer
+spends time creating a fix
+06:03 and making that fix public.
+06:04 And at that point,
+the vulnerability
+06:06 and the mitigation
+for that vulnerability
+06:09 can be made public
+to everyone else.

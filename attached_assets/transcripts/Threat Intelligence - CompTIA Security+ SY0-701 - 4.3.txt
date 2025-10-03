@@ -1,0 +1,213 @@
+00:02 As an IT security
+professional, you'll
+00:04 be expected to always
+keep up to date
+00:06 with the latest
+threats that could
+00:07 be affecting your organization.
+00:09 You not only need to
+know about the threats,
+00:11 you also need to
+know about the threat
+00:13 actors, which might tell you
+where a threat would originate.
+00:16 Fortunately, there is
+a lot of information
+00:18 on the internet that can inform
+you about the different hacker
+00:21 groups and help you understand
+the different tools that they
+00:23 might use to attack a network.
+00:25 You can then make your
+security decisions
+00:28 based on this intelligence.
+00:29 If you need additional
+security tools,
+00:31 or you want to get trained on
+different types of security
+00:34 techniques, you may be able
+to specify what type of tools
+00:38 you'll need based on
+this threat intelligence.
+00:41 And of course, there may
+be many different parts
+00:43 of the organization who can
+take advantage of this threat
+00:46 intelligence.
+00:46 This threat
+intelligence might be
+00:48 used by researchers
+in your organization
+00:50 to better understand the risk
+associated with these threats.
+00:53 And there may be parts
+of the IT department
+00:56 that are focusing on
+understanding threats
+00:58 and how to protect against them.
+01:00 One source for information
+on may come from OSINT.
+01:04 This is Open-Source
+Intelligence,
+01:06 and it's information that
+is available to anyone.
+01:09 You just have to
+know where to look.
+01:11 On the internet, you can
+focus on individual discussion
+01:14 groups, especially
+those that might
+01:15 be hosted by hacking groups.
+01:17 And there may be social media
+posts and other researchers
+01:20 who put information online
+that you may be able to gather.
+01:24 You can also gather a
+great deal of information
+01:26 from the government.
+01:27 Almost everything
+the government makes
+01:29 is open-source and
+available to read
+01:31 so you can go through different
+public hearings, maybe
+01:33 view different reports and
+websites that can give you
+01:36 more details about the
+particular subject you're
+01:39 researching.
+01:40 And there might be commercial
+data that's publicly available.
+01:43 For example, an organization
+may release financial reports
+01:46 or databases that
+contain details
+01:49 about projects or
+risks associated
+01:51 with those organizations.
+01:54 There are also
+companies that are
+01:55 built around this information
+intelligence, where they will
+01:58 compile the information
+for you and provide
+02:01 that to you for a fee.
+02:02 One advantage that threat
+intelligence services
+02:05 bring to the table
+is that they're
+02:07 able to analyze threats across
+many different organizations
+02:10 simultaneously.
+02:11 And if they happen to see
+certain threats occurring
+02:13 in one segment, they can
+inform you of that threat
+02:16 before it arrives in
+your organization.
+02:19 One advantage that these
+proprietary or third party
+02:22 intelligence sources
+provide is a way
+02:24 to view many different
+organizations simultaneously.
+02:28 So they may be able to
+see trends of attacks that
+02:30 are occurring across
+multiple enterprises
+02:33 and provide an alerting function
+for other organizations.
+02:36 These organizations
+are constantly
+02:38 monitoring the threat
+landscape to understand
+02:41 what the new threats might be.
+02:42 And they can give you ideas
+on how you may protect
+02:45 against those latest threats.
+02:47 Some organizations will compile
+this threat intelligence
+02:50 to make the data available
+to their customers.
+02:52 Sometimes, this threat data is
+compiled from public sources.
+02:55 Other times, it's from
+classified information
+02:58 that's been made public.
+02:59 Private companies
+tend to collect
+03:01 specific types of intelligence.
+03:02 And often these
+private companies
+03:04 have additional
+resources that they
+03:06 can use to compile additional
+details about these threats.
+03:10 This allows organizations
+to work together.
+03:12 They can look for information
+about threats on their network
+03:15 and share it with
+everyone else who may
+03:17 be part of that organization.
+03:19 An example of this is the
+Cyber Threat Alliance, or CTA.
+03:23 This is a group of organizations
+that gather details
+03:26 about these threats,
+put it together
+03:28 into a standard
+format, and distribute
+03:30 that information to everyone
+else in the alliance.
+03:33 The alliance will
+validate each submission,
+03:35 and then they'll score those
+submissions to set a severity
+03:38 level for that threat.
+03:40 Everyone in the
+alliance can then
+03:41 view that threat
+intelligence and decide
+03:43 how they want to use
+that intelligence
+03:45 with their network.
+03:47 One way to get detailed
+threat intelligence
+03:49 is you go to the source.
+03:51 And one of the best sources
+for that is the dark web.
+03:54 The dark web is
+an overlay network
+03:56 that uses the internet
+for transport.
+03:58 But all of the content
+on the dark web
+04:01 is only accessible by
+using specialized software.
+04:04 On the dark web, you'll find
+a number of different hacking
+04:06 groups.
+04:07 You can see what the
+activities they may be up to.
+04:09 You can see what
+tools and techniques
+04:11 they're using to attack the
+different organizations.
+04:14 And you might even run
+across one of the stores
+04:16 where they sell information
+that they've acquired.
+04:19 For example, you can
+purchase credit cards
+04:21 on the dark web that
+have been acquired
+04:23 by these hacking groups in these
+different types of attacks.
+04:27 They're usually forums and
+posts that you can view.
+04:30 And it might be a good
+idea to constantly monitor
+04:32 those to see if your
+organization's name happens
+04:35 to pop up.

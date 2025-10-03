@@ -1,0 +1,190 @@
+00:02 If you think your computer
+may be watching you,
+00:05 you might be right if you're
+infected with spyware.
+00:08 Spyware is malware that's
+watching everything
+00:10 that happens on your system.
+00:12 It may be putting
+advertising on your screen,
+00:14 stealing your
+personal information,
+00:15 or committing affiliate fraud
+to earn money from purchases
+00:19 that you make online.
+00:20 Very similar to a
+typical virus, spyware
+00:22 needs to be installed
+on your system,
+00:24 either through peer-to-peer
+software, fake security
+00:27 software, or malicious
+links that you
+00:29 might get in your email.
+00:31 Spyware is very good
+at watching everything
+00:33 happening on your systems.
+00:35 It can monitor your
+browsing habits
+00:36 and send that information back
+to the attacker's servers.
+00:39 The spyware might also
+install a keylogger,
+00:42 which is watching
+everything that you type.
+00:44 This means your usernames,
+passwords, and everything else
+00:47 you type on this system
+is collected into a file
+00:50 and that file is sent to
+the attacker's server.
+00:53 Fortunately, most
+of us are running
+00:54 anti-malware or
+anti-virus software that
+00:57 is looking for this
+type of spyware
+00:59 to be installed on
+your system, and if it
+01:01 recognizes that
+spyware is there,
+01:03 it will stop it from executing.
+01:04 It's also a good idea
+to research everything
+01:07 that you might be
+installing on your system.
+01:09 Each installation is an
+opportunity for malware
+01:12 to install itself
+on your system.
+01:13 So you should always
+make sure that you're
+01:15 using known good and
+trusted software.
+01:18 This malicious spyware code
+works very hard to embed itself
+01:22 within your operating system.
+01:23 And some versions of spyware
+make it very difficult
+01:26 to uninstall.
+01:27 This is why it's
+always a good idea
+01:29 to have a known good backup so
+that if your system is infected
+01:32 with malware, you can easily
+recover from that backup.
+01:35 And of course, you may want
+to look for this malware
+01:38 with third-party software,
+like Malwarebytes, which
+01:41 is specifically designed
+to look for malware
+01:43 running on your system.
+01:44 Not only can Malwarebytes
+and similar software
+01:47 identify the spyware,
+in many cases,
+01:50 it can remove it from
+your system as well.
+01:53 Another challenge is
+managing bloatware.
+01:56 If you've ever purchased a new
+computer or a new mobile device
+01:59 and you've turned it
+on for the first time,
+02:01 you'll notice there are
+a lot of popular apps
+02:03 that may already be installed on
+that system, such as your mail,
+02:06 and your browser, and other
+things that you would commonly
+02:09 expect.
+02:10 But it might also
+include applications
+02:12 that you didn't expect.
+02:13 There may be a number of
+applications, security tools,
+02:17 games, and other apps
+that normally would not
+02:20 be installed with a core
+operating system installation.
+02:23 Instead, these utilities
+and other applications
+02:26 are installed by the
+manufacturer of the hardware.
+02:29 Normally, the
+hardware manufacturer
+02:31 is getting paid to include
+this software on these systems
+02:35 that they're distributing.
+02:36 And of course,
+you, the end user,
+02:38 are left with what
+is probably a number
+02:40 of unnecessary applications
+already installed
+02:43 onto this new device.
+02:44 There are a number of
+security concerns associated
+02:47 with bloatware.
+02:48 Obviously, it's going to take
+up room on a storage device that
+02:51 could be allocated to
+other applications,
+02:53 the system may be running some
+of this software automatically
+02:56 when it starts up and that
+could be affecting the overall
+02:59 efficiency of the operating
+system, and of course,
+03:02 any of these applications
+could be susceptible to a known
+03:06 or unknown vulnerability,
+making this a security concern
+03:09 on a device that's brand
+new out-of-the-box.
+03:13 Obviously, one way to
+deal with this bloatware
+03:15 is to manually remove
+it from your system.
+03:18 Unfortunately, not all bloatware
+provides an obvious way
+03:21 to uninstall.
+03:22 Hopefully the
+bloatware is listed
+03:24 in the installed applications
+of your operating system
+03:27 and you may be able to select
+it, click the Uninstall button,
+03:30 and remove it from
+your computer.
+03:32 Other apps might have
+their own uninstaller
+03:34 that you have to
+run from the Program
+03:36 area for that
+particular application
+03:39 or in the Start menu of your
+Windows operating system.
+03:42 It's become such a challenge
+to uninstall software
+03:45 that there's even third-party
+software designed to uninstall
+03:49 other third-party software.
+03:51 This is probably
+not the first place
+03:53 you should go to
+uninstall the software,
+03:55 but it may provide
+you with a way
+03:56 to remove that code when
+nothing else seemingly
+03:59 is able to work in
+that operating system.
+04:01 This may not be the first
+choice for uninstalling
+04:04 this bloatware,
+but occasionally it
+04:06 can help remove software
+when no other process seems
+04:10 to be working.

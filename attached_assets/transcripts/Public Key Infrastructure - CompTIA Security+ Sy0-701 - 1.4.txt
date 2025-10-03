@@ -1,0 +1,377 @@
+00:02 The term public
+key infrastructure
+00:04 is a very broad term
+in cryptography,
+00:06 but it commonly refers to
+policies and procedures,
+00:10 this might also include
+hardware and software,
+00:12 that is responsible for
+creating, distributing,
+00:15 managing, storing,
+revoking, and performing
+00:17 other processes associated
+with digital certificates.
+00:21 Although that seems relatively
+straightforward, even
+00:24 in the smallest
+of companies, this
+00:25 can involve a great
+deal of planning
+00:27 and a lot of decisions
+that have to be made
+00:30 about the encryption
+and methods that you
+00:32 use within your company.
+00:34 You might also hear the
+term PKI used as a way
+00:37 to associate a certificate
+to people or devices.
+00:42 This is usually in conjunction
+with a Certificate Authority,
+00:45 or CA.
+00:46 And it's generally
+based around how
+00:49 you may be able to trust
+that a particular user
+00:52 or a particular device is
+really who they say they are.
+00:56 Before we get into the details
+of public key encryption, let's
+01:00 first start with
+symmetric encryption.
+01:03 As this name implies,
+symmetric encryption
+01:05 means that any time
+you're performing
+01:08 a decryption of
+some information,
+01:10 you're using the same key that
+was used to originally encrypt
+01:14 that information.
+01:15 In the movies, we often refer
+to this single secret key being
+01:19 shown as something
+inside of a suitcase,
+01:22 and that suitcase is fastened
+to the delivery person
+01:25 with a pair of handcuffs.
+01:27 This ensures that no
+one else can gain access
+01:30 to that symmetric key, which is
+very important because if you
+01:33 have the symmetric key, you're
+able to decrypt anything
+01:36 that was originally
+encrypted with that same key.
+01:39 Sometimes, you'll hear
+about this process
+01:42 of symmetric encryption
+being described
+01:44 as a secret key algorithm,
+where that symmetric key is
+01:48 that one secret key.
+01:49 You might also hear this
+referred to as a shared secret
+01:52 because the same key is
+used for both the encryption
+01:55 and the decryption process.
+01:57 So you have to share the key if
+you expect someone else to be
+02:00 able to decrypt that data.
+02:02 As you might
+already be thinking,
+02:04 if you have to provide
+this secret key
+02:06 to every single person who
+needs to decrypt the data,
+02:09 then you're probably going to
+have a scalability problem.
+02:12 Once you get above 10
+individuals or devices,
+02:15 it now becomes very
+difficult to not only share
+02:17 the keys between all of
+these different people
+02:20 but also manage which keys
+happen to go with which person
+02:24 or which device.
+02:25 As you dive deeper into
+the world of cryptography,
+02:28 you'll notice though that we
+still use symmetric encryption
+02:32 quite a bit.
+02:32 And the reason is
+that it's very fast.
+02:35 It has very little overhead
+as compared to something
+02:38 like asymmetric encryption.
+02:40 So we usually are using both.
+02:42 We're using
+asymmetric encryption
+02:44 to perform some functions
+and symmetric encryption
+02:47 for others.
+02:49 So if symmetric encryption
+is encrypting and decrypting
+02:52 with the same key,
+asymmetric encryption
+02:55 is encrypting and decrypting
+with two different keys.
+02:59 These two keys that we
+use, the one for encryption
+03:02 and the other key
+for decryption,
+03:04 are two keys that are
+mathematically related.
+03:07 In fact, we create both of
+these keys at the same time
+03:10 during the same process.
+03:11 And that provides that
+mathematical relationship
+03:14 between those two keys.
+03:16 This means once you've created
+these two mathematically
+03:18 created keys, you then
+assign one of them
+03:21 as being the private
+key and the other one
+03:23 as being the public key.
+03:25 As the name implies,
+the private key
+03:27 is the one that only
+one person or one device
+03:30 would have access to.
+03:31 No one else has access
+to this private key.
+03:34 The public key, however, can
+be seen and used by anyone.
+03:39 The public key, just
+as that name implies,
+03:41 can be available to the public.
+03:43 If you've never used
+asymmetric cryptography before,
+03:47 this next part may
+not seem intuitive,
+03:49 but this is what adds the power
+and the magic to performing
+03:54 asymmetric cryptography.
+03:55 Everyone who has
+the public key can
+03:58 encrypt data and send it to
+you by using that public key.
+04:02 The private key that
+you have is the only key
+04:06 that can decrypt any
+of that data encrypted
+04:08 with the public key.
+04:10 For example, there may be a
+number of different individuals
+04:12 that are encrypting data
+using your public key
+04:15 and sending you
+that information.
+04:17 If any of those individuals
+happens to gain access
+04:20 to this information
+that's encrypted,
+04:22 they would not be able to
+decrypt it with the public key,
+04:25 because the only key that can
+decrypt it is the private key,
+04:29 and you're the only one
+that owns the private key.
+04:32 Another important
+consideration is
+04:34 although both the public and
+private key are mathematically
+04:37 related, you can't
+derive one key
+04:41 by simply looking at
+or owning another key.
+04:44 Because of the math
+associated with the creation
+04:47 of these public
+and private keys,
+04:49 there's no way to reverse
+engineer the private key,
+04:52 even if you happen to
+have the public key.
+04:55 And that is one of
+the big benefits
+04:56 of public key cryptography.
+04:59 If you've ever used
+an application that
+05:01 takes advantage of asymmetric
+encryption, such as PGP or GPG,
+05:06 you've gone through
+the process of creating
+05:08 your public private key pair.
+05:10 This process of creating
+a public and private key
+05:12 is something that
+occurs simultaneously,
+05:15 and it usually involves
+a lot of randomization,
+05:17 a combination of very
+large prime numbers,
+05:20 and a lot of cryptography
+behind the scenes.
+05:23 If you're creating these
+keys as an individual,
+05:26 this is usually a process you
+only have to go through once
+05:28 at the very beginning.
+05:29 And from that point
+going forward,
+05:31 you have your private
+key and your public key.
+05:33 So in the case of Alice,
+she's creating or generating
+05:36 a new pair of keys.
+05:38 The key-generation
+process usually
+05:40 only takes a few moments.
+05:41 And it outputs
+two separate keys.
+05:43 One of those keys it
+identifies as the public key.
+05:47 And it labels the other
+key the private key.
+05:49 At this point, we can distribute
+our public key to our friends.
+05:53 We can post it on our
+website or attach it
+05:55 to our social media pages.
+05:57 We would then take
+the private key,
+05:59 save it locally, and make
+sure that it is protected.
+06:02 Very often, we would assign
+a password to a private key
+06:06 so that you had to know the
+password to gain access.
+06:09 This adds another
+level of protection,
+06:11 just in case a
+third party happens
+06:13 to come across or gain
+access to our private key.
+06:16 So now that Alice has created
+a public and a private key,
+06:19 she's made the public key
+available to everyone.
+06:22 There is a friend
+of hers named Bob
+06:24 who would like to send
+Alice an encrypted message.
+06:28 Bob starts on his laptop
+by writing the message
+06:31 that we'll refer to as
+this plaintext that says,
+06:33 "Hello, Alice."
+06:34 And he has Alice's public key
+because, as the public key,
+06:38 it's available
+for anyone to use.
+06:40 This goes into your asymmetric
+encryption software, which
+06:44 then creates the ciphertext.
+06:46 This is the combination
+of the plaintext
+06:48 and Alice's public key.
+06:50 At this point, this ciphertext
+can be sent to Alice
+06:54 and can be viewed,
+effectively, by anyone.
+06:57 There's no way to
+decrypt this information
+06:59 without the private key.
+07:01 Even if somebody gains
+access to the ciphertext
+07:03 and they gain access
+to the public key,
+07:05 they still would not
+be able to somehow
+07:08 reverse engineer the plaintext.
+07:10 Now that Bob's created
+the ciphertext,
+07:12 Bob can send that over to Alice.
+07:14 Alice sees that this
+is encrypted data
+07:17 and uses her private key
+to decrypt the ciphertext.
+07:21 At that point, we're
+back to the plaintext.
+07:23 And as you can see, it is
+identical to the plain text
+07:26 that Bob originally sent.
+07:28 When you're dealing
+with a single person who
+07:30 happens to have their own
+public and private key pair,
+07:33 it's up to the individual
+to manage those.
+07:35 And at some time in
+the future, if you
+07:38 need to decrypt the information,
+that individual simply
+07:40 goes to their private
+key and decrypts
+07:42 anything that may still be
+encrypted on their system.
+07:45 But when you're working in
+an environment with hundreds
+07:47 or thousands of users,
+and each of these users
+07:50 has their own public
+and private key pair,
+07:53 you may need some way to manage
+that very large amount of data.
+07:57 This may be a third party, where
+you hand over private keys,
+08:00 and they maintain
+those private keys
+08:02 until you happen to need them.
+08:04 Or perhaps you're performing
+your own key escrow.
+08:07 Once everybody
+creates their keys,
+08:09 you can store the keys locally.
+08:11 And if that user happens to
+leave the company or move
+08:14 to a different
+department, you'll
+08:15 still have the private keys SO
+that you can decrypt everything
+08:18 they've been working on.
+08:19 This is something
+commonly seen when
+08:21 you need to provide
+some way to decrypt data
+08:24 even if you're not the person
+that originally encrypted
+08:27 that information.
+08:28 For example, as we
+mentioned earlier,
+08:30 a user may leave
+the organization,
+08:32 but we still need access to
+all of their encrypted data.
+08:35 Or it may be a government agency
+that is working with a partner,
+08:39 and both of those
+organizations need
+08:41 to decrypt data that
+may have been encrypted
+08:43 as part of this project.
+08:45 Handing your private
+key off to someone else
+08:47 to be able to manage
+the process may
+08:50 seem a little controversial.
+08:51 But in some cases,
+it's required in order
+08:54 to maintain uptime and
+availability of all
+08:56 of your organization's data.

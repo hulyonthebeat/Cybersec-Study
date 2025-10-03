@@ -1,0 +1,534 @@
+00:02 If you've watched any
+of my training courses
+00:04 for any amount of
+time, you've probably
+00:06 heard me say that it's
+incredibly important that you
+00:09 always have a backup.
+00:11 A backup allows you to recover
+relatively easily and often
+00:14 very quickly if you ever
+lose any type of data.
+00:18 But simply saying that you
+need to perform a backup
+00:21 is only the first step.
+00:22 You need to think about all
+of the different variables
+00:25 and configuration
+options associated
+00:27 with the backup process.
+00:28 For example, how much data
+do you need to back up?
+00:31 Is it a few megabytes,
+is it terabytes of data,
+00:34 or is it more?
+00:35 And what type of backup are
+you planning to perform?
+00:38 And we'll talk about some of
+those types in this video.
+00:41 We also have to think
+about the type of media
+00:43 that we're going to use.
+00:44 Are we going to back up to
+a local tape or hard drive?
+00:47 Or are we going to
+back up to the cloud?
+00:49 We also have to
+think about where
+00:51 we're going to store that
+backup media once the backup is
+00:54 complete.
+00:54 Are we going to
+store it on site?
+00:56 Do we store it off site?
+00:57 Or do we store it in the cloud?
+00:59 We also have to think
+about the software
+01:01 that we're going to
+use to backup the data
+01:03 and what software is used
+to restore that information.
+01:06 Is this something that
+comes from a third party,
+01:08 or is it built into
+the operating system
+01:10 that we're using?
+01:11 We also have to think
+about the schedule that's
+01:13 associated with these backups.
+01:14 Do we backup
+everything every day?
+01:17 Or do we only back
+up updates every day
+01:20 and then perhaps perform
+a full update every week?
+01:23 All of these decisions
+have an impact
+01:25 on the type of backups
+that you'll use
+01:27 and the process that
+you'll go through
+01:29 to create those backups.
+01:31 As the name implies,
+an on-site backup
+01:34 is a backup where the
+data and the backup media
+01:37 is located at the same location.
+01:39 You don't need a separate
+internet link or WAN link
+01:42 to be able to transfer that
+data across the network.
+01:44 The data is
+immediately available
+01:46 because it's located at
+the same location as you.
+01:50 And this is generally less
+expensive than going off site
+01:53 because an off site storage
+facility would commonly
+01:55 charge you for that service.
+01:57 An off-site backup
+is one where we
+01:59 can transfer the data
+to a different location
+02:02 and store that data elsewhere.
+02:04 We might also take
+physical tapes or backup
+02:07 media from our facility and
+ship them to a third-party site.
+02:10 Since that off-site location
+is network connected,
+02:13 we should be able to
+recover that data,
+02:15 regardless of where we might be.
+02:17 Because you are
+network connected
+02:19 to the off-site
+backup location, you
+02:21 can easily restore that
+information from your new data
+02:24 center facility.
+02:26 And in many instances,
+an organization
+02:28 will use both of
+these strategies.
+02:29 They'll use an
+on-site backup to have
+02:31 information stored locally that
+can very quickly be restored.
+02:35 And they might use an off-site
+backup for a long-term storage
+02:38 option.
+02:40 Now that you have a location
+for this backup data,
+02:43 you need to think
+about when you're
+02:44 able to perform these backups.
+02:46 Some organizations might
+backup every week or every day
+02:50 and, in some cases, every hour.
+02:52 Sometimes these
+intervals are determined
+02:54 based on the total
+amount of data
+02:55 that needs to be backed up.
+02:57 These intervals may
+also be different
+02:58 depending on what the
+system happens to be doing.
+03:01 You may have some servers that
+rarely change the information
+03:04 that's stored on disk.
+03:05 So an hourly backup
+may not be necessary.
+03:08 It may be very reasonable to
+backup a device like that once
+03:11 a week.
+03:11 There might also be
+multiple backup sets
+03:14 where each set is backed
+up at a different interval.
+03:17 For example, you might
+have a backup set
+03:19 that performs a daily backup.
+03:20 So at the end of the month,
+you have about 30 backups that
+03:23 have occurred every single day.
+03:25 Or you might have
+weekly backups, so
+03:27 four backups every month.
+03:29 Or there might be
+monthly backups
+03:30 so that you have
+12 separate backups
+03:32 that you can
+reference every year.
+03:34 As you can tell, there
+is significant planning
+03:37 that goes into determining how
+much data you're backing up
+03:40 and when you're
+going to back it up.
+03:42 There are many different
+options to consider.
+03:44 You may have
+multiple backup sets.
+03:46 Those backup sets may be
+backing up on different days.
+03:49 You might have
+different types of data
+03:50 that you're backing up
+depending on the server.
+03:52 And you might have
+different types of media
+03:55 that you're using as
+a backup destination.
+03:57 From a security perspective,
+the backups that we're creating
+04:00 can contain very
+sensitive information
+04:02 or private information
+for the organization.
+04:05 And we need to think about
+how we're storing that data
+04:08 and who might have access to it.
+04:10 This is something we can control
+very closely if the backups are
+04:13 on site.
+04:13 But if those backups are
+moved to a different location
+04:16 or transferred to
+a different site,
+04:18 then we may want to
+consider other ways
+04:20 of protecting that data.
+04:22 There have been cases
+where backup tapes were
+04:24 put into an employee's
+vehicle, that vehicle
+04:26 was used to transfer the
+tapes to a third-party storage
+04:30 facility, but before
+reaching that facility,
+04:32 the employee stopped their
+car to run some errands.
+04:34 And while they were
+out of the car,
+04:36 someone broke in and
+stole the backup tapes.
+04:39 Everything that was
+on those backup tapes
+04:41 is now potentially in the
+hands of a third party.
+04:44 This is why many
+organizations will
+04:46 encrypt all of the
+information that they're
+04:48 storing in a backup.
+04:49 This means that
+everything written to tape
+04:51 or transferred to a separate
+location is all being encrypted
+04:55 and is, therefore,
+unreadable by a third party.
+04:58 This also requires
+a bit of planning
+04:60 because you have to be sure that
+you have all of the recovery
+05:03 keys in case you ever need to
+restore from these backups.
+05:07 And if you're storing
+information in the cloud,
+05:09 encryption is almost required.
+05:11 You have no idea who might
+have access to this information
+05:14 when it's stored on
+those cloud servers.
+05:16 And you want to be sure that,
+if someone does gain access
+05:19 to that cloud storage, that
+they won't be able to make
+05:21 any use of that data.
+05:24 Another type of
+backup that became
+05:25 very popular with the rollout of
+virtual machines is a snapshot.
+05:30 A snapshot is a very
+common backup method
+05:32 for virtual machines and in
+cloud-based infrastructures.
+05:36 A snapshot allows a
+system administrator
+05:38 to effectively back
+up an entire system
+05:41 with the click of one button.
+05:43 Effectively, a copy of
+that virtual machine
+05:46 is now created and set aside.
+05:48 So if you make any changes
+to that virtual machine
+05:50 or decide that you'd
+like to roll back
+05:52 to a previous configuration,
+you can simply
+05:54 apply a previous snapshot.
+05:57 One strategy for
+this type of backup
+05:59 is to take a snapshot
+every 24 hours.
+06:02 That way you always have a daily
+update of that particular VM.
+06:06 These snapshots are very
+similar to an incremental backup
+06:09 where only the changes every day
+are saved to the backup file.
+06:13 Since this is such an
+easy backup process,
+06:16 it's used before making
+any significant changes,
+06:19 and it's very easy to
+perform this every day.
+06:21 If you need to revert back
+to a previous configuration,
+06:25 it's just a few clicks to
+find the snapshot that you're
+06:27 looking for and then
+just a few moments
+06:30 to have that snapshot update
+the current virtual machine.
+06:34 Here's an example
+of how you might
+06:35 be able to take a
+snapshot every day
+06:37 and what the contents of that
+snapshot might look like.
+06:41 Let's take an example where
+we have a virtual machine.
+06:43 And let's say the total
+amount of storage space
+06:46 on that VM is around 1 terabyte.
+06:48 Since this virtual
+machine is relatively new,
+06:51 we're only using a fraction
+of that available space,
+06:54 and the total data that's
+on that virtual machine
+06:56 is 100 gigabytes of data.
+06:58 When you take the first snapshot
+of that virtual machine,
+07:01 it captures all
+of the data that's
+07:03 contained within that VM.
+07:05 This would be, in this
+example, our Monday snapshot.
+07:08 Let's say that we have an
+automated process that performs
+07:11 this snapshot every day.
+07:12 And on Tuesday, a second
+snapshot is taken.
+07:15 But on Tuesday,
+you can see there
+07:16 have been changes to the data
+that's stored on this device.
+07:20 The users have changed
+approximately 40 gigabytes
+07:23 of that 100 that
+we started with.
+07:25 So our Tuesday snapshot still
+has 100 gigabytes of data,
+07:28 but only 40 gigabytes
+of that information
+07:31 is different from Monday.
+07:32 And on Wednesday,
+additional information
+07:34 was stored on this
+drive to bring it up
+07:36 to 120 gigabytes of data.
+07:38 And you can see the 20
+gigabytes of new data
+07:41 is listed here at the bottom.
+07:43 So we can continue taking
+daily snapshots of this VM
+07:46 and continue to add
+them to this list.
+07:49 This will ensure that
+we have a backup of all
+07:51 of the data on that
+virtual machine
+07:53 for at least the last 24 hours.
+07:56 If you're going through
+this process of backing up
+07:58 all of this data in
+your organization,
+08:01 it's also important
+that you test
+08:03 these backups to see if you're
+able to properly restore.
+08:06 It seems like this should be
+a relatively obvious strategy.
+08:09 But unfortunately, not every
+organization performs tests,
+08:13 and this is something that
+can be a significant problem
+08:16 if you now run into
+a disaster and you
+08:19 need to recover that data.
+08:20 Some organizations perform
+tests of their backups
+08:23 on a regular basis.
+08:24 Perhaps a disaster is simulated
+or a particular database
+08:28 is selected as a test subject.
+08:30 Assuming that your organization
+is performing different backups
+08:33 in different ways, this
+would allow your organization
+08:36 to ensure that all of
+those different methods
+08:39 are working properly.
+08:40 Once this data is
+restored, you're
+08:42 only halfway through the test.
+08:44 You need to make sure
+that applications
+08:46 are able to properly
+use that data
+08:48 or be able to restore a
+system from a full backup.
+08:52 So if you're backing
+up data every day,
+08:54 every week, or every month, make
+sure you run through some tests
+08:57 to be sure that you
+can restore from any
+08:59 of those backup sources.
+09:02 Another type of
+backup that allows
+09:03 you to copy data in almost
+real time is a replication.
+09:08 Replication allows you to
+take a single source of data
+09:11 and copy that data to one or
+many locations simultaneously.
+09:16 If any data changes with
+the original source,
+09:18 all of those remote backups are
+also updated in near real time.
+09:23 This means that if
+you make any changes
+09:25 to your local data, then, in a
+matter of seconds or minutes,
+09:28 you'll have those
+changes pushed out to all
+09:31 of those replicated sites.
+09:32 This means that
+there will always
+09:34 be a real-time copy of that data
+located in another location,
+09:38 and that can certainly
+be used as a backup.
+09:41 In some cases, the
+replicated data
+09:43 will never be used until there
+is a disaster or some need
+09:47 to recover from that data.
+09:48 All of your local
+users are going
+09:50 to have their information
+stored on the local site.
+09:53 The replicated
+data could be used
+09:55 for backup storage, a replicated
+infrastructure, or disaster
+09:58 recovery site.
+09:59 This can be especially useful
+if you perform disaster recovery
+10:03 at a hot site.
+10:04 You will have all of your
+data constantly updated
+10:07 to that site.
+10:08 And if anything happens
+to your primary location,
+10:10 you can easily switch
+over to moment's notice
+10:13 and still maintain the
+latest version of data.
+10:16 A concern for many
+IT professionals
+10:19 is, when you are writing
+information to a drive
+10:22 and during the middle
+of that writing process,
+10:24 you lose power to the system.
+10:26 This means that some data
+will be written to the drive,
+10:29 and other data will be lost.
+10:31 This may leave the
+database or the information
+10:34 that you're saving into a
+format that can no longer be
+10:37 used by the application.
+10:39 If you do find yourself
+with corrupted data
+10:41 after you have a power
+outage, then you'll
+10:44 need to remove
+that corrupted data
+10:46 and restore all of
+that data from backup.
+10:49 This is obviously
+time consuming.
+10:51 And not having
+access to that data
+10:52 could be a financial loss
+for your organization.
+10:56 To avoid this
+corruption, you may
+10:57 want to implement some
+type of journaling.
+10:60 Some applications will
+have their own methods
+11:02 of performing journaling.
+11:03 And there may be options
+within the operating system
+11:06 or file system that you're using
+to also provide a journaling
+11:10 function.
+11:11 Journaling works by first
+writing the data to a journal
+11:14 that is stored on that drive.
+11:16 Once the journal is
+written, that information
+11:19 can then be copied into the
+final version of that data.
+11:23 If you lose power while
+writing to the journal,
+11:25 then obviously the data inside
+of the journal will be lost.
+11:28 But since no data was
+written to the database when
+11:31 the power went out, the database
+is not going to be corrupted.
+11:35 But let's say that power
+goes out between the time
+11:38 that the journal is
+writing into the database.
+11:41 When the power comes
+back on, the database
+11:43 will obviously
+have a corruption.
+11:45 But it will look at
+the last journals
+11:47 to be able to update the
+information that is missing.
+11:50 This means that corruption can
+then be corrected in real time
+11:54 as the system is starting up.
+11:55 Once we know that
+information is correctly
+11:58 written to the journal
+and then correctly written
+12:00 to the database, we can
+then delete everything
+12:03 in the journal and
+start the process again.

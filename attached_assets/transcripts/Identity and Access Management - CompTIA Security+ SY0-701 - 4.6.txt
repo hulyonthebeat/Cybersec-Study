@@ -1,0 +1,552 @@
+00:02 As you're aware,
+we use applications
+00:04 on many different systems
+in many different locations.
+00:07 We have applications that
+run on our desktop computers,
+00:10 our laptop devices,
+and our mobile devices.
+00:13 And the data we're accessing
+can be located anywhere.
+00:16 It might be locally
+on that device.
+00:18 It might be in a data center.
+00:20 Or we might store that
+data in the cloud.
+00:22 We've also got many different
+kinds of users that need access
+00:26 to different types of data.
+00:27 Employees of the company are
+accessing data differently
+00:30 than vendors, contractors,
+or even the customers.
+00:33 From a security
+perspective, we need
+00:35 to give the right permissions
+to the right people
+00:38 at the right times to
+provide them with the access
+00:41 that they need.
+00:42 We refer to this as Identity
+and Access Management, or IAM.
+00:47 IAM begins with the process
+of a user needing access,
+00:51 and it ends with removing
+that access from the user.
+00:54 This might be a process that
+occurs during onboarding
+00:57 and offboarding.
+00:58 There's many times in between
+where we need to make changes
+01:01 to these permissions.
+01:03 IAM is responsible for
+determining access control.
+01:06 So when someone starts
+with the company,
+01:07 they may have a
+list of priorities.
+01:10 They may need access
+to email, access
+01:12 to a primary application,
+and access to the internet.
+01:15 The authentication and
+authorization process
+01:18 requires the user to identify
+themself in some way, generally
+01:21 with a username, a password,
+or perhaps some other type
+01:24 of authentication factor.
+01:26 And once the user has
+the access they need,
+01:28 we need to log and monitor all
+of the access to this data.
+01:32 Not only is this a good
+best practice for security,
+01:35 but this may be something
+that is regulated and required
+01:38 based on the organization
+you're working for.
+01:41 This IAM process
+generally starts
+01:44 with the creation
+of a user account,
+01:46 and it generally ends when that
+user account is deactivated.
+01:49 This, of course, commonly
+happens during onboarding
+01:52 and offboarding.
+01:53 But this might also change
+if someone was promoted
+01:56 or moves to a different
+part of the company.
+01:58 If we were to look into the
+details of the information
+02:01 provided in IAM, we
+would see that we
+02:03 have a name of a user, any
+attributes for that user,
+02:06 we have group permissions,
+and then any other permissions
+02:09 for application access.
+02:11 This process of
+provisioning a user
+02:13 and deprovisioning
+the user account
+02:15 is the core to the IAM process.
+02:17 And it's one that
+is required to be
+02:19 assured that the right
+permissions are being assigned.
+02:22 Not only does this
+assign the user
+02:24 with the right
+permissions for them
+02:26 to be able to do their
+job, but it limits any type
+02:29 of ongoing and extended access.
+02:31 For example, you would not
+assign administrator access
+02:34 to every person who comes on
+board in the organization.
+02:37 One of the primary
+goals with IAM
+02:39 is to ensure that the
+permissions assigned to a user
+02:43 are the ones necessary for
+that user to do their job,
+02:46 and no permissions extended
+beyond that particular goal.
+02:49 In many organizations, we
+have mandatory access control
+02:53 where there is a group that is
+associated with those rights
+02:56 and permissions.
+02:57 So if a new user is hired and
+they need email permissions,
+03:00 they're simply added
+to the email group.
+03:03 Any documents that
+user creates are
+03:05 private to that user by default.
+03:07 If someone else logs
+into that same device,
+03:10 they would not be able to
+access the files created
+03:12 by the original user.
+03:13 This is an important part of
+the permissions associated
+03:16 with a user's rights.
+03:18 And of course, we would
+limit a user's access
+03:20 to the core operating
+system on that device.
+03:23 This not only keeps the
+user from making any changes
+03:26 to the operating system.
+03:27 It also keeps any third-party
+applications and malware
+03:30 from making changes to the OS.
+03:33 Another big part of IAM is
+verifying who a user might be.
+03:37 We refer to this as
+identity proofing.
+03:40 There should be a formal
+process, especially
+03:42 during the creation
+of an account,
+03:44 to verify that a user really
+is who they say they are.
+03:48 This process is referred
+to as resolution,
+03:50 and it's an important step to
+ensure that we're not assigning
+03:54 rights and permissions
+to someone who should not
+03:56 be on this network.
+03:57 It's also important that
+we're able to obtain
+03:59 additional validation
+from the user.
+04:01 This means the user needs to
+provide something that only
+04:04 they know, such as a
+password, and they might also
+04:06 need to provide
+additional information,
+04:08 such as the answers
+to security questions.
+04:11 And of course, all
+of this needs to be
+04:13 verified through a process
+called attestation.
+04:15 This is one where we need
+additional details to really
+04:19 verify that person's identity.
+04:21 Many times, this is done
+through the use of government
+04:23 documents, like a passport
+or driver's license,
+04:26 and it might also include
+an in-person meeting.
+04:28 There are also a number of
+automated verification options
+04:31 that might look at a
+user's credit report
+04:33 and ask specific questions about
+where a person may have lived
+04:37 or the type of assets that
+they might have owned.
+04:40 When a user needs to gain access
+to a resource on the network,
+04:43 they need to provide some
+type of authentication.
+04:45 This usually begins with the
+client sending information
+04:48 into a central point that can
+be used for authentication.
+04:52 This might be on a VPN
+concentrator or logging
+04:55 into an Active Directory
+infrastructure.
+04:57 The user will provide
+authentication details,
+04:60 such as a username and password.
+05:02 And there's usually a
+centralized authentication
+05:04 server that will be used to
+validate that information.
+05:07 If that login
+information is correct,
+05:09 the authentication
+server will send back
+05:11 a notice saying that those
+credentials have been approved,
+05:14 and the user is then able to
+gain access to that resource.
+05:18 If you work in a
+Windows environment,
+05:20 you're probably familiar
+with Single Sign-On, or SSO.
+05:24 This is the process where
+you would log in one time
+05:26 to the network.
+05:27 And from that point
+forward, you gain access
+05:30 to all of the resources that you
+might need, regardless of where
+05:33 those resources may be located.
+05:35 Without SSO, every
+time you would
+05:37 need to access a new printer
+or access a different share
+05:40 on the network, you would
+have to provide your username
+05:42 and password every time.
+05:44 This is usually on a timer.
+05:46 So once you log
+in the first time,
+05:48 you may have access to
+all of the resources
+05:49 you need for 24 hours.
+05:51 After that 24-hour
+period, you would
+05:53 need to provide authentication
+again for the SSO to apply.
+05:57 This means that your
+login credentials
+05:59 and the underlying authorization
+process have to support SSO.
+06:04 One common authentication
+protocol is LDAP.
+06:07 LDAP stands for Lightweight
+Directory Access Protocol.
+06:10 And it's a protocol for
+accessing large directories
+06:13 of data on a network.
+06:15 This is a very
+standardized protocol.
+06:17 The standard is the
+X.500 specification.
+06:20 And it was written
+by the International
+06:22 Telecommunications
+Union, or the ITU.
+06:24 One of the original
+versions of this protocol
+06:26 was the Directory
+Access Protocol, or DAP,
+06:29 and it ran using
+the OSI protocol.
+06:32 This was updated to
+a type of protocol
+06:34 that would work with
+other operating systems
+06:36 much more efficiently.
+06:37 So it was renamed the
+Lightweight Directory Access
+06:40 Protocol.
+06:41 If you ever work
+with LDAP, you'll
+06:43 see a very standard
+format for listing out
+06:45 what's called distinguished
+names in X.500.
+06:49 And it starts with an attribute,
+an equal sign, and the value
+06:52 of that attribute.
+06:53 For example, CN, which
+stands for Common Name,
+06:56 refers to an individual device.
+06:58 And of course, this
+is built in a way
+07:00 that you can have a structure
+within the database.
+07:03 This structure allows
+you to build a tree
+07:05 where you can organize all of
+the different devices, users,
+07:09 and other components
+on your network.
+07:11 These container
+objects could refer
+07:13 to the country where
+these objects are located,
+07:15 an organization
+within that country,
+07:18 different organizational
+units or departments,
+07:20 and even individual devices
+within that department.
+07:24 We refer to this as the
+directory information tree.
+07:27 And each of these individual
+components in the tree
+07:29 are referred to as leaf objects.
+07:32 Another standard protocol
+for authentication
+07:34 and authorization is SAML.
+07:36 This is the Security
+Assertion Markup Language.
+07:39 SAML allows for the
+authentication of a user
+07:41 to a third-party database.
+07:43 So instead of maintaining
+your own database of users,
+07:46 you can simply use one that's
+already been created elsewhere.
+07:49 One of the challenges
+with SAML, however,
+07:51 is that it was never
+designed for mobile devices.
+07:54 And of course, these days,
+we use our mobile devices
+07:57 extensively and are often
+logged in from multiple devices
+08:00 at the same time.
+08:02 We'll discuss some other
+authentication methods
+08:04 in a moment that work
+a little better when
+08:06 you have multiple
+devices, especially
+08:08 those that are mobile.
+08:09 A basic SAML process involves
+three different devices.
+08:12 One would be the
+device you're using.
+08:14 That would be the client
+device, and you're usually
+08:16 in a browser.
+08:17 You also are trying to
+gain access to a resource.
+08:20 There's your resource
+server on the network.
+08:22 And the process
+of authentication
+08:24 and authorization takes place
+on a separate authorization
+08:27 server.
+08:28 This process starts
+on the client
+08:29 where the client wants to access
+a URL on the resource server.
+08:33 Since this user
+is not logged in,
+08:35 the resource server sends
+an encrypted SAML request
+08:38 and redirects that to
+the authorization server.
+08:42 The user then provides
+user credentials
+08:44 to be able to gain
+access to that resource,
+08:46 and the authorization server
+checks those credentials,
+08:49 approves that the
+credentials were correct,
+08:51 and creates a SAML token.
+08:53 The client now has
+a copy of this token
+08:56 that was generated by
+the authorization server.
+08:58 And now they only need
+to present the SAML token
+09:01 to the resource server
+to then gain access
+09:03 to the resource
+and the application
+09:05 that they want to use.
+09:07 An authentication
+protocol that was
+09:09 built to work with our more
+modern and mobile systems
+09:12 is OAuth.
+09:13 OAuth is an
+authorization framework.
+09:15 And once you authenticate,
+OAuth determines
+09:18 what resources a user
+may have access to.
+09:21 The OAuth
+authorization framework
+09:23 was built by some of the largest
+companies in the industry.
+09:26 Since these companies
+wanted to provide access
+09:28 for all of their users
+wherever they might be
+09:31 and from whatever systems
+they may be using,
+09:33 OAuth was the solution.
+09:35 Since OAuth is an
+authorization framework,
+09:38 there still needs
+to be something
+09:39 providing authentication.
+09:41 So you often see OpenID used
+in conjunction with OAuth
+09:45 to combine both
+the authentication
+09:48 and the authorization.
+09:49 Here's an example of an
+OAuth authorization screen.
+09:53 This is one where we would
+like to access resources that
+09:56 are located in my
+Google account,
+09:57 and I want to use a
+third-party application
+09:60 to be able to do that.
+10:00 In this case, the third-party
+application is Zapier.
+10:04 To provide this access,
+I visit my Zapier website
+10:07 and tell Zapier, I would
+like to use resources
+10:09 on my Google account.
+10:11 Zapier then asks me
+for authorization
+10:13 to gain access to those
+resources on my Google account,
+10:16 specifically to see, edit,
+create, and delete anything
+10:20 that's in my Google Drive.
+10:21 Once I click Allow, I've now
+created a link between Zapier
+10:25 and my Google
+account using OAuth.
+10:29 There may be times
+when you would
+10:30 like to log in to
+a resource, but you
+10:32 don't want to create
+another account
+10:34 on that particular resource.
+10:36 Instead, you may want to
+take advantage of federation.
+10:39 Federation allows network
+access without using
+10:42 a local authentication database.
+10:45 This can be done from
+many third parties that
+10:47 can then use a
+separate authentication
+10:49 database for logging in.
+10:51 You've probably seen
+a screen like this
+10:53 when logging in on a website.
+10:54 You could, of course, use a
+separate email and password
+10:57 that is local to that site.
+10:59 Or you can simply use
+your Twitter, Facebook,
+11:01 or LinkedIn accounts
+on this site
+11:03 to be able to authenticate
+into that third-party site.
+11:07 For this to work
+properly, the website
+11:09 has to set up some relationship
+with Twitter, Facebook,
+11:12 and LinkedIn so that
+this authentication
+11:14 process can occur.
+11:15 But once that link is made,
+any users who visit the site
+11:18 can use their existing login
+credentials on those services
+11:22 to log in to this
+third-party website.
+11:25 In this video, we've
+talked about a number
+11:27 of different
+technologies and a number
+11:29 of different authentication
+and authorization services.
+11:32 When an organization is making
+a decision on which technologies
+11:35 they should be using, they have
+to make sure that all of these
+11:38 are interoperable.
+11:39 Sometimes this
+interoperability decision
+11:42 is based on what resources you
+happen to have at the time.
+11:44 For example, let's say that
+you're installing a brand
+11:47 new VPN concentrator.
+11:48 And looking at the options
+available on this VPN
+11:51 concentrator, you
+can see that it
+11:52 does support access to an LDAP
+server for authentication.
+11:56 If your company already
+has an Active Directory
+11:59 server or some other type of
+LDAP server for authentication,
+12:02 that is a perfect match between
+what the VPN concentrator needs
+12:06 and the resources you
+currently have available.
+12:09 Or perhaps you're installing
+a new application,
+12:11 and this application uses OAuth
+as a way of authorization.
+12:14 This means that
+you'll need to include
+12:16 some method of providing
+authentication through an API,
+12:19 or Application
+Programming Interface,
+12:21 so that you can then pass
+that information on to OAuth
+12:24 to use for authorization.
+12:26 These interoperability
+decisions obviously
+12:29 need to be made with a much
+broader perspective of what
+12:32 the organization is
+trying to accomplish
+12:34 and what their goals
+might be for the future.

@@ -1,0 +1,139 @@
+00:02 A buffer overflow
+attack is one, where
+00:04 an attacker can
+write more than what
+00:06 is expected into a
+particular area of memory.
+00:08 And that additional information
+that they're writing
+00:11 overflows into another
+area of memory.
+00:14 Normally, the
+application developer
+00:16 is performing bounds checking.
+00:18 So they're checking to
+see that anyone writing
+00:20 into that section
+of memory is only
+00:22 writing 8 bytes of
+information and not
+00:25 any additional information.
+00:26 The attackers go through
+every part of an application,
+00:30 trying to perform
+buffer overflows
+00:32 and see if they can modify the
+way that this application is
+00:35 designed to work.
+00:36 However, this is not
+a simple vulnerability
+00:39 to be able to exploit.
+00:40 Even if you find
+a buffer overflow,
+00:42 you may find that adding
+additional information
+00:44 to memory can be unexpected and
+might cause the entire system
+00:48 or application to crash.
+00:49 Or they may be able to use
+just the right type of buffer
+00:53 overflow into the
+right area of memory,
+00:55 with just the right
+information to be
+00:58 able to have the
+application perform
+00:60 a particular function that is
+advantageous to the attacker.
+01:03 What the attacker is
+really looking for
+01:06 is a buffer overflow that
+is always repeatable.
+01:09 And it always is
+providing the attacker
+01:11 with a particular function
+that provides them
+01:13 with an advantage.
+01:15 Here's a buffer
+overflow example,
+01:17 where the attacker can take
+advantage of this issue
+01:20 to be able to create elevated
+rights and permissions
+01:23 for the attacker.
+01:24 This is a case where we have two
+different variables in memory,
+01:27 variable A and variable B.
+01:29 And you can see that variable
+A has nothing currently written
+01:33 to it.
+01:33 It is all 0s.
+01:34 And it has eight
+different bytes that you
+01:37 could store as variable
+A. Variable B has already
+01:40 been written to memory.
+01:41 It is 2 bytes long,
+and you can see
+01:43 the decimal value of
+variable B is currently 1979.
+01:49 For this particular
+application, variable B
+01:52 contains information on
+how this application should
+01:55 provide rights and permissions.
+01:57 And if this value
+is below 2000, you
+01:59 have effectively user
+rights or guest rights
+02:02 for this application.
+02:03 But the attacker would like
+to have administrative rights.
+02:06 But for administrative rights,
+the value of variable B
+02:09 must be anything over 24,000.
+02:12 Normally, variable
+B is not something
+02:14 that could be changed from
+inside the application.
+02:17 But this attacker has
+found a vulnerability
+02:20 with variable A that allows us
+to perform a buffer overflow.
+02:24 The attacker knows that they
+can use 9 bytes into variable A.
+02:28 And That will fill up the 8
+bytes of what normally would
+02:31 be variable A. And
+it will overflow
+02:33 that last byte into variable B.
+02:36 In this example,
+the attacker has
+02:38 chosen to store the word
+"excessive" into variable A.
+02:42 But excessive has
+nine characters.
+02:44 The first eight characters are
+stored as part of variable A.
+02:47 And the ninth letter E, which is
+also the same as hex value 65,
+02:52 is stored as the first
+byte of variable B
+02:55 as it overflows into
+that particular variable.
+02:59 You can see that this
+buffer flow has now
+03:01 changed the value of variable
+B. And now, its value is 25,856.
+03:06 And as we've already said,
+any value of over 24,000
+03:10 in variable B provides that user
+with the rights and permissions
+03:14 of an administrator.
+03:15 This attacker was effectively
+able to use a buffer overflow
+03:19 to provide elevated
+rights and permissions
+03:22 for this application without
+having any type of credentials
+03:25 as an administrator.

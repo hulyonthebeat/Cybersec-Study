@@ -1,0 +1,332 @@
+00:02 If you are connected
+to the internet,
+00:04 then you're probably
+communicating
+00:05 through a firewall.
+00:07 We use these firewalls in
+our homes, in our offices.
+00:10 We even have firewalls built
+into our operating systems
+00:13 themselves.
+00:14 Firewalls are designed to
+control the flow of traffic
+00:16 between two points.
+00:18 So you might be able
+to control traffic
+00:20 going in and out of your
+network using your firewall.
+00:23 This can be especially
+important in large environments
+00:26 where you have hundreds
+or even thousands
+00:28 of users communicating to
+the internet and back again.
+00:31 And you can use the firewall
+to manage all of those flows.
+00:34 Firewalls can also
+be used to control
+00:36 what websites or content
+a person may access.
+00:40 This can be used in a
+corporate environment
+00:42 to control what websites
+employees might visit.
+00:44 Or you might have
+the firewall at home
+00:46 provide parental controls.
+00:48 And since the firewall is
+watching all traffic pass
+00:51 through it, this
+is a perfect place
+00:53 to provide additional
+security controls
+00:55 for antivirus and anti-malware.
+00:58 A network-based firewall
+controls traffic
+01:00 through the use of a
+purpose-built appliance.
+01:03 Traditional
+network-based firewalls
+01:05 can control traffic
+based on OSI layer 4.
+01:08 So that would be a TCP
+port or a UDP port number.
+01:11 More modern,
+next-generation firewalls
+01:14 are able to manage traffic
+based on OSI layer 7.
+01:17 This is the application layer.
+01:19 So they're able to allow
+or disallow traffic
+01:22 based on what application is
+being used over the network.
+01:25 Firewalls can also do more
+than simply allow or disallow
+01:29 traffic flows.
+01:30 They can integrate
+other services inside
+01:32 of the firewall, such as
+a Virtual Private Network,
+01:35 or VPN.
+01:36 And many firewalls can
+also operate as a layer 3
+01:39 device or a router.
+01:41 These devices would commonly
+sit on the edge of the network
+01:44 and control the traffic flows
+between the internal network
+01:47 and the external network.
+01:48 Because they're providing
+this layer 3 functionality,
+01:51 they very often can provide
+network address translation
+01:54 and other types of
+routing protocols.
+01:57 Some older firewalls include
+a number of different features
+02:00 that are bundled within
+one single device.
+02:03 We refer to these
+older devices as a UTM,
+02:06 or a Unified Threat
+Management device.
+02:09 Sometimes you'll
+see this referred to
+02:10 as a web security gateway or an
+all-in-one security appliance.
+02:15 We refer to them as
+all-in-one because they're
+02:17 able to handle many different
+services all at the same time.
+02:21 Features such as URL filtering
+or content inspection
+02:24 can allow or disallow
+access to certain websites.
+02:27 These UTMs might also
+have some capability
+02:30 for identifying malware
+and blocking it before it
+02:32 gets into your network.
+02:34 Many UTMs can also be
+used to filter spam,
+02:37 so they can block unwanted
+email correspondence
+02:40 within the firewall itself.
+02:42 These devices might also
+provide additional functionality
+02:45 for wide area network
+connectivity such as a CSU/DSU
+02:49 or routing and switching
+built into the device itself.
+02:52 Of course, the
+firewall functionality
+02:54 is also included
+along with the ability
+02:56 to block malicious software
+through the use of an IDS
+02:60 or IPS.
+03:01 And since all of this
+traffic is flowing
+03:03 through this single
+device, we can
+03:04 use this as a bandwidth shaper
+to provide quality of service
+03:08 across different
+applications or protocols.
+03:11 And in many cases,
+these UTMs can also
+03:13 act as a VPN concentrator
+or VPN endpoint,
+03:16 providing a way for
+people to connect securely
+03:18 to the corporate environment.
+03:20 One of the challenges
+with UTMs, however,
+03:22 is that many of these devices
+only operate at layer 4,
+03:26 so they only look
+at port numbers.
+03:28 And having all of these
+individual and separate
+03:31 capabilities within one
+single appliance often
+03:33 provide a drawback
+to performance.
+03:36 So you may only turn on a
+few of these capabilities
+03:39 before the entire device
+tends to slow down.
+03:42 One of the most modern
+types of firewalls
+03:45 is the Next-Generation
+FireWall or NGFW.
+03:48 These devices operate
+at OSI layer 7.
+03:51 So they're able to make
+forwarding decisions
+03:53 based on the applications that
+are being used on the network.
+03:56 Sometimes you'll hear these
+next-generation firewalls
+03:59 described as application
+layer gateways,
+04:01 stateful multilayer inspection
+devices, or deep packet
+04:05 inspection.
+04:06 A next-generation firewall
+is able to examine
+04:08 all traffic
+traversing the network
+04:10 and perform a full packet
+decode of everything
+04:14 traversing those links.
+04:15 That means the
+firewall can recognize
+04:17 who's sending the traffic,
+where the traffic's going to,
+04:20 what is contained
+within the application
+04:22 layer of the traffic, and
+then make forwarding decisions
+04:25 on whether that traffic
+is allowed or disallowed
+04:28 through the firewall.
+04:29 Next-generation firewalls
+are able to examine
+04:32 all of this traffic, determine
+what applications are in use,
+04:35 and then make forwarding
+decisions based
+04:37 on those applications.
+04:38 So a next-gen firewall might
+allow Microsoft SQL Server
+04:41 traffic to go
+through the firewall
+04:43 regardless of what
+port number it's using.
+04:45 Maybe people are allowed
+to view Twitter but not
+04:48 post to Twitter.
+04:49 And then you can allow
+or restrict anyone
+04:52 from viewing YouTube videos.
+04:54 It's very possible that all
+three of these application
+04:57 types are using
+similar port numbers.
+04:59 But since the
+next-generation firewall
+05:01 looks at the
+application layer, it
+05:03 doesn't necessarily rely
+on just a port number
+05:06 to make forwarding decisions.
+05:08 It's also very common for
+a next-generation firewall
+05:10 to have a list of
+known vulnerabilities
+05:13 that it can allow or block
+in the firewall itself,
+05:16 effectively,
+turning that portion
+05:17 of the next-generation firewall
+into an intrusion prevention
+05:21 system.
+05:21 And many next-gen firewalls
+will include a categorization
+05:25 of URLs so you can
+allow or block traffic
+05:28 to a specific type of website
+or a specific URL itself.
+05:33 This means you can
+configure a rule
+05:35 inside of your
+next-gen firewall that
+05:37 would prohibit anyone
+inside of your network
+05:39 from visiting a site
+categorized as a gambling site.
+05:43 Or you can
+individually list URLs.
+05:45 For example, you
+might prevent anyone
+05:47 from visiting
+espn.com or yahoo.com.
+05:52 There's another firewall that
+we can put into its own category
+05:55 because it doesn't
+work like a UTM
+05:57 or a next-generation firewall.
+05:59 This would be a Web
+Application Firewall, or a WAF.
+06:03 Web application
+firewalls are designed
+06:05 to analyze input into
+web-based applications
+06:08 and either allow or disallow
+that traffic based on what
+06:12 the input happens to be.
+06:13 This is very common for
+web-based conversations
+06:16 using HTTP or HTTPS.
+06:19 For example, a web
+application firewall
+06:21 can identify SQL injections
+within a traffic flow
+06:25 and block that from reaching
+the application server.
+06:28 It's not unusual to
+see a web application
+06:31 firewall used alongside a
+next-generation firewall.
+06:34 Both of those firewalls are
+looking at different traffic
+06:38 and making different
+forwarding decisions.
+06:40 Sometimes we are mandated
+to have a web application
+06:43 firewall as part of a directive
+to keep our network safe.
+06:46 For example, the Payment Card
+Industry DSS, or Data Security
+06:50 Standard, focuses on providing
+web application firewalls
+06:54 to be able to better
+protect these credit
+06:56 card-based applications.
+06:58 Here's a log file from a
+web application firewall.
+07:01 You can see that all
+of the attacks that
+07:03 are blocked within this
+log file are attacks
+07:06 against a web-based
+app-- things like SQL
+07:08 injections,
+cross-site scripting,
+07:10 and web-based errors.
+07:12 For example, this
+particular log entry
+07:14 looks at the time, the
+date, and assigns an ID
+07:17 to this particular record.
+07:18 You can see the URL that was
+visited on the website, which
+07:21 is an index.cgi.
+07:23 The service IP address is listed
+along with the port number.
+07:27 In this case, it was
+a web server demo1,
+07:30 and this communication
+was over HTTP.
+07:33 This traffic flow originated
+from this client IP
+07:36 address and country.
+07:37 And you can see the
+details in the attack name.
+07:40 The attack itself is identified
+as SQL Injection in Parameter.
+07:44 You can see that it was blocked
+based on a standard security
+07:47 policy for this web
+application firewall.

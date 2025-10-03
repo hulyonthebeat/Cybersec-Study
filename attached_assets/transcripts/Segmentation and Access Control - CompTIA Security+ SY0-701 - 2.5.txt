@@ -1,0 +1,244 @@
+00:02 In order to limit the scope
+of any type of security event,
+00:06 it may be useful to segment your
+network into smaller pieces.
+00:09 This might be through
+physical segmentation,
+00:12 where you are physically
+separating devices.
+00:14 It might be logical
+segmentation.
+00:16 We often see that in
+network switches with VLANs
+00:19 or virtual
+segmentation, which is
+00:21 very common in cloud-based or
+virtual machine architectures.
+00:25 Sometimes, we
+separate these systems
+00:26 to get the best
+possible performance,
+00:28 especially if it's a high
+bandwidth applications.
+00:31 We might dedicate
+a single subnet
+00:33 just for this high
+bandwidth application
+00:36 so that it can run as
+efficiently as possible,
+00:38 and anything that's done by
+any other user on the network
+00:41 would not have any effect on
+the throughput of this app.
+00:45 Sometime, our segmentation
+is very strategic, especially
+00:48 from a security perspective.
+00:50 For example, you
+might have a rule
+00:51 that says users should not
+be communicating directly
+00:54 to a database server.
+00:56 Instead, they should
+be communicating
+00:57 to an application, and
+the application server
+01:00 should be communicating
+to the database server.
+01:03 In this situation, there might
+be a firewall or some type
+01:06 of control list that would
+limit who might have access
+01:09 to a particular server.
+01:10 And some segmentation
+is required perhaps
+01:13 due to a mandate or set of
+policies and procedures.
+01:17 For example, if you're
+running PCI compliance, that's
+01:19 the Payment Card Industry, which
+means you're protecting credit
+01:22 card numbers, you
+might be required
+01:24 to keep the credit card
+information completely separate
+01:27 from any other part
+of your network.
+01:30 It can be easy to implement
+this separation using an ACL,
+01:33 or Access Control List.
+01:35 This provides a way to
+allow or disallow traffic
+01:38 through your network, operating
+systems, or other technologies.
+01:42 So you might have a grouping
+of different categories,
+01:45 like source IP address,
+destination IP address,
+01:48 port numbers, time of
+day, or any other detail
+01:52 that you can use to control
+traffic through a device.
+01:55 This access may be all
+based on IP address,
+01:58 where certain IP addresses
+can access other IP addresses
+02:01 and there may be
+blocks installed
+02:03 for other ranges of addresses.
+02:05 Or maybe it's based on the user.
+02:07 If it's a regular user,
+they might not have access.
+02:10 But if you are an
+administrator or a super user,
+02:14 you may have the proper
+access to that service.
+02:16 It's also important when
+configuring these ACLs
+02:19 that you take all different
+connections into account.
+02:21 You don't want to create an
+ACL that would effectively
+02:25 lock you out from building
+other ACLs in that system.
+02:29 Here's an example of
+permissions that you
+02:31 might want to allow or disallow
+using an access control list.
+02:35 For example, you
+might have a rule
+02:37 that says that Bob can read
+files on a particular resource.
+02:41 Fred can access the network,
+and then James can access
+02:44 the network 192.168.1.0/24 using
+only the TCP ports 80, 443,
+02:51 and 8088.
+02:53 You can see this last control
+is relatively specific,
+02:56 which allows the
+administrator to create very
+02:58 granular controls for access.
+03:01 ACLs are also found in
+our operating systems.
+03:04 If you've ever
+configured permissions
+03:06 to a particular folder or file
+that's in an operating system,
+03:09 or you've created groups and
+added users to those groups,
+03:12 then you've configured
+an access control list.
+03:15 Another form of segmentation
+is based on the applications
+03:18 you use themselves.
+03:20 And many operating
+systems allow you
+03:22 to create an application
+allow list and deny list.
+03:25 Many organizations
+will use these lists
+03:28 to ensure that only
+legitimate applications can
+03:30 be used on those
+systems, and it will
+03:32 block the use of any other app.
+03:34 This would include blocking
+malicious software,
+03:37 such as Trojan horses,
+malware, viruses, and others.
+03:41 You would generally set a
+rule or a security policy that
+03:45 would allow or disallow a
+particular application to run
+03:48 in that operating system.
+03:50 There are two
+different philosophies
+03:52 for allow lists and deny lists.
+03:55 You might set up an
+allow list where nothing
+03:58 runs unless it is
+specifically approved,
+04:00 which means you would have a
+relatively restricted list.
+04:03 Only what's on the list is
+able to run on that system.
+04:07 In other environments, you
+might have more flexibility
+04:10 with a deny list.
+04:11 Deny list works the
+opposite of an allow list,
+04:14 where nothing that's
+on that bad list
+04:17 can be executed on that system.
+04:19 That means that everything
+can run except the things
+04:22 that you have specifically
+written as being
+04:25 unable to run on that system.
+04:27 A good example of a deny
+list is the antivirus
+04:30 or anti-malware systems
+that you're already using,
+04:33 which allow everything to
+work through your system
+04:35 until it identifies a
+known bad virus or malware.
+04:39 And then it will block
+that particular application
+04:42 from working.
+04:43 Windows provides
+extensive controls
+04:45 for allowing what
+applications can run
+04:47 and what applications
+are denied.
+04:49 This can be done with an
+application hash, where
+04:52 an application can be
+identified not with its name,
+04:55 but with a very
+specific hash associated
+04:58 with the application itself.
+04:59 That means if something changes
+with the application, the hash
+05:02 will no longer match,
+and it will not
+05:04 apply to this particular rule.
+05:06 Some applications
+are digitally signed.
+05:08 So there's a certificate
+you can reference on who
+05:11 signed this particular app.
+05:13 So if an application is
+from Microsoft, Adobe,
+05:16 Google, or any other
+organization with a signed app,
+05:19 you might set a rule that
+says if it's digitally signed,
+05:22 it's allowed.
+05:23 And if it's not
+digitally signed,
+05:25 it won't run on the system.
+05:27 Windows also allows you
+to allow or disallow
+05:30 applications that are
+running from a very
+05:31 specific area of the drive.
+05:33 And if an application is running
+from a different directory
+05:37 on that system, you
+can configure a rule
+05:39 to prevent that
+application from running.
+05:41 And of course, Windows
+has the concept
+05:43 of network zones,
+where you might
+05:45 be on a private network
+or a public network.
+05:48 And you can set rules
+inside of Windows
+05:50 that would allow certain
+applications to work depending
+05:53 on what zone you happen to
+be located in at that time.

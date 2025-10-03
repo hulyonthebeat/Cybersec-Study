@@ -1,0 +1,245 @@
+00:02 I've worked on hundreds
+of different networks
+00:04 in my career.
+00:05 And everyone's network tends
+to have unique characteristics.
+00:09 This makes sense
+because if you're
+00:10 working in a
+manufacturing environment,
+00:12 your network
+infrastructure is going
+00:14 to be very different
+than if you're working
+00:16 in a medical environment.
+00:17 But even with these
+dramatic differences
+00:20 between the overall goals
+of the organization,
+00:22 there are still
+parts of the network
+00:24 that are very similar from
+one network to another.
+00:27 We tend to use firewalls to
+help us segment the network
+00:31 and determine where we might
+place different devices
+00:33 in our network infrastructure.
+00:35 This can help us
+keep the attackers
+00:37 on the outside of our
+network while allowing
+00:39 legitimate traffic
+to pass through.
+00:41 But of course, the firewall
+is not the only security
+00:44 technology we might use.
+00:45 There are other devices
+that either include
+00:48 their own security or can
+help with the overall security
+00:51 architecture, devices such
+as honeypots, jump servers,
+00:55 sensors on the network,
+and load balancers
+00:58 can help create a more
+secure computing environment.
+01:01 One characteristic that can
+help in the process of designing
+01:05 a secure environment is the
+idea of a security zone.
+01:09 A security zone is very
+different than an IP address
+01:12 range or subnet description.
+01:15 Instead, a security zone
+allows us to logically separate
+01:19 all of the devices
+on our network
+01:20 by their use or
+their access type.
+01:23 Each section of the network
+would be assigned a zone.
+01:26 For example, you might create
+a very basic network design
+01:29 where part of the network can
+be accessed from the outside,
+01:32 and part of the network is
+prohibited from outside access.
+01:36 You might assign
+one of those zones
+01:38 as a trusted zone and the
+other as the untrust zone.
+01:42 By themselves, those
+names don't tell us
+01:44 a lot about what those zones do.
+01:46 Some organizations refer to
+these as an internal zone
+01:49 and an external zone.
+01:51 And if you wanted to expand
+on those descriptions
+01:54 to provide more
+granular security,
+01:56 you can have many
+different zones, some
+01:58 that might be called
+inside, internet, servers,
+02:02 databases, or screened.
+02:04 This makes it easier for us to
+understand what the security
+02:08 rule is based upon.
+02:10 And it makes it easier
+to maintain these rules
+02:12 in a very large rule base.
+02:14 For example, we
+might have a rule
+02:16 that says we are allowed
+to send data from a trusted
+02:19 zone to an untrusted zone.
+02:21 Or you might allow access from
+the outside, the untrusted part
+02:25 of the network, to a screened
+zone, which is where our screen
+02:30 subnet might be.
+02:31 Or in certain
+circumstances, there
+02:33 may be untrusted traffic
+that is allowed to move
+02:36 onto the trusted network.
+02:38 Here's how we might put
+these into practice.
+02:40 This is a network that
+has an internet connection
+02:43 on the outside.
+02:44 There's a firewall,
+and then there's
+02:46 a router that connects to the
+rest of the internal network,
+02:49 which includes mail servers,
+database servers, directory
+02:52 servers, and other
+internal devices.
+02:55 A very simple zone
+configuration then
+02:57 might be everything on
+the outside and everything
+02:60 on the inside.
+03:01 We might call one of those
+zones the untrusted zone, where
+03:04 the internet is, and then
+we would have the inside,
+03:07 which is the trusted zone.
+03:08 Here's a similar
+design where we're
+03:10 using an internet
+zone, a screened zone,
+03:13 and an inside zone.
+03:15 And you can see that we
+have more granularity when
+03:17 we start breaking these
+up into smaller zones.
+03:20 And can set more
+precise security rules
+03:23 in all of our firewalls.
+03:25 An attacker is
+going to work very
+03:27 hard to find any opening that
+might be on your network.
+03:30 And for that reason,
+we should think about
+03:32 how would an attacker
+get into our network?
+03:36 If this was our
+house, they could
+03:37 get in through a door, a
+window, or perhaps the basement.
+03:41 In our network, they could get
+in through application code,
+03:44 an open port that might be in
+a server, the authentication
+03:47 process itself, or
+simply human error.
+03:50 We could work very
+hard to make sure
+03:52 that we've patched all
+of our applications,
+03:54 and we've closed
+any open ports that
+03:56 are unnecessary on our servers.
+03:58 But if we've got one firewall
+rule that we've accidentally
+04:02 configured improperly,
+that human error
+04:04 could result in someone
+gaining access to our network.
+04:07 We refer to this combination
+of potential openings
+04:11 of our network as
+the attack surface.
+04:13 And our goal is to minimize
+the size of the possible attack
+04:17 surface.
+04:18 For example, we may want to
+audit any code that we're
+04:21 putting into our network.
+04:23 We might want to
+specifically block
+04:25 certain ports on our firewall.
+04:27 And we'll always be monitoring
+traffic in real time
+04:30 to get an idea of who's
+entering our network
+04:33 and what applications
+are being used.
+04:36 And of course, part
+of that attack surface
+04:38 is the connectivity that we
+build throughout our network.
+04:41 Of course, every
+device on our network
+04:43 tends to be connected in some
+way to every other device.
+04:46 So it's important that
+we integrate security
+04:49 into the network
+connectivity as well.
+04:51 One thing that we
+can do is secure
+04:53 the network cabling that
+we have in our facility.
+04:55 In many organizations, the
+cabling is simply sitting out.
+04:58 There are both physical
+and logical protections
+05:00 that we can apply to
+the network drops that
+05:03 are next to our desks
+and our conference rooms.
+05:05 And we might also want to
+consider protecting the cabling
+05:08 as it goes between different
+parts of the building.
+05:11 If someone is able to
+tap into the network,
+05:13 they can watch
+all of the traffic
+05:14 traversing between devices.
+05:16 For that reason, it's
+always a good idea
+05:18 to provide application
+level encryption
+05:20 so even if they are able to
+capture the actual packets,
+05:24 they have no idea
+what's contained inside
+05:26 of those packets.
+05:28 For our remote sites and people
+connecting from off site,
+05:31 we may want to include
+additional encryption
+05:33 for those links.
+05:34 It's not unusual to build
+IPsec tunnels from site to site
+05:38 or to have a VPN concentrator
+so that anyone on the outside
+05:41 can securely connect to
+the corporate office.

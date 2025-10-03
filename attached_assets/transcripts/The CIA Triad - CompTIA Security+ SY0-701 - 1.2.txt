@@ -1,0 +1,214 @@
+00:02 The CIA Triad is an easy way to
+remember the fundamentals of IT
+00:07 security.
+00:08 Sometimes you'll see this
+referred to as the AIC Triad
+00:12 to differentiate it from
+the federal organization
+00:15 in the US called the
+Central Intelligence Agency.
+00:19 But since it's so
+easy to remember CIA,
+00:22 we often refer to the CIA
+Triad instead of the AIC Triad.
+00:28 But keep in mind
+that the CIA Triad
+00:31 has nothing to do with the CIA
+being the Central Intelligence
+00:34 Agency.
+00:36 The C in the CIA Triad
+is Confidentiality.
+00:39 If we want to prevent
+someone from gaining access
+00:41 to private information, we need
+to provide that information
+00:45 in a confidential way.
+00:46 The I in CIA is the
+Integrity, where
+00:50 if we're sending information
+from one person to another,
+00:53 we want to be sure that
+the recipient really
+00:56 is receiving exactly what was
+sent from the origination.
+00:60 And lastly, the A in the CIA
+Triad refers to Availability.
+01:05 Obviously, we want to be
+sure that all of our systems
+01:07 remain up and
+running at all times,
+01:09 even if we're implementing
+some type of IT security.
+01:13 You'll often see the triad
+written as a triangle.
+01:17 And each leg of the triangle
+has the confidentiality,
+01:20 the availability,
+and the integrity
+01:22 listed as the security
+objectives associated
+01:25 with the triad.
+01:27 One of the biggest challenges
+we have in IT security
+01:30 is making data
+available to others
+01:33 but making sure that
+availability is only
+01:35 to the right people.
+01:36 We refer to this
+as confidentiality.
+01:39 One way that we provide
+this confidentiality
+01:42 is through encryption.
+01:43 We can have one person encrypt
+data, send it to someone else,
+01:47 and that other person
+can then decrypt
+01:49 that data to be able to
+see the original plaintext.
+01:53 Obviously, anyone
+in the middle who
+01:55 happens to get access
+to that encrypted data
+01:58 has no idea what's
+on the inside.
+02:00 And if they were to
+look at that data,
+02:02 they would not be able to
+discern anything important
+02:05 from that information.
+02:07 Another common way to
+provide confidentiality
+02:09 is to set limits on what
+someone may have access to.
+02:12 We commonly do this
+with access controls.
+02:15 We can limit who
+might have access
+02:17 to certain types of information.
+02:19 For example, this might allow
+someone in the marketing
+02:22 department to be able to see all
+of the marketing presentations
+02:25 and be able to make
+changes to those.
+02:27 But it would prevent
+all access to any
+02:29 of the accounting information
+of the organization.
+02:32 And if you've ever
+had to provide
+02:33 additional
+authentication factors
+02:35 when logging into
+a system, that's
+02:37 another type of confidentiality.
+02:39 Someone would not
+be able to access
+02:41 an account unless they had
+the proper authentication
+02:43 credentials.
+02:44 And adding those
+additional factors
+02:46 provides more confidentiality.
+02:49 When we're receiving
+data from a third party,
+02:52 we'd like to be able to verify
+that the data that we have
+02:55 received is exactly the
+same data that was sent
+02:58 and that nobody has made
+changes to that data
+03:01 while it was
+traversing the network.
+03:03 We're able to do that by
+using methods of integrity.
+03:06 One way to provide
+integrity is by hashing.
+03:09 The person sending the data
+will create a hash of the data
+03:13 and send you both the data
+and the hash at the same time.
+03:17 When you receive
+the data, you'll
+03:18 perform the same
+hashing function.
+03:20 And if your hash matches
+the sender's hash,
+03:23 then you know the data
+that you've received
+03:25 is exactly the same as
+the data that was sent.
+03:28 We can enhance this integrity
+by including a digital signature
+03:32 when we're sending
+data, which takes a hash
+03:35 and encrypts it with an
+asymmetric encryption
+03:37 algorithm.
+03:38 This means that we can check to
+make sure that none of the data
+03:41 has changed.
+03:42 And we can confirm the
+person who sent the data.
+03:45 That provides an additional
+level of integrity
+03:48 that could be
+important if you're
+03:50 sending very sensitive data.
+03:52 It's also common
+to use certificates
+03:54 to be able to identify
+devices or people
+03:57 and provide additional
+factors of integrity,
+03:60 especially when you're
+transferring data
+04:02 from one device to another.
+04:04 And lastly, we have the
+concept of nonrepudiation.
+04:07 This means that we have
+proof of integrity,
+04:10 and we can confirm
+without a doubt
+04:12 that the information that
+we've received really
+04:14 did come from the
+originating party.
+04:17 If you've done any work
+in information technology,
+04:20 you know how important it is for
+your systems to be available.
+04:25 Availability is that
+leg of the CIA Triad
+04:27 that ensures that people
+have access to the data
+04:30 that they'd like to view.
+04:31 One way to provide
+this availability
+04:33 is to have systems
+that are designed
+04:36 to always be up and running.
+04:37 We might combine
+this with a system
+04:39 that has fault tolerance, where
+we have multiple components.
+04:42 And if one of those
+components fails,
+04:45 the other component can
+pick up and continue
+04:47 to operate normally.
+04:48 And of course, if you're
+concerned about systems being
+04:51 available, you'll
+constantly need
+04:53 to make sure that they
+are managed and updated
+04:55 by patching those systems.
+04:57 This ensures that the
+systems are always
+04:59 as stable as possible and
+that we can close any existing
+05:02 security holes, preventing
+someone from gaining access
+05:06 through some type of exploit.

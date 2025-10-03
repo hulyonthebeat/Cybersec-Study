@@ -1,0 +1,400 @@
+00:02 If you're installing
+a new wireless network
+00:04 or you're troubleshooting an
+existing wireless network,
+00:07 you may want to consider
+performing a site survey.
+00:10 This allows you to
+better understand
+00:11 how your wireless
+network may perform.
+00:14 And it might also
+give you some insights
+00:15 into how other
+networks around you
+00:17 may be affecting your signal.
+00:19 One of the first
+steps of a site survey
+00:21 is to get a better understanding
+of what access points may
+00:24 be currently installed.
+00:25 These may be access points
+that are part of your network,
+00:28 or it may be access points
+that are simply located
+00:31 in a close geographical area.
+00:33 Obviously, if there
+are access points that
+00:35 are outside of your
+control, then you'll
+00:37 have to configure
+your access points
+00:39 to work around the
+existing frequency use.
+00:42 The site survey will
+detail everything
+00:45 about the current
+spectrum and give you
+00:47 an idea of what
+channels might be
+00:49 best for your wireless network.
+00:51 And, of course, with technology,
+things can change quite a bit.
+00:54 So it might be a good
+idea to perform this site
+00:56 survey on regular intervals.
+00:58 This will give you a chance
+to see if the access points
+01:01 outside of your control
+may have changed,
+01:03 and there might be
+additional access points that
+01:06 might require you
+to make changes
+01:07 to your existing
+wireless network.
+01:09 A good way to visualize
+your wireless network
+01:12 is with a heat map.
+01:13 This is a heat map I
+took with my network.
+01:16 And you can see the
+areas where there's
+01:17 more signal have the
+colors yellow or red.
+01:20 As the signal decreases,
+you can see that the colors
+01:23 become darker or more bluer.
+01:25 It's sometimes
+difficult to predict
+01:27 how wireless signals might
+work in a particular workplace.
+01:30 These heat maps allow you
+to go from room to room
+01:33 and get an idea of what you
+might expect with signal
+01:36 strengths on your network.
+01:38 You might also use
+wireless survey tools
+01:40 to gather more information
+about the wireless networks
+01:43 around you.
+01:43 This can provide
+you with a summary
+01:45 of all of the
+different access points
+01:47 or SSIDs that are in your area.
+01:49 You can see BSSID, channel
+information, the bands
+01:52 or frequencies that are
+in use and other details
+01:55 about the wireless network.
+01:57 This is a good way to determine
+what access points may have
+02:00 the best coverage for
+your area, and you
+02:03 can move around to see how
+these numbers might change.
+02:05 This is also a good way to
+see what type of interference
+02:08 might be in your area.
+02:10 And if you're trying to track
+down where problem areas might
+02:12 be on your wireless
+network, these survey tools
+02:15 can provide you with a
+great deal of feedback.
+02:17 Our operating
+systems also include
+02:19 a number of built-in tools
+for wireless networking.
+02:22 Sometimes, this is
+a separate utility
+02:24 you can run or may be built-in
+to the wireless interface that
+02:27 is currently associated
+with your connection.
+02:29 There are also a number
+of third-party tools
+02:31 that you can download.
+02:32 This is a screenshot
+from NetSpot
+02:34 that I downloaded
+and ran on my system.
+02:37 And it instantly gave me a list
+of all of the wireless networks
+02:40 around me, as well as
+some valuable metrics
+02:42 that can help me understand what
+access points are close to me
+02:46 and what access points
+may be farther away.
+02:48 And if you believe there
+may be other devices that
+02:50 might be using the same
+frequencies as your access
+02:53 points, you may want to
+invest in a spectrum analyzer.
+02:56 This will show you all signals
+on a particular frequency,
+02:60 whether they originated
+from an access point
+03:02 or from any other device.
+03:04 Many organizations will
+manage their mobile devices
+03:07 through the use of a mobile
+device manager, or MDM.
+03:11 These are especially useful
+for managing devices that
+03:14 may be owned by the company
+and also for devices
+03:16 that may be user-owned.
+03:18 Sometimes we refer to these
+user-owned devices as BYOD,
+03:22 or "bring your own device."
+03:23 An MDM allows the
+system administrator
+03:26 to manage all of
+the mobile devices
+03:27 for a particular organization.
+03:29 This means that they can
+roll out certain policies
+03:32 or require that certain
+applications are always
+03:35 installed on those devices.
+03:37 It can also be used
+to set policies
+03:39 on what features of the
+mobile device may be used.
+03:42 For example, the
+camera on your phone
+03:44 may be disabled when you're
+in the corporate headquarters,
+03:46 but when you leave the building,
+the camera is re-enabled.
+03:49 This also allows
+the administrator
+03:51 to configure segmentation
+on your mobile device
+03:53 where a portion of your device
+is dedicated for business use.
+03:57 This provides a way for you
+to keep your personal details
+03:60 on this phone but keep
+all of that data protected
+04:03 and separate from
+the business data.
+04:05 From a security perspective,
+this functionality
+04:07 can provide you with a way to
+push down security policies,
+04:10 so you may require that
+all mobile devices have
+04:13 screen locks that are forced
+on after a certain amount
+04:16 of inactivity.
+04:17 And it may require passwords or
+personal identification numbers
+04:20 to re-login to
+that mobile device.
+04:23 As we mentioned
+earlier, "BYOD" stands
+04:26 for "bring your own device."
+04:28 Sometimes you'll hear
+this referenced as "bring
+04:30 your own technology."
+04:31 This is when an employee
+brings their personal phone
+04:34 into the workplace to be
+used both for personal use
+04:37 and for work purposes.
+04:38 The challenge, of course,
+is that these devices
+04:41 have to meet the
+company requirements so
+04:43 that they can be managed through
+the mobile device manager.
+04:46 As long as that mobile
+device is relatively modern,
+04:48 it can be easily managed using
+your mobile device manager.
+04:52 This is an important
+step in the process
+04:54 of using a BYOD
+device because you
+04:56 have to make sure that the
+user's information remains
+04:59 private and secure.
+05:00 And you also have to make sure
+that the company information is
+05:03 secure as well.
+05:04 It's also important to set
+policies and procedures
+05:07 for when these mobile
+devices change.
+05:09 It's not uncommon
+for someone to sell
+05:11 or to trade in an older phone
+when they purchase a new phone.
+05:15 So you have to make sure that
+the data on the old phone
+05:18 is properly deleted and that
+the new phone is now integrated
+05:21 into the mobile device manager.
+05:24 Not all organizations
+require their users
+05:27 to bring in their
+personal phones.
+05:28 Some organizations rely on COPE.
+05:31 This stands for corporate
+owned, personally enabled.
+05:34 This means that the company is
+purchasing the mobile device
+05:37 and they're assigning
+it to employees
+05:39 in their organization.
+05:40 This COPE device
+could exclusively
+05:42 be reserved for corporate
+use, but many organizations
+05:45 will also enable
+those devices to be
+05:47 used not only as a
+corporate mobile device
+05:50 but also for personal use.
+05:52 This is very similar
+to the process
+05:53 that many organizations follow
+for their computers and laptops
+05:57 where the company will
+purchase the asset
+05:59 and then assign those
+assets to the users.
+06:02 As with the "bring
+your own devices,"
+06:04 the corporately-owned
+devices are also
+06:06 configured in a
+similar way where
+06:08 corporate data is partitioned
+off from any personal data.
+06:11 This allows the
+administrator to delete
+06:13 one partition on
+that mobile device
+06:15 without affecting data
+in any other partition.
+06:18 Some organizations
+even give you a choice
+06:20 of what device will
+be assigned to you.
+06:22 We refer to this as "choose
+your own device," or CYOD.
+06:26 This is still a
+corporate-owned device,
+06:28 but they give the
+user the ability
+06:30 to choose what type of
+corporate-owned device
+06:32 they would like to receive.
+06:34 Some of the security
+challenges around mobile phones
+06:36 is that they are very mobile, so
+they could be located anywhere
+06:40 in the world.
+06:41 They also contain a
+great deal of data
+06:43 and they can be easily
+hidden on someone's person.
+06:46 Our modern cellular
+networks work
+06:48 on standards such as
+4G and 5G and they're
+06:51 separated out into different
+areas of geography.
+06:54 We refer to those
+areas as cells,
+06:57 which is why we refer
+to these as cell phones.
+06:59 Because we don't have full
+control of all of the data
+07:02 that is being sent to and
+from these mobile devices,
+07:04 we have concerns with traffic
+monitoring, or even someone
+07:08 tracking another
+person's location.
+07:10 Anyone in the world could
+potentially gain access
+07:13 to these mobile phones,
+so having a secure device
+07:16 and maintaining updates and
+patches for those devices
+07:19 is critical for
+maintaining the security.
+07:21 Wi-Fi devices present
+similar security concerns.
+07:25 These devices have full
+access to the internet,
+07:27 and we have to be
+concerned about what
+07:29 data is being sent over
+these wireless frequencies.
+07:32 Ideally, all of the networks
+we should be connecting to
+07:35 would be encrypted.
+07:36 This isn't always
+the case when you
+07:38 visit a coffee shop
+or a hotel, so you
+07:40 have to make sure that you have
+VPN or some other encryption
+07:43 technology available.
+07:45 Attackers could also be
+in the same general area
+07:48 as your Wi-Fi
+device, allowing them
+07:50 to monitor the
+traffic that's being
+07:51 sent to and from your
+mobile and Wi-Fi devices.
+07:55 This could also be an
+opportunity for an attacker
+07:57 to sit in the middle
+of a conversation using
+07:59 an on-path attack.
+08:00 And if the attacker is
+in the same general area,
+08:03 they could cause interference
+over these Wi-Fi frequencies,
+08:06 creating a denial
+of service attack.
+08:08 And, of course, Bluetooth takes
+advantage of these wireless
+08:11 frequencies to be able to send
+information over relatively
+08:15 short distances.
+08:16 We sometimes refer to
+Bluetooth as a PAN,
+08:18 or a personal area network.
+08:20 Connecting our mobile devices
+to headsets, smartwatches,
+08:23 and other accessories
+allows us flexibility
+08:27 without having to use cables
+to connect everything together.
+08:30 But a device connecting
+over Bluetooth
+08:32 could gain access to the data
+that's on your mobile device.
+08:35 That's why there
+is a formal pairing
+08:37 process whenever you're first
+connecting to a Bluetooth
+08:39 device.
+08:40 And you should be very careful
+not to automatically connect
+08:43 to a Bluetooth
+device, especially
+08:45 if you have no idea where
+that device might be.

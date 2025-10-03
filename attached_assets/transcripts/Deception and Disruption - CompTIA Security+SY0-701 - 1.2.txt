@@ -1,0 +1,175 @@
+00:02 As an IT security
+professional, you'll
+00:04 spend a lot of time trying to
+prevent attackers from gaining
+00:07 access to your systems.
+00:09 But you'll also be able to use
+your knowledge and techniques
+00:12 of security to create
+deception and disruption
+00:16 to those same attackers.
+00:18 One way to provide
+this deception
+00:20 is by using a honeypot.
+00:22 A honeypot is a way to attract
+attackers to your system
+00:25 and be able to keep them
+involved in these systems
+00:29 so that you can see what
+type of security techniques
+00:32 they're trying to
+use against you.
+00:34 In most of these
+cases, of course,
+00:36 the attacker is actually
+an automated process.
+00:39 And what you're trying to do is
+to see what type of automation
+00:43 is being used and
+what type of systems
+00:45 are they trying to attack.
+00:46 These honeypots
+are a virtual world
+00:49 that effectively attracts these
+automated systems or attackers.
+00:53 And they spend all of their time
+trying to identify or attack
+00:57 systems which in reality are
+not part of your production
+01:00 processes.
+01:01 If you wanted to build your
+own honeypot and virtual world,
+01:05 you can do that using a number
+of commercial and open-source
+01:09 software packages.
+01:10 This also creates a bit of
+a race between you creating
+01:14 virtual worlds
+that, in most cases,
+01:16 are not production systems and
+the attackers that are trying
+01:20 to discern whether these
+systems are actual systems
+01:24 or if they are trapped
+inside of a honeypot.
+01:27 As the attackers get better
+with identifying a honeypot,
+01:30 we increase the complexity
+and intelligence
+01:32 of our honeypots to make them
+that much more realistic.
+01:36 It's very common,
+in fact, to combine
+01:38 a number of these
+virtualized honeypots
+01:41 into much larger infrastructures
+that we call honeynets.
+01:44 These honeynets may consist of
+workstations, servers, routers,
+01:49 firewalls, and
+anything else to make
+01:51 the entire infrastructure
+look a little bit more
+01:54 real to the attacker.
+01:56 Once you combine all of
+these smaller honeypots
+01:58 into one much larger
+honeynet, you've
+02:01 now created a much more
+believable environment
+02:04 and hopefully one that will
+keep the attackers very busy.
+02:07 If you'd like to learn
+more about the techniques
+02:09 and technologies
+we're using today
+02:11 to create these
+honeypots and honeynets,
+02:13 you can visit
+projecthoneypot.org.
+02:16 We can even go down to the file
+level and create honeyfiles.
+02:21 These are files that
+have fake information,
+02:23 or they may be files that
+appear to be very important
+02:26 or contain sensitive
+information.
+02:29 For example, you might have a
+honeyfile called passwords.txt,
+02:33 which, of course, does
+not actually contain
+02:36 the passwords to your systems.
+02:37 But the attacker
+doesn't know that.
+02:39 And they may find this to
+be a very attractive file
+02:42 and spend a lot of time
+going through the information
+02:45 contained within that honeyfile.
+02:47 In your normal
+production network,
+02:49 no one should be accessing
+these honeyfiles.
+02:52 So if someone does
+gain access to the file
+02:55 and opens or views
+the information,
+02:57 you may want to have
+alerts or alarms sent back
+02:60 to a management
+station so that you
+03:02 know someone is poking
+around in the honeyfiles
+03:05 who probably should
+not be there.
+03:07 And another type of data that
+might help you identify issues
+03:11 with data that's being
+released into the public
+03:14 would be a honeytoken.
+03:16 Honeytokens are a
+bit of traceable data
+03:19 that you would add
+to your honeynet.
+03:21 So if that information is
+copied and distributed,
+03:24 you know exactly
+where it came from.
+03:27 For example, you might
+put API credentials out
+03:30 on a public cloud share to
+see who may come by and grab
+03:34 those credentials.
+03:35 Of course, these API credentials
+are not actual usable API
+03:39 credentials.
+03:40 You've simply made
+them up and put them
+03:42 into a file that is then
+accessed by the attacker.
+03:45 Or you might have a file that
+contains a number of fake email
+03:48 addresses.
+03:49 Because these email addresses
+are not used by anyone,
+03:52 you can constantly monitor
+for those addresses to appear
+03:55 somewhere else on the internet.
+03:57 And if they do, you
+can see exactly who
+03:59 posted it, which might give
+you information about who
+04:02 may be attacking your network.
+04:03 And of course, these honeytokens
+can be any type of data
+04:06 that you might falsify and put
+into an area for an attacker
+04:10 to find.
+04:11 This could be database
+records, browser cookies,
+04:14 pixels on a web page,
+or anything else
+04:17 that you could track if it
+happens to be posted somewhere
+04:20 else on the internet.

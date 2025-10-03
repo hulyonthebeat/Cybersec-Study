@@ -1,0 +1,301 @@
+00:02 One of the most common
+security procedures
+00:04 for almost any
+organization is one
+00:07 related to change management.
+00:09 Change management
+assures that we
+00:10 have a set of processes
+and procedures each time
+00:14 a change is made to
+any of our systems.
+00:16 By putting in these
+checks and balances,
+00:18 we can help prevent
+downtime, confusion,
+00:20 and mistakes that
+come when changes are
+00:23 being made in the organization.
+00:25 With change management,
+there are a series
+00:27 of steps in the entire process.
+00:29 We start with the
+process of determining
+00:31 what the scope might
+be for this change.
+00:34 Are we modifying
+a single server?
+00:36 Are we modifying
+multiple devices?
+00:38 And are we updating
+an entire operating
+00:40 system or a single file?
+00:42 We also need to know how risky
+it will be to make this change.
+00:45 Are we making a change to
+an entire operating system
+00:48 or will this risk only affect
+one specific application
+00:51 running on that device?
+00:53 We will also need a
+formal plan for the change
+00:55 to understand exactly
+what part of these systems
+00:58 will be changing,
+and then we'll need
+01:00 to get approval
+from the end user
+01:02 that these changes
+can indeed be made.
+01:05 Most organizations will
+have a change control board.
+01:08 This board is responsible for
+analyzing all of the proposed
+01:11 changes and then approving
+and scheduling those changes.
+01:15 The change control
+board will also
+01:17 look to see that there
+is a backup plan.
+01:19 So if something doesn't go
+well during the change process,
+01:22 there's always a way to get
+back to where we started.
+01:25 And once that
+change is completed,
+01:26 we can document those changes
+so that everyone knows what
+01:29 was modified on those systems.
+01:32 Security teams also
+deal with onboarding.
+01:35 This is the process
+of bringing someone
+01:37 into the organization, either
+a new hire or a transfer
+01:41 from another department.
+01:42 During this onboarding
+process, the security team
+01:45 will provide the new hire with
+the employee handbook or a list
+01:48 of the acceptable
+use policies that
+01:50 will need to be signed off
+and approved by the new hire.
+01:54 New accounts will
+need to be created
+01:55 so the user can log
+in to the network,
+01:58 and we'll also need to make
+sure that the correct rights
+02:00 and permissions are associated
+with this particular user.
+02:03 All that's left is to give
+the new hire their laptop,
+02:06 mobile device, and any
+other technologies they'll
+02:09 need to perform
+their job function,
+02:11 and they are now part of
+the network and can log in.
+02:15 Just as we have formal policies
+and procedures for onboarding,
+02:19 we also need to create formal
+policies and procedures
+02:22 for offboarding.
+02:23 This way, we know
+exactly what should
+02:25 happen with all of
+the user's assets
+02:27 when they decide to
+leave the organization.
+02:29 These procedures
+answer questions
+02:31 such as what happens to the
+hardware that has been assigned
+02:34 to this user and, perhaps
+more importantly, what
+02:37 happens to the data that
+is saved on that hardware.
+02:40 It's also a good best
+practice to disable
+02:42 the account associated
+with the user in case
+02:45 there are encrypted
+files or anything else
+02:47 that may need to
+be retrieved later.
+02:49 If we were to delete
+these accounts,
+02:51 it's very possible that we
+could lose important decryption
+02:54 keys or important data that may
+be stored on those accounts.
+02:58 It's also very common
+for organizations
+03:01 to maintain a
+series of playbooks.
+03:03 These playbooks
+define a set of steps
+03:05 that should be followed in the
+case of a particular event.
+03:08 For example, if you need to
+investigate a data breach,
+03:11 there should be a
+playbook that describes
+03:14 exactly what should be
+done first, what should
+03:16 be done second, and so on.
+03:18 The same thing might apply
+to recover from ransomware.
+03:21 There should be a separate
+playbook for that, as well.
+03:23 There are obviously, then,
+a large number of playbooks
+03:26 that would be created providing
+that step-by-step overview
+03:30 of exactly what to
+do and when to do it.
+03:33 Once we create this
+series of steps,
+03:35 we can also integrate them into
+more of an automated process.
+03:39 This is often integrated
+into a SOAR platform.
+03:42 That stands for Security,
+Orchestration, Automation,
+03:45 and Response.
+03:46 This SOAR platform
+allows us to integrate
+03:48 many third-party products
+into one single platform
+03:51 and be able to automate
+connections between all
+03:54 of those very diverse systems.
+03:56 This means we can automate
+some of the more mundane tasks
+03:60 and have the security teams
+concentrate on doing much more
+04:03 important work.
+04:05 Technology never
+stops integrating.
+04:07 There are always new
+technologies and new processes
+04:10 that we need to integrate
+into our environments.
+04:12 That's why we need
+to constantly monitor
+04:15 and in some cases revise
+the processes and procedures
+04:18 that we use on a daily basis.
+04:20 For example, we may need
+to update and create
+04:23 a stronger security posture.
+04:25 That means that we would need
+to tighten our change control
+04:28 process.
+04:28 We may need to create
+additional playbooks.
+04:31 There may be an acquisition
+of additional technologies
+04:34 required and anything
+else that can
+04:36 help us make our environment
+even more secure.
+04:39 We might also want to look
+through our existing playbooks
+04:42 and see if there's opportunities
+to make those playbooks more
+04:44 efficient or more secure.
+04:46 We might also want to
+create new playbooks
+04:49 if we happen to have
+installed new technologies
+04:51 into our infrastructure.
+04:53 We also have to keep an eye
+on any emerging threats.
+04:56 Attackers are always finding
+new ways to get into systems
+04:59 or take advantage
+of vulnerabilities,
+05:01 and we need to make sure that
+our playbooks, our processes,
+05:04 and all of our procedures take
+into account these new emerging
+05:08 threats.
+05:09 The governance structure
+for many organizations
+05:12 starts with a board.
+05:13 Sometimes this is a
+board of directors.
+05:15 It's a panel of
+specialists that set
+05:17 the tasks or the
+series of requirements
+05:20 for a committee to follow.
+05:21 These are usually
+very broad objectives,
+05:24 and it's left up
+to the committee
+05:25 to determine the best way to
+implement those objectives.
+05:28 Committees usually exist
+of subject matter experts
+05:31 and may include a member of the
+board as part of the committee.
+05:35 The committee will
+take direction
+05:37 from the board at what task
+needs to be accomplished,
+05:40 and then they'll work on
+putting the next steps together
+05:42 to meet those particular goals.
+05:44 Once that task has
+been completed,
+05:46 it can be presented to
+the board for approval
+05:48 or to have the board provide
+additional feedback or changes.
+05:52 If you're working in
+the public sector, which
+05:54 would be a government
+organization,
+05:56 then there are a different set
+of policies and procedures.
+05:60 Many of the concerns associated
+with a governmental agency
+06:03 would be around legal issues,
+administrative requirements,
+06:06 and, in many cases,
+political issues.
+06:08 The presentation and
+scope of this information
+06:11 is also very different than
+a private organization.
+06:14 Since a governmental agency
+is working for the people,
+06:17 all of these meetings tend
+to be open to the public.
+06:20 And for both public and
+private organizations,
+06:23 there are different ways
+to approach governance.
+06:26 One is through a
+centralized form,
+06:28 and the other would
+be decentralized.
+06:30 With centralized
+governance, there
+06:32 tends to be one group
+that handles the decisions
+06:35 for the entire organization.
+06:37 With decentralized
+governance, those decisions
+06:39 can be made by others,
+specifically those who may even
+06:42 be doing those particular jobs.
+06:44 There's no right or
+wrong way to present
+06:47 this type of
+governance, but it needs
+06:49 to be one that works best for
+that particular organization.

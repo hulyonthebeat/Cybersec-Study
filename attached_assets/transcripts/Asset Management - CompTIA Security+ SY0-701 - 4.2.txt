@@ -1,0 +1,366 @@
+00:02 Every organization
+has a formal process
+00:05 for acquiring goods and
+services from third parties.
+00:08 This is part of the
+purchasing process.
+00:10 And it's often a
+very formal process
+00:12 which requires
+sign-off and approval
+00:15 by a number of different
+parts of your organization.
+00:18 This process usually
+starts with the end user.
+00:20 They may have a particular
+software or hardware
+00:23 requirement, and they'll work
+with the information technology
+00:26 group and the
+purchasing department
+00:28 to obtain those
+goods or services.
+00:30 This usually involves
+analysis of the budget
+00:33 and if that particular
+department can afford
+00:35 to purchase that particular
+product and, of course,
+00:38 formal approvals by
+individuals in IT,
+00:41 the purchasing department,
+and most likely the management
+00:44 of the company.
+00:45 This process will
+probably require some type
+00:48 of negotiation with the
+supplier to be assured
+00:51 that the organization is getting
+the best price for what they're
+00:54 purchasing.
+00:54 This usually involves a
+back and forth process
+00:57 between the organization
+and the supplier
+00:59 as they negotiate pricing,
+any terms of licensing,
+01:03 and any particular
+contract details.
+01:05 Once the negotiations
+are complete,
+01:08 the actual purchase can be made.
+01:10 This usually starts with the
+supplier providing the goods
+01:13 or services, and then once
+those goods or services
+01:16 are delivered, they will
+provide an invoice for the cost.
+01:19 There are usually terms
+associated with the invoice.
+01:22 Those terms may
+require the company
+01:23 to pay the entire amount
+of the invoice in full
+01:26 immediately upon
+receiving the goods.
+01:28 Or, there might be a time frame,
+such as 30 days or 60 days,
+01:32 before the company must
+pay that invoice in full.
+01:36 If the company is purchasing
+a tangible product,
+01:38 they'll receive those goods then
+add that into a central asset
+01:42 tracking system.
+01:44 This is a way to manage
+all of the assets received
+01:46 by the company and
+be able to track them
+01:48 for the entire life cycle
+of that particular product.
+01:52 The first step is
+understanding who
+01:54 has control of that particular
+asset and their assigned
+01:57 ownership in this
+asset tracking system.
+01:59 So if someone receives
+a laptop, the laptop
+02:02 is put under their name.
+02:03 And if we need to make
+any changes or updates
+02:06 to that laptop,
+we visit that user
+02:08 to be able to gain
+access to the asset.
+02:11 Our asset tracking
+system will allow
+02:13 us to designate the type
+of device this might be,
+02:15 so we can call it a laptop,
+a desktop, a mobile device
+02:19 or any other type of system.
+02:21 We also then need to determine
+whether this is hardware
+02:24 or whether this is software.
+02:26 This not only allows us to
+recognize what type of asset
+02:29 this might be,
+but it also allows
+02:31 us to understand
+the tax liability
+02:33 for these different types.
+02:35 For example, hardware
+is a capital expenditure
+02:37 and there may be depreciation
+that is taken on the hardware,
+02:40 and that affects the taxes
+associated with that asset.
+02:44 Software, however, doesn't
+generally depreciate,
+02:47 so this is purely
+an operating expense
+02:49 and it's taxed differently
+than a capital expense.
+02:53 Our asset tracking
+system is not only used
+02:55 when we purchase the
+product, but we also
+02:57 use it for the entire life cycle
+of that product to inventory,
+03:01 understand where the
+product happens to be,
+03:03 and provide some type of
+tracking for the product.
+03:06 For example, you
+may be able to pull
+03:08 an inventory of the
+devices on your network
+03:10 to understand where all of
+the laptops, the routers, all
+03:13 of the cables might be, and
+every other hardware component
+03:16 associated with these devices.
+03:18 This is also very useful
+for our help desk.
+03:21 Not only can they associate
+a user with a particular help
+03:24 desk ticket, they can
+populate that ticket
+03:26 with detailed information
+about the device make
+03:29 and model so that the technician
+knows exactly what they're
+03:32 looking for when they start
+working on this ticket.
+03:34 The asset tracking system
+also allows the enumeration
+03:38 of these devices.
+03:39 For example, a desktop computer
+is more than just one computer.
+03:43 Inside of that device is
+CPU, memory, storage drives,
+03:47 keyboards, mice, and
+other peripherals.
+03:49 Our asset tracking system allows
+us to see it as a single entity
+03:53 or to understand what those
+individual components might
+03:56 be inside of that device.
+03:58 And to provide additional
+identification of the device,
+04:01 we might include an asset
+tag that we can physically
+04:03 attach to the device.
+04:05 Not only does this tag
+allow us to associate
+04:08 a particular number or
+barcode with a device,
+04:11 having that label on
+the physical device
+04:13 can also act as a security
+feature should this device
+04:17 become lost or stolen.
+04:19 There may be times when we need
+to reuse a particular device.
+04:22 And this can be a
+bit of a challenge
+04:24 if there is a storage
+drive on that device.
+04:26 We may need to remove all of the
+company data from that device
+04:30 and ensure that no
+one could ever recover
+04:32 that data, especially if we're
+decommissioning or giving
+04:36 this device away.
+04:37 There are different ways
+to sanitize the media
+04:39 on these devices, depending
+on what you're planning
+04:41 to do with that device.
+04:43 For example, if you're
+planning to completely dispose
+04:46 of this device and
+send it for recycling,
+04:48 we may want to delete everything
+that's on that storage drive.
+04:51 But if we're planning to
+use this device internally
+04:54 for another
+employee, we may only
+04:56 need to delete certain
+files that might
+04:58 be sensitive on that device.
+05:00 If we are planning to
+reuse these storage drives,
+05:03 the goal is to
+use a utility that
+05:04 can securely delete the
+information on these devices.
+05:08 That would mean
+that no one would
+05:10 be able to recover that data.
+05:11 Once the secure
+delete is complete,
+05:14 that information is
+no longer accessible.
+05:17 This allows us to reuse these
+devices with the same storage
+05:20 drives, which means
+that we can allow others
+05:22 in the organization to
+make use of that asset
+05:25 without worrying that sensitive
+data might be seen by others.
+05:28 If we want to guarantee that
+the data on that hard drive
+05:32 will never be seen
+by anyone again,
+05:34 then we may want to
+physically destroy the drive.
+05:37 One way to do this is
+by using a shredder
+05:40 or industrial pulverizer
+that will completely
+05:42 destroy the drive.
+05:44 If you only have a
+few drives that you
+05:45 need to physically destroy, you
+can probably do this yourself
+05:48 with a drill or a hammer.
+05:50 Once you put holes into
+these dry platters,
+05:52 there's no way to
+recover the data that
+05:54 was on those storage drives.
+05:56 If you want to render
+a hard drive unusable
+05:58 and destroy all of the
+data on that drive,
+06:01 you can degauss the drive.
+06:03 This uses a strong
+electromagnetic field
+06:05 to be able to delete all
+of the data on that drive.
+06:08 And if it's a hard
+drive, it will
+06:10 render that drive unusable.
+06:12 And in some cases,
+an organization
+06:14 may choose to incinerate all
+of these storage drives, which
+06:17 will definitely ensure
+that no one would be
+06:19 able to use that drive again.
+06:22 Some organizations, though,
+have hundreds or even
+06:24 thousands of devices that
+they might be retiring,
+06:27 and they need to make sure
+that all of those drives
+06:30 are completely destroyed.
+06:31 But they don't have time
+to destroy thousands
+06:34 of drives themselves,
+so they'll contract
+06:36 with a third party
+that specializes
+06:38 in drive destruction.
+06:40 This usually involves more
+than simply handing drives off
+06:43 to a third party.
+06:44 That third party has to
+not only destroy the drives
+06:47 but they need to provide a
+confirmation that the drives
+06:50 are indeed now destroyed.
+06:51 This confirmation is commonly
+referred to as a certificate
+06:55 of destruction.
+06:56 This certificate
+provides a confirmation
+06:58 that all of the drives that
+you've given to a third party
+07:01 have now been
+completely destroyed
+07:03 and now you know
+that all of that data
+07:05 is no longer accessible.
+07:07 Just as there are times when
+we need to destroy data,
+07:10 there's also times when we need
+to be sure that we retain data.
+07:14 This data retention might
+involve the original data
+07:16 sources, any copies
+of those data sources,
+07:19 backups of the data, and any
+other place where that data may
+07:23 be stored in the organization.
+07:25 Depending on the rules
+and regulations associated
+07:28 with your organization,
+there might be a mandate
+07:30 to provide data retention.
+07:32 For example, certain
+organizations
+07:34 are required to keep emails
+for a certain number of years,
+07:38 or there might be
+financial data that
+07:40 needs to be stored for a
+certain amount of time.
+07:42 There are usually a set
+of policies and procedures
+07:44 that are specifically written
+with data retention in mind,
+07:48 especially if it's
+an organization that
+07:50 is mandated to keep that data.
+07:52 Retaining data might also
+be a good best practice
+07:55 for your organization.
+07:56 For example, you might tie
+this into your backup policy
+07:59 in case there's data that's
+accidentally deleted.
+08:02 And, of course, if you
+need to call a disaster
+08:04 and move all of your
+data to another location,
+08:07 you'll have that data
+retained to bring it up
+08:09 and running at that new site.
+08:11 Different types of
+data may require
+08:14 different types of retention.
+08:15 So you need to know exactly
+what data you're working with,
+08:18 what the requirements are
+for retaining that data,
+08:21 and make sure that all
+of the proper procedures
+08:23 are in place to provide the
+right type and length of data
+08:26 retention.

@@ -1,0 +1,172 @@
+00:02 In previous videos, we've
+talked about how easy
+00:05 it would be to gain access
+to someone's network
+00:07 by leaving USB keys
+around their parking lot,
+00:10 hoping that somebody picks one
+up on the way into the office
+00:13 and plugs it into their computer
+once they get to their desk.
+00:16 But what if your
+employees are so
+00:18 well-trained that a USB
+key in a parking lot
+00:20 is not going to be plugged in?
+00:22 And they're going to
+prevent any type of access
+00:24 from the outside.
+00:26 You've done such a good job
+at training your employees
+00:28 that they're not going to click
+links inside of their emails
+00:31 either.
+00:31 And they're not going to run
+any type of attachments that may
+00:34 come with any of the messages.
+00:36 So instead of the
+attacker trying
+00:38 to get inside of
+your network, they'll
+00:40 instead, try to gain
+access to the system
+00:43 that you will access later on.
+00:45 We refer to this as a
+watering hole attack.
+00:47 That means the attacker will
+poison the watering hole
+00:50 and simply wait
+for you to visit.
+00:53 This obviously requires
+for the attacker
+00:55 to do a little bit of research.
+00:57 They need to understand
+what third party
+00:59 sites your organization
+might visit, and then
+01:02 try to find a way into
+that third party site.
+01:05 This might be something that
+your employees do every day.
+01:07 For example, they
+might submit orders
+01:09 on a website for a local
+coffee shop or sandwich shop.
+01:13 And if the attacker can gain
+access to the sandwich shop web
+01:16 server, they could potentially
+infect your company.
+01:19 Of course, this would
+require that there
+01:21 be some type of
+vulnerability associated
+01:24 with that third party website.
+01:26 Or maybe they're sending email
+attachments to the sandwich
+01:29 shop, hoping the sandwich
+shop clicks on it
+01:32 so they can gain access
+to their network,
+01:34 and then ultimately gain
+access to your network.
+01:37 As part of this
+watering hole attack,
+01:39 the attacker may be poisoning
+all of the water for everyone
+01:43 who visits this
+particular website.
+01:45 But of course, they know that
+eventually, your organization
+01:48 will visit this
+sandwich shop website.
+01:51 And that's the one
+connection that they're
+01:53 interested in pursuing.
+01:55 Here's a good example
+of a watering hole
+01:57 attack being used.
+01:58 This occurred in
+January of 2017.
+02:01 And the attackers were
+successful in poisoning
+02:04 the water in the Polish
+Financial Supervision
+02:07 Authority, the National Banking
+and Stock Commission of Mexico,
+02:10 and the state-owned
+bank in Uruguay.
+02:13 Once these sites were exploited,
+they added malicious JavaScript
+02:17 files to the web server.
+02:18 But they were very specific on
+who they were trying to infect.
+02:22 In fact, they did not poison
+the entire water, but only
+02:25 a section of the water,
+only IP addresses that
+02:28 were associated with particular
+financial organizations.
+02:31 And banks would receive these
+malicious JavaScript files.
+02:34 Everyone else who
+visited these sites
+02:36 saw the normal site
+with no malicious code.
+02:39 Unfortunately, the results
+of this watering hole attack
+02:42 were never made public.
+02:43 So we're not sure if the
+attackers ever eventually got
+02:47 the access they were hoping
+to find from these third party
+02:49 sites.
+02:50 But we do know
+that they infected
+02:52 quite a number of sites through
+this watering hole attack.
+02:55 There's not any one thing that
+can help prevent a watering
+02:59 hole attack.
+02:60 You need to have
+a layered defense,
+03:01 or what we call in the
+industry as defense in depth.
+03:04 This means that you might
+have antivirus, a firewall,
+03:08 an intrusion prevention
+system, and multiple layers
+03:11 of security, so that if one
+device doesn't recognize
+03:14 something malicious, perhaps
+one of these other layers
+03:17 certainly will.
+03:18 This is why we often see
+firewalls and intrusion
+03:21 prevention systems
+often bundled together.
+03:23 The firewall might allow
+this traffic through.
+03:26 But once the traffic
+gets to the IPS,
+03:28 it will recognize that the
+contents of that network
+03:31 traffic are indeed malicious.
+03:33 And in the case of the
+malicious software that
+03:35 was running on the Polish
+Financial Supervision
+03:37 Authority, anyone
+who visited that site
+03:40 with those specific IP addresses
+and was using Symantec's
+03:44 antivirus software would
+receive a message saying that it
+03:47 recognized malicious code.
+03:49 And it would stop
+that from executing
+03:51 on an individual's computer.
+03:53 By putting these multiple
+layers of security in place,
+03:56 you're increasing the odds that
+you might recognize and block
+03:60 any of this malicious software.

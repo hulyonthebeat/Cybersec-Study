@@ -1,0 +1,472 @@
+00:02 In our previous video, we talked
+about the change management
+00:05 process.
+00:05 But of course, eventually,
+the actual change
+00:08 will need to be implemented
+into your environment.
+00:10 And that usually relies
+on the technical staff
+00:13 to be able to make
+these changes.
+00:15 When you're making changes to
+one or two devices at home,
+00:18 it's a relatively
+straightforward process.
+00:20 But when you're working in
+an environment with tens,
+00:23 hundreds, or even
+thousands of devices,
+00:25 what would be a very simple
+update for a single device
+00:28 can turn into a very
+complex process.
+00:31 So in this video, let's talk
+about the change control
+00:33 process from the perspective
+of the technician.
+00:36 The change control
+process itself
+00:38 is one that is concerned
+with what needs to change.
+00:41 But of course, the
+technician is the one
+00:44 who will be actually
+performing these changes.
+00:47 For example, a
+technician may be asked
+00:49 to make a change to an
+allow list or a deny list.
+00:52 These are lists
+that are commonly
+00:54 used to allow or prevent certain
+applications from working
+00:58 in your environment.
+00:59 This is because
+certain applications
+01:00 can be considered dangerous.
+01:02 These applications might
+have known vulnerabilities
+01:05 or perhaps they're
+well-known applications
+01:07 for carrying malware and
+infecting other systems.
+01:10 It would make sense,
+then, for a technician
+01:12 to add those malicious
+applications to a deny list
+01:16 or perhaps include only the
+applications that they'd
+01:19 like to run to an allow list.
+01:21 If you're managing
+an allow list,
+01:23 this means that only the
+applications you've named
+01:26 will be able to run on
+people's workstations.
+01:29 Everything is restricted
+except the things
+01:32 that you add to the allow list.
+01:34 A deny list is a little
+bit more flexible,
+01:37 in that you could run any
+application you'd like,
+01:40 except for the applications that
+have been specifically named
+01:43 on the deny list.
+01:45 For example, it's
+common to think
+01:46 of antivirus and anti-malware
+as being a very large deny list.
+01:50 Everything can
+run on your system
+01:52 except specific types
+of code that are
+01:55 identified by the anti-malware.
+01:58 When a change is submitted
+to a change control board,
+02:00 there's a very specific
+documented scope
+02:03 for making this change.
+02:05 And as part of this
+change control,
+02:07 you're limited to
+only making changes
+02:09 to what is specifically listed
+in the change control document.
+02:13 For example, a
+change control board
+02:15 may schedule a
+two-hour window for you
+02:17 to be able to upgrade a
+series of printer drivers.
+02:19 But that doesn't mean, during
+that same two-hour period,
+02:22 that you can make other
+changes to other applications
+02:25 just because the window
+happens to be available.
+02:28 However, this doesn't
+mean that you're
+02:30 limited to only what is
+listed in the change control
+02:33 documents.
+02:33 There may be times where you
+have to make additional updates
+02:37 or expand the scope to be able
+to complete the primary goal
+02:41 of that particular change.
+02:42 For example, you may find
+that the process of upgrading
+02:45 those printer drivers requires a
+modification to a configuration
+02:49 file on everyone's system.
+02:51 And although that wasn't
+specifically written
+02:53 as part of the scope
+of this change,
+02:55 this change can only take place
+if you make that modification.
+02:59 And if this is a relatively
+simple modification,
+03:02 there may be policies
+in place that
+03:04 allow you to make the
+decision to modify that
+03:07 file so that you can complete
+the overall change control
+03:10 process.
+03:11 This is why it's important to
+have a well-documented change
+03:13 control process so that everyone
+understands the procedures that
+03:17 should occur if you need to
+change the scope of the change
+03:20 control.
+03:21 When most people hear
+the term change control,
+03:24 they automatically
+think about downtime.
+03:27 And although this
+doesn't necessarily
+03:29 mean that there will be
+downtime during the change,
+03:32 we very often set aside a
+certain range to tell people
+03:35 that there might be
+some unavailability
+03:37 during this particular window.
+03:39 This is one of the reasons
+as an IT professional
+03:42 we tend to make these changes
+during non-production hours.
+03:45 So the overnight hours or
+times when people are not
+03:49 working on a
+particular application
+03:51 would be a perfect time to make
+any type of significant change
+03:54 to the application.
+03:55 If you work for an organization
+that is up and running 24/7,
+03:59 then you may find
+it very difficult
+04:01 to find a change control window
+where downtime is tolerated.
+04:05 In those environments,
+it's probably
+04:06 more common to
+have a system where
+04:08 you could switch to
+a secondary system,
+04:11 update the primary system, and
+then switch over seamlessly
+04:15 to prevent any type of downtime.
+04:17 This move between a primary
+and secondary system
+04:20 is probably one that's
+relatively automated
+04:23 so that it can make that
+change as quickly as possible.
+04:26 This also allows you
+to monitor the change.
+04:28 And if you notice that
+there are problems,
+04:30 you can switch back to
+the secondary system,
+04:33 which at this point, you
+haven't made any changes to.
+04:36 This makes it very
+easy to fall back
+04:37 to a previous configuration
+by simply pointing
+04:40 all of your users to
+either the primary
+04:42 or the secondary system.
+04:44 And of course, if there
+could be downtime,
+04:46 you need to be
+sure that everyone
+04:48 is aware of any
+potential outages that
+04:50 may occur during that window.
+04:52 It's common to send out
+emails informing everyone
+04:55 of this particular downtime.
+04:56 Or you could have a centralized
+change control calendar
+04:59 where people can
+proactively view
+05:01 what may be happening at any
+particular time of the day.
+05:05 If you've been part
+of implementing
+05:06 one of these change
+controls, one
+05:08 of the things that
+you probably had
+05:09 to do just before bringing
+everything back online
+05:12 is to reboot the system.
+05:14 This may be required
+by the change.
+05:16 You may have a new configuration
+that will only be implemented
+05:19 if you restart the system.
+05:21 This may require rebooting
+the operating system itself
+05:24 or, if you're in front
+of the physical device,
+05:26 you may be able to physically
+power it down and power it
+05:28 back on again.
+05:29 Or this may only require
+you stopping and restarting
+05:32 a service that's running
+in that operating system.
+05:35 This also helps you understand
+if this system is going
+05:38 to be able to recover
+properly if there
+05:40 happens to be a power outage.
+05:42 But if you're rebooting the
+system as part of your change
+05:44 control, you'll know exactly
+how that system will react if it
+05:48 happens to need a power cycle.
+05:50 If the documentation
+says that we only
+05:52 need to stop and
+restart a service,
+05:54 this can usually be
+done relatively quickly.
+05:57 We can do this from the Windows
+Services; from Task Manager
+06:00 inside of Windows;
+or if it's Linux,
+06:02 we may be able to restart
+a daemon that's already
+06:05 running in the background.
+06:06 And if we're updating an
+executable that's on a system,
+06:09 we may require our users to
+log out of that application,
+06:12 completely close down
+and exit the app,
+06:15 and then restart it with
+the updated application.
+06:18 One challenging aspect of
+this change control process
+06:21 is when you're making a change
+that could affect a legacy
+06:24 application.
+06:25 Legacy applications
+have usually been
+06:27 running for a very long time,
+and there are no current plans
+06:31 to change out this
+particular app.
+06:33 To add additional
+complexity, it's
+06:35 very common for these
+legacy applications
+06:37 to no longer be supported
+by the developer-- assuming,
+06:40 of course, that the developer
+is even still in business.
+06:43 These are usually the
+systems with a sign that
+06:46 says, don't make any
+changes to this system
+06:48 because no one in
+the organization
+06:50 understands the application
+or how to support
+06:53 any aspect of this system.
+06:55 However, you may find that this
+application is not as complex
+06:58 as you may have first
+thought, and by documenting
+07:01 the application and how it's
+installed onto the system,
+07:03 you can bring it into
+the normal support
+07:05 cycle for your organization.
+07:07 This doesn't necessarily mean
+that the support for this app
+07:10 becomes seamless because there
+may be some idiosyncrasies that
+07:14 are specific to this older
+application running on an older
+07:18 operating system.
+07:19 You'll find that after
+documenting these systems
+07:21 and understanding how they
+work just a little bit better,
+07:24 you'll become the
+expert in this system
+07:26 and everyone in
+your organization
+07:27 will be able to now support
+that system a little bit better.
+07:31 If you've ever had to manage
+a large scale operating
+07:34 system that is
+providing services
+07:35 for hundreds or
+thousands of people,
+07:38 then you know that
+making a simple upgrade
+07:40 can sometimes be complicated
+because of dependencies.
+07:44 With dependencies, you
+have to first make a change
+07:47 to one application or
+service before you're
+07:50 able to install or update
+another application or service.
+07:54 Or it may be that the
+service that you've installed
+07:56 won't work until a
+secondary service is also
+07:60 installed on that system.
+08:02 This certainly complicates
+the change control process.
+08:04 We thought we were updating
+and changing one application,
+08:07 and now we have to update a
+number of different services
+08:11 just to provide the
+original update.
+08:13 And in some cases,
+the dependencies
+08:15 may not even be on
+the same system.
+08:17 For example, to
+be able to install
+08:20 a new version of your
+firewall management software,
+08:22 it may also require
+your firewalls
+08:25 to be running at a
+new version of code.
+08:27 So you would first have to
+update all of your firewalls,
+08:30 and then you would need to
+update the firewall management
+08:33 software.
+08:34 With change control,
+it's certainly true
+08:36 that the only
+constant is change.
+08:39 You might have change
+control processes
+08:41 occurring in your
+data center every week
+08:43 or perhaps even every day.
+08:45 And every change has
+something that has now been
+08:48 modified to what it was before.
+08:50 This means that any
+documentation you have
+08:52 of your environment could
+very quickly be out of date
+08:55 without some type of ongoing
+documentation process.
+08:59 That's why we commonly see
+documentation being required
+09:02 with the change
+management process
+09:04 itself so that you are always
+creating the most updated
+09:08 set of documentation
+for your network.
+09:10 This might include updating
+diagrams or charts that
+09:13 have a network configuration.
+09:15 You might have to
+modify IP addresses
+09:18 or different
+configurations or you
+09:20 may have to list a new series
+of processes or procedures
+09:23 for managing a brand-new
+application that
+09:25 has been upgraded in
+your production network.
+09:28 And if you're dealing
+with change control,
+09:30 then you're probably
+also dealing
+09:32 with different versions of code,
+software, or configurations
+09:36 that need to be applied
+to these systems.
+09:38 In these situations,
+it's very useful
+09:41 to have some way to
+keep track of all
+09:43 of these different versions
+that have been installed.
+09:45 And this also might
+give you a way
+09:47 to revert to a previous version
+if you run into problems.
+09:50 Many times, we provide
+this functionality
+09:52 through version control.
+09:54 This allows us to keep detailed
+documentation on things
+09:57 like changes to
+router configurations,
+09:59 patches inside of the
+Windows operating system,
+10:02 changes to registries when
+you're updating an application,
+10:06 and anything else where
+you can track what happens
+10:09 between point A and point B.
+10:11 You may find that the
+applications or operating
+10:14 systems that you're
+using already
+10:16 have some type of
+version control built in,
+10:18 and there might be a very easy
+way within that application
+10:21 or operating system to click
+a button, make a change,
+10:24 and suddenly you're running
+a different version.
+10:26 If your application
+or operating system
+10:29 doesn't integrate any
+type of version control,
+10:31 you might want to install a
+third party version control
+10:34 management system so that you
+can manage all of your systems
+10:38 and know exactly
+when changes are made
+10:40 and what those
+changes are doing.

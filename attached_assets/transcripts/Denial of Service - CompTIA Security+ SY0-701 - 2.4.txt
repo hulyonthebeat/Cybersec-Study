@@ -1,0 +1,244 @@
+00:02 A denial of service occurs when
+an attacker forces a service
+00:06 to fail.
+00:06 This is an intentional
+process where the attacker
+00:09 may be overloading a
+service so that no one
+00:12 else can gain access.
+00:13 Or the attacker may
+be taking advantage
+00:15 of a known vulnerability
+or design failure
+00:18 with that particular system.
+00:19 This is another
+reason why we always
+00:21 say to keep your systems always
+up to date with the latest
+00:24 patches.
+00:24 There are also documented
+cases where an organization may
+00:28 create a denial of
+service to a third party
+00:30 as a competitive advantage.
+00:32 If you can remove your
+competitor from the internet,
+00:35 then there is an obvious
+advantage to be had.
+00:37 And it may be that
+the denial of service
+00:39 is simply a distraction
+or smokescreen
+00:42 so that some other vulnerability
+can be exploited elsewhere
+00:45 in the organization.
+00:47 And although it's
+true that sometimes
+00:48 this denial of service occurs
+because of a vulnerability
+00:51 in software, sometimes, it's a
+very easy process, for example,
+00:56 removing the power from a
+system is a very simple way
+00:59 to create a denial
+of service situation.
+01:02 Sometimes, we create a denial
+of service to ourselves.
+01:05 This can be easily done if
+you aren't paying attention.
+01:08 For example, you may be plugging
+in two switches to each other,
+01:12 and then you plug those two
+switches into each other
+01:15 again, which effectively
+creates a loop.
+01:18 And if you're not
+running spanning tree,
+01:19 then you've probably
+brought down
+01:21 that particular
+part of the network,
+01:23 creating a denial of service.
+01:25 You could also create
+a denial of service
+01:27 by simply downloading a file.
+01:29 For example, if you need
+to download a large Linux
+01:31 distribution, and all you
+have is a very small DSL line,
+01:35 you may be using all of the
+bandwidth that would normally
+01:38 be associated with your
+production applications.
+01:41 And I have worked
+for organizations
+01:43 where the water line was placed
+above the ceiling of the data
+01:46 center.
+01:47 And unfortunately,
+that water line broke.
+01:49 This certainly caused panic for
+everyone in the IT department.
+01:53 And it also caused
+a denial of service.
+01:56 The attackers, though, don't
+count on one single device
+01:59 to try to bring down an
+entire set of servers.
+02:02 Instead, they will use
+multiple devices located
+02:05 all over the world to create a
+Distributed Denial of Service,
+02:10 or DDoS.
+02:11 For example, they may
+use a large number
+02:13 of computers scattered
+all over the world
+02:15 to use up all of the bandwidth
+or resources associated
+02:18 with a web server, which
+would effectively cause
+02:21 this denial of service issue.
+02:23 Obviously, the
+attacker is not sitting
+02:25 at the workstation of
+all of these devices that
+02:27 are located all over the world.
+02:29 Instead, they've put
+malware on these devices
+02:32 and created a series of botnets.
+02:34 These are robot networks
+that are under the control
+02:37 of the attacker.
+02:38 And the attacker can
+simply tell the botnet
+02:41 in one single command to
+attack a particular web server.
+02:44 As an example of just how
+prevalent this can be,
+02:47 the Zeus botnet had over
+3.6 million computers
+02:52 under their control
+at their peak.
+02:54 This allowed the
+owner of the botnet
+02:55 to basically attack any
+device or any system
+02:59 that they would like all
+by sending a single command
+03:02 to their botnet.
+03:03 We sometimes refer to this
+as an asymmetric threat
+03:05 because the attacker has
+relatively few resources,
+03:09 and they can easily
+bring down organizations
+03:12 that have many more systems
+and much more bandwidth
+03:15 than they do.
+03:16 The attackers have
+also found that they
+03:18 can create a much more
+efficient attack if they
+03:21 can send large amounts
+of data to these devices
+03:24 to effectively bring
+them down even faster.
+03:26 And the attackers
+have found that there
+03:28 are ways that they can send
+small amounts of data that
+03:31 are suddenly amplified into
+very large amounts of data
+03:35 to cause the denial of service.
+03:37 This process of
+reflecting and amplifying
+03:40 the amount of traffic
+being sent over the network
+03:42 is possible because
+they're taking
+03:44 advantage of internet services
+that are available to anyone.
+03:48 You can see this amplification
+occur with certain protocols.
+03:52 For example, when you request
+information from an NTP server,
+03:55 you generally receive back more
+information than you requested.
+03:59 The same thing applies to
+DNS requests, ICMP requests,
+04:03 and other types of
+very common protocols.
+04:06 Here's a very common example
+of DNS amplification.
+04:09 This is a DNS query.
+04:11 You can see the dig command.
+04:12 This dig command is
+requesting any information
+04:15 over a particular domain name.
+04:17 And the domain they'd
+like to find is isc.org.
+04:20 So you're sending very
+little information out,
+04:23 only 15 characters.
+04:24 But notice that the
+results of what's returned
+04:27 is about 1,300 characters.
+04:31 Or you're effectively amplifying
+this by about 86 times.
+04:35 You can see how this might
+be appealing for an attacker
+04:38 because they can use DNS
+service, which is very common,
+04:41 send very little
+information into the DNS,
+04:44 and have the victim receive
+a large amount of information
+04:47 in return.
+04:48 Here's how this would work.
+04:49 You have a command and control
+for the botnet that is managed
+04:52 from a central facility.
+04:54 And of course, you have all
+of these infected systems
+04:56 around the world that
+make up the botnet.
+04:59 It's also important
+for the attacker
+05:01 to find just the
+right DNS servers,
+05:03 the ones that are not properly
+configured or properly secured.
+05:06 These are open DNS resolvers.
+05:08 And there may be
+a number of these
+05:10 that the attacker can use
+located around the world.
+05:13 This starts with the botnet
+command and control sending
+05:16 the command to the botnet
+to start the distributed
+05:19 denial of service attack.
+05:20 This is sent as a
+message that says
+05:22 perform a query on the open
+DNS resolvers that are listed
+05:26 and have that query spoofed so
+that the results are being sent
+05:30 to a particular web server.
+05:32 This query is sent from
+all of the botnet devices
+05:35 to these DNS resolvers.
+05:37 And of course, because
+this is amplification,
+05:39 the query that's made
+is relatively small,
+05:42 but the results from the DNS
+resolver will be much larger.
+05:46 These DNS resolvers will
+send these responses
+05:49 to the web server IP address
+that was originally spoofed,
+05:52 effectively overwhelming it
+and causing the distributed
+05:55 denial of service attack.

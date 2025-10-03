@@ -1,0 +1,333 @@
+00:02 Let's say you're on a wireless
+network browsing the internet,
+00:05 and then suddenly,
+you're disconnected
+00:07 from the wireless network.
+00:08 There's no warning, no messages.
+00:10 You've simply dropped
+off the network.
+00:12 And now, you no longer
+have internet access.
+00:15 So you wait a bit.
+00:16 You reconnect to the
+wireless network.
+00:18 You go back to surfing.
+00:19 And then the wireless
+network drops off again.
+00:22 This is something
+that can happen
+00:23 over and over and over again.
+00:26 And you may not be able to
+even stop it from occurring.
+00:29 Anyone on this
+wireless network could
+00:31 be susceptible to a wireless
+deauthentication attack.
+00:34 This is a denial of
+service that takes people
+00:36 that are working normally
+on the wireless network,
+00:39 and then suddenly
+disconnects them completely
+00:41 from any connectivity
+over that network.
+00:44 The main vulnerability
+associated
+00:46 with this
+deauthentication attack
+00:48 relates to the management frames
+that are sent and received
+00:52 by the access point.
+00:53 These are frames that normally
+we don't see happening.
+00:56 They're all going back and
+forth between your device
+00:59 and the access point
+behind the scenes.
+01:01 But they're used to connect
+your device to the network,
+01:04 manage its connection, and
+then disconnect it when
+01:07 you're done using the network.
+01:08 Each time you bring up
+a list of the access
+01:10 points you want to connect
+to or you authenticate
+01:13 or deauthenticate
+from an access point,
+01:15 it's using these
+management frames
+01:17 to provide that functionality.
+01:19 Unfortunately, earlier versions
+of the 802.11 specification
+01:23 did not provide any security
+for these management frames.
+01:26 They're sent across the
+network in the clear.
+01:29 There's no encryption
+of these frames.
+01:31 And therefore, an attacker
+could manipulate these frames
+01:34 in order to cause problems
+for people on that network.
+01:38 I took a packet
+capture of traffic
+01:40 that's on my 802.11 network.
+01:42 And I pulled up one of
+many different types
+01:44 of management frames.
+01:46 One thing you'll
+notice immediately
+01:47 is that everything on this
+page is all in the clear.
+01:50 Nothing is encrypted.
+01:52 So anyone who's close
+to this access point
+01:54 can view all of
+this information.
+01:56 This happens to be an 802.11
+radio information frame.
+01:60 You can see the receiver
+address, the destination
+02:02 address, the transmitter
+address, and other details
+02:05 relating to the device itself.
+02:07 Then you can see the
+parameters for that device.
+02:10 The SSID for this wireless
+access point is pmn.
+02:14 That's the name of
+the wireless network.
+02:16 You can see the supported
+rates for that network
+02:18 and other details associated
+with that wireless access
+02:22 point.
+02:22 Let's look at an example
+of a authentication attack.
+02:26 I have an attacker's screen
+on the right side in black.
+02:29 And you can see the
+user or victim's device
+02:32 is on the left side.
+02:33 For this attack to work, we
+need to know the Mac address
+02:36 or hardware Wi-Fi address
+of the device we'd like
+02:39 to remove from the network.
+02:41 In this case, it's
+the user's iPhone.
+02:43 And this iPhone's Mac
+address ends with 2E:FD.
+02:47 We're first going to run a
+utility called airodump-ng.
+02:50 And we're going to specify
+the wireless card that we're
+02:53 using for this Linux
+device, which, in this case,
+02:56 is wlan0mon.
+02:58 When we run this
+command, you'll notice
+02:60 that we have a listing of all of
+the access points in this area.
+03:03 This one is listed
+with the BSSID.
+03:05 And you can see the ESSID
+associated with that address.
+03:09 I also have a list
+of all of the devices
+03:11 that are communicating to
+that wireless access point.
+03:13 And you'll notice that the last
+one in the list ends in 2E:FD.
+03:18 And that matches the Wi-FI
+address of this iPhone.
+03:21 Now that we have the
+hardware addresses
+03:23 for the wireless access
+point and the device
+03:25 that we'd like to remove
+from the network, let's
+03:28 run a command to send some
+de-authentication frames
+03:30 across the wireless network.
+03:32 We'll use this
+utility aireplay-ng
+03:35 and specify a dash 0 to send
+the authentication frames.
+03:39 Then we'll select the wireless
+access points hardware
+03:42 ID and then the
+device that we'd like
+03:44 to remove from the network
+with its Mac address.
+03:47 Then we'll begin the aireplay.
+03:49 And you'll notice the PM
+network on the left side
+03:51 suddenly disappears when the
+de-authentication frames are
+03:54 sent across the network.
+03:56 As long as we continue sending
+these de-authentication frames,
+03:59 this particular
+device will not be
+04:01 able to reconnect to
+this wireless network.
+04:04 The engineers on the
+IEEE 802.11 committee
+04:08 realized that this
+particular problem is
+04:10 a significant security concern.
+04:12 And they made updates
+to the specification
+04:14 to prevent this from
+occurring in the future.
+04:17 These updates were incorporated
+into the 802.11ac standard
+04:21 and newer.
+04:22 With this update, a number
+of management frames
+04:24 are now encrypted.
+04:25 So frames such as the
+disassociate, the authenticate,
+04:28 and channel switch announcements
+are now encrypted by default
+04:31 and would no longer be
+susceptible to this type
+04:34 of denial of service attack.
+04:36 If you perform a packet capture
+on your 802.11ac network
+04:40 or newer, you may still see
+management frames that are not
+04:43 encrypted.
+04:44 This is because there are a
+number of important management
+04:47 frames that have to be in the
+clear prior to the encryption
+04:50 occurring.
+04:51 So things like beacons, probes,
+authentication, and association
+04:55 frames are frames that
+you might still see
+04:57 if you take a packet capture.
+04:59 The DoS attack took
+advantage of a vulnerability
+05:02 within the 802.11
+protocols themselves.
+05:05 But there are other
+ways to prevent someone
+05:07 from connecting to a
+wireless network using Radio
+05:09 Frequency, or RF, jamming.
+05:12 This is a type of
+denial of service attack
+05:14 that affects not just a
+single device but everyone
+05:18 trying to communicate over
+those wireless frequencies.
+05:21 The attackers will send
+interfering wireless signals
+05:23 to anyone who may be nearby.
+05:25 The goal is to
+have them decrease
+05:28 the signal-to-noise ratio
+so that the user is hearing
+05:31 more noise than actual real data
+from the wireless access point.
+05:35 And of course, if
+your device can't
+05:37 hear anything being sent by
+the wireless access point,
+05:40 then it's not able to send or
+receive traffic and communicate
+05:43 over that network.
+05:44 You may have even
+done this yourself
+05:46 without realizing
+what was happening.
+05:48 It's very common, for
+example, for microwave ovens
+05:51 to cause problems with 2.4
+gigahertz wireless networks.
+05:55 And sometimes,
+fluorescent lights
+05:56 can also cause jamming over
+these wireless frequencies.
+05:60 But if you're not running
+into a problem with an oven
+06:02 or with your lights,
+then it is possible
+06:04 that someone is sending
+additional signals out
+06:07 to cause problems on
+your wireless network.
+06:09 There are many different
+ways for an attacker
+06:11 to cause this type of jamming.
+06:13 They could send a constant
+amount of information.
+06:16 They could send random
+data across the network.
+06:19 Or they might send a large
+number of legitimate frames
+06:22 over this wireless network.
+06:24 All of this would cause
+noise and problems
+06:26 for people that were trying
+to communicate to this access
+06:28 point.
+06:29 The attacker might also
+send data at random times
+06:32 to make the troubleshooting
+of this problem a little more
+06:35 difficult. And this might be
+more of a reactive jamming.
+06:38 Normally, when the
+network is quiet,
+06:40 there's no jam signal to see.
+06:42 But as soon as someone tries
+to communicate with the access
+06:45 point, the attacker
+turns up the volume
+06:47 and makes it
+impossible for anyone
+06:49 to communicate on
+this wireless network.
+06:51 Just like the
+de-authentication attack,
+06:53 someone performing
+wireless jamming
+06:55 needs to be local to
+that access point.
+06:58 So somewhere nearby
+is the user that's
+07:01 causing these wireless
+jamming problems.
+07:03 You just need to hunt them down
+and turn off the jam signal.
+07:07 Amateur radio operators often
+refer to this as a fox hunt.
+07:10 The fox hunter will often
+use a directional antenna
+07:13 that can be used to move
+around to locate exactly where
+07:16 a signal may be coming from.
+07:18 As you get closer to the
+signal, it becomes much louder,
+07:21 and it's difficult to know
+exactly what direction it's
+07:24 coming from.
+07:24 So a good fox hunter may
+also have an attenuator
+07:27 that will lower
+the signal strength
+07:29 and make it easier to tell
+what direction any signal might
+07:33 be coming from.
+07:34 Using these techniques,
+you can eventually
+07:36 narrow down and triangulate
+exactly where a signal may
+07:39 be coming from and hopefully
+locate where a signal jam may
+07:43 be occurring on your network.

@@ -1,0 +1,268 @@
+00:02 If you look at
+your local network
+00:04 at home and in
+your office, you'll
+00:06 notice there are
+a lot of devices
+00:08 connected to the network.
+00:09 Many of these devices
+are hardware devices
+00:12 that don't generally give
+us access to the operating
+00:14 system that's running inside.
+00:16 This might be a device used to
+control the air conditioning
+00:19 system.
+00:20 You might use this device to
+clock in or clock out of work.
+00:23 But in any case,
+it's a device that
+00:26 has an operating system
+running inside of it,
+00:28 but we don't generally have
+access to that operating
+00:30 system.
+00:31 Since these devices are
+connected to the network,
+00:33 they are therefore a
+potential security risk.
+00:36 So we need to make sure
+that we're always up to date
+00:38 with the firmware or software
+that might run inside
+00:42 of these hardware devices.
+00:43 If you look around
+at home, this could
+00:45 mean that your stove, your
+refrigerator, your garage
+00:48 door, the front doors
+to your house, and all
+00:51 of these embedded Internet of
+Things devices, or IoT devices,
+00:56 all could potentially
+be a security issue
+00:59 for your home and your office.
+01:01 Before IoT, our
+security concerns
+01:04 were basically focused on
+operating systems that we
+01:06 had control of, our Windows
+laptop, or a tablet computer,
+01:10 or perhaps our mobile phone.
+01:12 But with the advent of
+IoT and these hundreds
+01:15 of different devices that you
+can connect to your network,
+01:17 we now have security
+concerns with every one
+01:20 of these devices.
+01:22 We often refer to this operating
+system that's running inside
+01:25 of this hardware as firmware.
+01:27 This is the operating system
+that makes everything work
+01:30 inside of this device.
+01:31 And very often, we have no idea
+what this operating system even
+01:35 is.
+01:36 This means that the only people
+who can really update or manage
+01:40 the system is the
+manufacturer themselves.
+01:42 They're the ones that
+created this device.
+01:44 They're the ones that
+developed the software running
+01:47 in this operating system.
+01:48 And they're the only
+ones that can really
+01:50 tell us how to upgrade
+the firmware in all
+01:52 of these hardware devices.
+01:54 Unfortunately,
+manufacturers of hardware
+01:57 don't necessarily have the
+same focus on IT security
+02:01 that others of us might have.
+02:02 For example, we ran into
+exactly this problem
+02:05 with Trane Comfortlink
+II thermostats.
+02:08 These are thermostats
+that are automated,
+02:11 and you can control
+them from something
+02:13 like a mobile phone or a tablet.
+02:15 Trane was notified of
+security vulnerabilities
+02:18 of these Comfortlink
+thermostats in April of 2014.
+02:22 The manufacturer did not release
+a patch for these thermostats
+02:26 until April of 2015.
+02:29 And another patch was
+released in January of 2016.
+02:33 In the world of Windows,
+and Mac OS, and Linux,
+02:36 we generally turn around these
+patches in a month or less.
+02:39 In this case, the manufacturer
+took at least a year
+02:43 to provide the very first patch
+for these security problems
+02:46 and, in some cases,
+almost another year
+02:49 to release the other one.
+02:50 This obviously created
+security concerns
+02:52 for people that were using
+these Trane Comfortlink II
+02:55 thermostats because
+during this entire period,
+02:58 the vulnerability was known,
+but a patch was not available.
+03:02 Sometimes, the manufacturer
+of these devices
+03:04 will inform you when a device
+is no longer able to be updated.
+03:08 The first notice of this
+might be with an EOL notice,
+03:12 or an End Of Life.
+03:13 This is a notice
+that the manufacturer
+03:15 is giving to everyone to let
+them know that in the future,
+03:18 they will stop selling
+this particular product.
+03:21 It's important to keep these
+dates in mind because you
+03:23 can still get security
+patches and updates,
+03:25 even though this product
+is not actively being sold.
+03:28 This may be the first
+notice that it might
+03:31 be time to replace this device.
+03:33 Although there is a time
+frame where there is still
+03:35 support available, eventually
+that time frame will go away.
+03:39 Once the device has
+already hit its end of life
+03:43 and the manufacturer has
+decided to no longer support
+03:46 the device, we now are at the
+End Of Service Life, or EOSL.
+03:51 The manufacturer
+themselves have stated
+03:53 they are not going to provide
+any additional security
+03:55 patches for this device,
+although they may provide you
+03:58 with a very high-end
+support option where
+04:01 you can pay a
+great deal of money
+04:03 to have them continue
+support for that device.
+04:06 That financial outlay
+is not something
+04:08 that most customers
+have the ability to do.
+04:10 So, often, they will replace
+this device with something
+04:13 newer.
+04:14 Obviously, EOL is
+an important step
+04:17 that might give you some
+Warning that the support
+04:19 for this device is going away.
+04:21 But the real important
+date is the EOSL.
+04:24 If you have equipment
+in your office
+04:26 or at home that has hit
+the end of service life,
+04:29 you may want to consider
+replacing that device as soon
+04:32 as possible so that you always
+have the latest security
+04:35 patches installed.
+04:37 If you work for an
+organization that
+04:39 has a large
+infrastructure, you've
+04:41 got data centers
+that are located
+04:43 around the world at many
+different remote sites,
+04:45 then you probably
+have equipment in one
+04:48 of these locations
+that have been
+04:49 installed for years and years.
+04:51 This is a legacy
+device, and it's
+04:54 one that might be running
+an older operating system.
+04:56 Maybe the application
+is very old
+04:58 and has not been updated
+in quite some time.
+05:00 Or maybe the middleware
+that this application uses
+05:03 is very outdated.
+05:04 In each of these
+cases, the software
+05:07 that's running on these systems
+may be at their end of life
+05:10 or even their end
+of service life.
+05:12 And if that's the
+case, we may want
+05:14 to compare the
+risk of continuing
+05:16 to use this device
+or this application
+05:18 versus the security
+concerns or risks associated
+05:22 with keeping it on our network.
+05:24 The real challenge might be
+if this particular device
+05:26 or software has a very critical
+part of the overall goals
+05:31 of your organization.
+05:32 This means that it's not as
+easy as simply turning off
+05:35 the device or replacing
+it with another device
+05:37 that we can get elsewhere.
+05:39 This means we may need to
+keep this device running
+05:41 for a certain amount of
+time, but we might also
+05:44 want to create some
+type of mitigation that
+05:46 would prevent someone
+from taking advantage
+05:49 of any known security
+vulnerabilities.
+05:51 This means we may want to create
+additional firewall rules that
+05:54 would limit the people
+able to directly connect
+05:57 to this device, or you might
+add additional IPS signatures,
+06:00 especially signatures that are
+built for some of these older
+06:03 operating systems.
+06:05 So although this may not
+be something you can easily
+06:07 phase out of your
+network, you may
+06:09 be able to put together a
+path to replace this device,
+06:12 while, at the same time,
+providing the security
+06:14 needed for these
+legacy platforms.

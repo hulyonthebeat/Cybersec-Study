@@ -1,0 +1,448 @@
+00:02 A threat actor is an entity that
+is the cause of an event that
+00:06 affects the security of others.
+00:08 We often refer to these
+actors as malicious actors
+00:10 because the actions
+that they take
+00:12 tend to have a negative effect
+on the security of others.
+00:16 We'll often describe
+the characteristics
+00:18 of these particular
+threat actors
+00:20 with a series of attributes.
+00:21 And in this video, we'll step
+through these threat actors
+00:24 and how some of these
+attributes may be
+00:26 associated with their actions.
+00:28 When you refer to an attack
+or you're doing research
+00:31 on an attack of
+your organization,
+00:33 it's useful to know who
+the threat actor is.
+00:36 This might help you get
+a better understanding
+00:38 of why this attack is happening
+and what their ultimate goal
+00:41 was in performing this attack.
+00:44 Attackers can come
+from anywhere.
+00:46 Sometimes, the attackers
+work for your organization.
+00:48 And they're inside
+the company itself.
+00:50 Or they may be outside
+the organization,
+00:53 trying to gain access
+through a number
+00:55 of different public resources.
+00:57 The number of available
+resources or financial funding
+00:60 is another way to
+characterize the threat actor.
+01:02 If they don't have any money,
+they may have limited access
+01:05 to resources.
+01:06 Or they might be a
+threat actor that
+01:08 has a large amount
+of money available
+01:10 and can provide a number
+of different attacks
+01:12 based on those resources.
+01:14 It's also useful
+if we can determine
+01:16 a level of sophistication
+for this particular attacker.
+01:20 It may be useful to know if
+somebody has no idea the script
+01:23 they happen to be running or
+what the results of it might be
+01:26 or if somebody is able
+to build their own tools
+01:29 and provide their
+own capabilities.
+01:31 And of course,
+the attacker might
+01:32 have a set of skills that
+fits somewhere in the middle
+01:35 between those two.
+01:36 One of the comments I'll
+often hear from others
+01:39 when describing certain
+attacks against organizations
+01:42 is they'll ask, why would
+somebody want to do that?
+01:45 Well, the answer is many,
+many, many different reasons.
+01:49 There could be a need
+to find data and be
+01:52 able to exfiltrate that
+data from the organization.
+01:54 This may be a competitor
+performing espionage,
+01:57 wanting to know what another
+company may be working on.
+02:00 Maybe they're just trying
+to disrupt the service
+02:03 in that company to create
+problems for their customers.
+02:06 And there could be a number
+of different motivations.
+02:09 And this simply depends on
+the situation, the attacker,
+02:12 and who's being attacked.
+02:14 Let's step through a number
+of different threat actors
+02:17 and see if we can figure out
+what their motivations might
+02:19 be.
+02:20 Let's start with a
+threat actor that
+02:22 is usually on the outside
+of your organization.
+02:24 This would be a nation state.
+02:26 This is often referenced
+as an entire government
+02:29 or an arm of that government
+dealing with national security.
+02:32 A government might have
+many different motivations
+02:35 for an attack or disruption
+of your services.
+02:38 These could be things
+like data exfiltration,
+02:40 philosophical reasons,
+maybe political reasons
+02:43 for performing this attack.
+02:45 Or they may just be trying
+to disrupt the services
+02:47 that you're already providing.
+02:49 And ultimately, a
+government may be trying
+02:51 to pull someone into a war.
+02:53 As you can imagine, a government
+has enormous resources
+02:56 available for these attacks.
+02:58 A government might
+use these resources
+02:60 to have constant attacks
+against their enemies
+03:03 and be able to attack multiple
+locations at the same time.
+03:06 Very often, these
+types of attacks
+03:08 are referred to as APTs, or
+Advanced Persistent Threats.
+03:13 These can be especially
+dangerous threat actors
+03:15 because they have the resources
+of an entire government
+03:18 behind them.
+03:19 They can afford to have the
+most sophisticated developers
+03:22 creating very
+advanced attack types.
+03:24 And they're using
+these resources
+03:26 to attack military control
+locations, utilities,
+03:29 or to get control of
+another country's finances.
+03:32 If you're interested
+in seeing what
+03:34 a combination of
+governments working together
+03:37 can do to create a very
+sophisticated attack,
+03:40 you might want to look
+into the Stuxnet worm.
+03:42 This is a worm that was
+created by the United States
+03:45 and Israel.
+03:46 And it was specifically designed
+to destroy nuclear centrifuges.
+03:51 We move from attackers that are
+very sophisticated to attackers
+03:55 that aren't
+sophisticated at all.
+03:57 These are unskilled
+attackers that
+03:59 may run scripts without
+any knowledge of what's
+04:01 happening under the surface.
+04:03 If the script works, then
+the attacker was successful.
+04:06 But if the script doesn't
+work, the attacker
+04:08 doesn't have the
+skills to understand
+04:10 why the attack didn't
+work and what they could
+04:12 do to modify these scripts.
+04:14 These are attackers
+that are simply
+04:16 motivated by the attack itself.
+04:18 They may be trying to disrupt
+services or exfiltrate data.
+04:21 Sometimes there's a
+philosophical or political
+04:24 reason behind the attack.
+04:26 Although it's common
+for these attackers
+04:28 to be on the outside
+of the organization,
+04:30 trying to gain access,
+there are times
+04:32 when we found unskilled
+attackers on the inside
+04:35 of the organization as well.
+04:36 As we've already mentioned,
+these are generally
+04:38 unsophisticated attacks.
+04:40 And the unskilled
+attackers generally
+04:42 don't have a lot of
+resources available.
+04:44 They certainly would not have
+the backing of a government
+04:47 or a large organization.
+04:49 And that means they're really
+looking for the easiest way
+04:52 in, using scripts that
+are readily available.
+04:55 If you're a hacker
+who's motivated
+04:57 by political reasons, a
+philosophical difference,
+05:00 maybe you'd like to disrupt
+or damage an organization,
+05:04 we might categorize
+you as a hacktivist.
+05:07 This hacktivist,
+or hacker activist,
+05:09 is someone who's
+commonly considered
+05:11 to be outside the organization.
+05:13 But they could also
+work towards getting
+05:15 hired to be part
+of the organization
+05:17 and become an internal threat.
+05:19 These are often very
+sophisticated technologists.
+05:22 And they can use that
+knowledge to be able to attack
+05:25 in very specific ways.
+05:27 They might focus on
+denial of service.
+05:29 They might be trying to
+gain access to a website
+05:31 so they can put
+their own messages
+05:33 or deface the website
+that's already existing.
+05:35 Or maybe they're looking to
+find private documents that they
+05:38 can then release to the public.
+05:39 Fortunately for us
+hacktivists, don't
+05:41 tend to have a large
+amount of finances
+05:44 available to
+perform these hacks.
+05:46 But there are some
+organizations that
+05:47 will perform fundraising so they
+will have the money to apply
+05:51 towards their hacktivism.
+05:53 An insider threat is an
+especially difficult problem
+05:56 to locate and even more
+difficult to stop if they
+05:59 want to do something malicious.
+06:01 This is more than someone simply
+writing their password down
+06:03 on a yellow sticky and keeping
+it under their keyboard.
+06:06 This might be someone who's out
+for revenge or financial gain
+06:09 against the organization.
+06:11 With an insider threat,
+all of the resources
+06:14 already exist within
+the organization.
+06:16 And this individual
+is simply taking
+06:18 advantage of the resources
+that already exist.
+06:21 This is why it's so important
+during the hiring process
+06:24 that the proper vetting is done
+to make sure that you're not
+06:26 hiring somebody who is
+then going to work inside
+06:29 of your organization
+to attack you.
+06:31 You can think of
+this type of attacker
+06:33 as having a medium
+level of sophistication.
+06:35 But where they really
+excel is knowing
+06:38 exactly where in the
+organization the data might be
+06:41 and how to circumvent
+the existing security
+06:43 controls to gain
+access to that data.
+06:46 Our perception of
+organized crime
+06:48 may go back to old movies.
+06:50 But in reality,
+there is a great deal
+06:52 of organized crime in
+the cybersecurity arena.
+06:55 Threat actors categorized
+as organized crime
+06:58 are usually motivated by money.
+06:60 Everything they're
+doing is to be
+07:02 able to make a profit
+from the attacks
+07:04 that they're performing.
+07:05 Since organized crime is in
+the business of making money,
+07:08 they often have a
+number of resources
+07:10 available that they can apply
+towards these types of attacks.
+07:13 These organizations might
+have a corporate structure,
+07:16 where one person will
+be doing the hacking.
+07:18 Another person is managing
+the different exploits
+07:21 and creating new exploits.
+07:22 Somebody else sells the
+data to a third party.
+07:25 And you might even have somebody
+handling customer support,
+07:28 especially in the cases
+where the organized crime
+07:30 group is targeting
+organizations with ransomware.
+07:34 It's difficult to
+fight an attacker that
+07:36 has this much money available.
+07:38 And they're going to find
+many different ways to try
+07:40 to gain access to your data.
+07:43 A threat actor we
+don't often consider
+07:45 is one that's in
+our own organization
+07:48 and working around the existing
+policies and procedures
+07:51 of the IT department.
+07:52 We refer to this as shadow IT.
+07:55 And it's usually a
+group or department
+07:57 that is working
+around the rules that
+07:59 have been put in place by
+your existing IT department.
+08:02 They might build their
+own infrastructure,
+08:04 install their own
+applications, and start
+08:07 using them without
+the IT department even
+08:09 realizing what's happening.
+08:11 This is a group
+that doesn't have
+08:12 to deal with the
+limitations that
+08:14 come with an IT department, such
+as change control or budgeting.
+08:18 Instead, they'll use their
+own budget or credit cards
+08:21 to be able to purchase their
+own cloud-based services
+08:24 and be able to access
+those from their browser.
+08:26 These groups are obviously
+limited by the amount of budget
+08:29 they might have.
+08:30 But in many cases, they can
+create quite an infrastructure,
+08:33 using a small amount of budget,
+and connecting to devices
+08:37 that may be in the cloud.
+08:38 In some cases, none
+of these people
+08:40 have a background in
+information technology.
+08:43 They don't understand what's
+required for backups or change
+08:46 control.
+08:47 And this can obviously put a
+huge risk on the organization,
+08:51 especially if no one in
+this shadow IT department
+08:54 has any consideration of what
+security should be in place.
+08:58 Let's summarize these threat
+actors into this single table.
+09:02 We'll look at the nation
+state, unskilled, hacktivist,
+09:05 insider threat, organized
+crime, and shadow IT.
+09:09 The nation state,
+unskilled, hacktivist,
+09:11 and organized crime tend to be
+external to the organization.
+09:14 But insider threats and shadow
+IT are commonly internal.
+09:18 The resources for each of
+these different threat actors
+09:21 can vary, where you
+might have a nation
+09:24 state with extensive
+resources available.
+09:26 An unskilled attacker may
+have very limited resources.
+09:30 We can also see that threat
+actors like organized crime
+09:33 and nation states might
+have a very high level
+09:36 of sophistication.
+09:37 But if we find a
+threat actor who
+09:38 may be unskilled or be in
+the shadow IT department,
+09:42 they might have very low
+or limited sophistication.
+09:45 And of course, all of
+these threat actors
+09:47 have their own motivations
+for performing these attacks.
+09:50 And if you are a
+nation state, you
+09:52 may have a specific goal to
+be able to disrupt or create
+09:56 problems for a
+different government.
+09:58 Or if you're an
+insider threat, you're
+09:60 out for revenge or some
+type of financial gain.
+10:02 If we understand
+the motivation, we
+10:04 can then adjust our
+security to best prevent
+10:07 this type of attacker from
+gaining access to our systems.

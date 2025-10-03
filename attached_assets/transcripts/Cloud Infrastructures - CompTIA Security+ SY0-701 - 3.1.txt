@@ -1,0 +1,431 @@
+00:02 At this point in the evolution
+of cloud technologies,
+00:05 it's very likely that
+you or your organization
+00:07 has one or many applications
+running in the cloud.
+00:11 These could be running as
+infrastructure as a service,
+00:14 platform as a service,
+software as a service,
+00:17 or one of the many
+other types of services
+00:20 available in cloud-based
+infrastructures.
+00:22 But in all of these
+cases, the question
+00:25 still remains who is responsible
+for the security for all
+00:29 of these different
+cloud-based systems?
+00:31 Fortunately, if you're working
+with a public cloud provider,
+00:34 they are probably
+going to provide you
+00:36 with a matrix of
+responsibilities.
+00:39 This will clearly
+show who's responsible
+00:41 for the different aspects
+of the technologies
+00:44 running in the cloud.
+00:45 Not all cloud providers
+provide the same matrix.
+00:49 There may be differences
+depending on the cloud provider
+00:51 that you're using.
+00:52 And you might have a contract
+with a cloud provider
+00:55 that modifies the default
+matrix of responsibilities
+00:58 to better fit the
+needs of that contract.
+01:01 This is a responsibility
+matrix that
+01:03 was taken from a
+large cloud provider.
+01:05 You can see that it's
+broken up by software
+01:08 as a service,
+platform as a service,
+01:09 infrastructure as a service,
+and on-prem, or on-premises.
+01:14 Anything in blue is
+managed by the customer.
+01:16 And anything in yellow is
+managed by the cloud provider.
+01:20 In some cases,
+there's an overlap
+01:22 where both the customer
+and the provider
+01:24 are responsible for
+everything at that level.
+01:27 So for this cloud
+provider, if you're
+01:28 wondering who's responsible
+for the operating system,
+01:31 if this is software as a
+service, it's the provider,
+01:34 platform as a service is the
+provider, and infrastructure
+01:37 as a service, and
+obviously on-premises
+01:39 would be the responsibility
+of the customer.
+01:42 You can compare
+that with a section
+01:44 of the matrix for
+accounts and identities
+01:46 that would obviously have a
+significant security concern.
+01:50 And in the case of
+this cloud provider,
+01:51 the customer is always
+responsible for anything
+01:54 associated with their accounts.
+01:56 If you're wondering what the
+responsibility matrix might
+01:59 be for your cloud provider,
+they probably already
+02:01 have it documented as
+part of their services.
+02:04 In some organizations,
+one cloud isn't enough.
+02:07 You may have multiple
+clouds that you're
+02:09 using across different
+cloud providers.
+02:12 We refer to this
+as a hybrid cloud.
+02:14 And although it adds additional
+flexibility when you're
+02:16 using different cloud
+providers, it also
+02:19 includes an extra
+level of complexity
+02:22 when you're needing to manage
+across those providers.
+02:25 For example, most
+cloud providers
+02:26 don't talk to each
+other directly.
+02:28 And in fact, many of the
+systems between different cloud
+02:31 providers may work in
+very different ways.
+02:33 So you might have to manually
+configure all of your settings
+02:37 separately for each
+cloud provider.
+02:39 For example, you might
+have authentication
+02:41 that needs to occur.
+02:42 And if you're configuring it
+differently on each provider,
+02:45 you may have a mismatch between
+one provider and another.
+02:48 Or you may be configuring server
+configurations or firewall
+02:52 settings.
+02:52 And all of those need
+to match between all
+02:55 of these different providers.
+02:56 And since they're not
+connected to each other,
+02:59 it's an opportunity to
+have a mismatch between one
+03:02 and the other.
+03:03 It can also be
+difficult to manage
+03:04 security and other logs between
+these different providers.
+03:08 Each provider writes a
+different type of log
+03:11 with different terminology.
+03:12 And it may be difficult
+to combine those together
+03:15 to see what's going on.
+03:16 And in order to take advantage
+of this hybrid cloud,
+03:19 it may be perfectly
+normal for data
+03:21 to constantly be transferred
+from one cloud provider
+03:24 to the other.
+03:24 Each time this data is sent
+from one provider to another,
+03:27 it's traversing the
+public internet.
+03:30 So you have to make sure that
+all of your security settings
+03:32 are configured to protect
+that data in transit.
+03:36 When working with the
+cloud, you're most likely
+03:38 working with a cloud provider.
+03:40 But there are also third
+parties for applications
+03:43 and other cloud-based devices
+that you also have to manage.
+03:46 For example, you might
+have an application
+03:48 you've written in house, and
+you've posted that application
+03:51 to the cloud.
+03:51 But you would like
+to put a firewall
+03:53 in front of that application
+to provide additional security.
+03:56 You're most likely using a
+firewall from a third party
+03:59 to provide that security.
+04:01 A good best practice is to have
+a vendor risk management policy
+04:05 so that you can
+manage and maintain
+04:07 the security for these
+third party technologies.
+04:10 We also have to
+think about how we'll
+04:12 handle incident response for all
+of these third party products
+04:16 and technologies.
+04:17 We certainly have our
+own internal processes,
+04:19 and we have the
+processes associated
+04:21 with the cloud provider.
+04:23 But we also have to bring in
+all of these other third parties
+04:25 to participate in this
+incident response process.
+04:28 And of course, we need
+to constantly monitor
+04:31 these third party
+processes and devices.
+04:33 We want to be sure that the
+security of these systems
+04:36 and the availability is
+always working as expected
+04:39 for these cloud-based systems.
+04:42 Cloud-based infrastructures
+almost always
+04:44 require some type of
+infrastructure as code.
+04:47 This is a way to
+describe an application
+04:50 instance or a portion of the
+infrastructure in the cloud,
+04:53 but you're defining it as
+code rather than defining it
+04:56 as a particular
+piece of hardware.
+04:58 For example, your
+infrastructure as code
+05:01 may define what hosts need to be
+built, the type of web servers
+05:04 that are running on these
+hosts, and database servers
+05:07 that would also be used
+for this infrastructure.
+05:10 This allows you to easily
+build out an infrastructure.
+05:13 And it also allows you to
+easily modify the infrastructure
+05:16 so that you can change the
+configuration as needed.
+05:19 You can build this out
+in the code itself.
+05:22 So the next time
+this code is used
+05:23 to build out the infrastructure,
+it takes all of your changes
+05:26 into account.
+05:27 Now that you've created
+a perfect version
+05:30 of the application
+instance, you can easily
+05:32 use that code to rebuild the
+instance on any cloud provider
+05:36 at any time.
+05:37 This is one of the significant
+benefits of cloud computing
+05:41 is that you're able to create
+an entire infrastructure all
+05:44 based around one single
+definition of infrastructure
+05:48 as code.
+05:49 When we build out an application
+instance in the cloud,
+05:52 we often refer to
+different servers.
+05:54 But what if we could build
+an application instance that
+05:57 had no servers?
+05:59 This is referred to as a
+serverless architecture.
+06:01 Instead of simply accessing
+a single application,
+06:05 we are instead accessing
+individual functions that are
+06:08 handled by that application.
+06:10 Each function handles a small
+piece of the application.
+06:13 And any time we need to
+perform one of these functions,
+06:16 we address that part of the
+serverless architecture.
+06:19 What's also interesting in
+this serverless architecture
+06:22 is there's much less emphasis
+on the operating system itself.
+06:26 Each one of these smaller
+application functions
+06:29 can run in whatever
+operating system happens
+06:31 to be appropriate at
+that particular time.
+06:34 From the application's
+perspective,
+06:36 we're only interested in sending
+and receiving information
+06:39 for that small piece of
+those autonomous functions.
+06:42 We don't have to worry so much
+about what operating system is
+06:45 running underneath.
+06:46 Your application
+developer is going
+06:48 to spend time breaking the
+application into the smaller
+06:51 functions and then deploying
+them on the server side.
+06:54 This also means
+that you would only
+06:56 need to run these
+particular application
+06:58 functions when they're needed.
+06:60 This also saves time
+and money, especially
+07:02 on a public cloud-based
+infrastructure.
+07:04 If the application needs to
+access a particular function,
+07:08 it can be built in
+real time in the cloud.
+07:10 That function can then be
+referenced for the application.
+07:13 And if it's no longer
+necessary to continue
+07:15 to run that compute
+container, it
+07:17 can then be removed
+from the cloud
+07:19 until you need it the next time.
+07:21 Most of the work
+that's happening
+07:22 with a serverless architecture
+occurs in the cloud.
+07:25 So the bulk of the
+security associated
+07:28 with this application instance
+and the serverless architecture
+07:31 is all in the cloud itself.
+07:33 Cloud infrastructures
+also allow us
+07:36 to have extremely efficient
+application instances.
+07:39 Traditionally, we've used
+monolithic applications
+07:42 running on our desktops.
+07:44 We would install
+large applications
+07:46 onto our storage drives.
+07:48 We run all of those applications
+in the memory of our system.
+07:51 And that one big application
+handles all functions
+07:55 you need for that app.
+07:56 Everything about
+that application
+07:58 is running as one
+single executable.
+07:60 The user interface,
+the login screens,
+08:02 all of the business
+logic that you
+08:04 would have inside
+of that application
+08:06 all occurs on the client of
+that monolithic architecture.
+08:09 This also means that you
+have a large application that
+08:13 needs to be installed
+on one local machine.
+08:15 And if that application
+needs to be updated,
+08:17 we need to process
+a change control.
+08:19 We need to send the changes
+down to that particular device.
+08:22 It needs to be installed
+on that machine,
+08:25 and then we are able to
+use the newest version.
+08:27 In the cloud, we
+have the opportunity
+08:29 to use a more streamlined
+process that focuses
+08:32 on a microservice architecture.
+08:35 We're able to take advantage
+of microservices by using APIs.
+08:39 These are Application
+Programming Interfaces.
+08:41 And it allows us to
+programmatically control
+08:44 the way that an
+application is working.
+08:46 So instead of having one
+single executable that
+08:49 handles everything
+for the application,
+08:51 you can break out individual
+services for the application
+08:55 and run them as separate
+instances in the cloud.
+08:58 All you would need
+to do is the client
+08:60 is talk to the
+API gateway, which
+09:02 would then send the request to
+the appropriate microservice.
+09:06 This greatly extends the
+scalability of the application.
+09:09 If there's a certain portion
+of the application that
+09:11 is being used more
+than others, you
+09:13 can roll out additional
+microservices
+09:15 to handle that load.
+09:16 This also makes
+it more resilient.
+09:18 If you happen to lose a
+particular microservice,
+09:20 the rest of the application
+will continue to work.
+09:23 And since the security is based
+on the microservice that's
+09:26 running, you can provide the
+proper amount of security
+09:29 based on the service that
+happens to be running.
+09:32 If the microservice is
+handling authentication,
+09:34 there will be a set of
+security processes for that.
+09:37 And if this microservice is
+reading or writing information
+09:40 to a database, there will be
+a security process associated
+09:44 with that microservice.

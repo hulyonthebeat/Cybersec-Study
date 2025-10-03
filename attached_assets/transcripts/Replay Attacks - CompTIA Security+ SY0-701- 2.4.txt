@@ -1,0 +1,242 @@
+00:02 A common flow of network
+traffic is from a client
+00:05 to send information to
+the server and the server
+00:07 to reply with
+additional details.
+00:09 Some of this information that's
+being sent back and forth
+00:12 between the client
+and the server
+00:14 may contain information
+that an attacker
+00:16 would love to be able to see
+and to be able to collect.
+00:20 Once that information
+is collected,
+00:21 the attacker may be able
+to reuse that information
+00:24 with a replay attack.
+00:26 To be able to perform
+a replay attack,
+00:28 the attacker has to be
+able to have information
+00:31 that can be replayed.
+00:32 This can be difficult for
+the attacker to obtain.
+00:35 Some of the techniques
+they might use
+00:37 would be to use a
+physical network tap
+00:39 to watch the traffic, perhaps
+use ARP poisoning to redirect
+00:43 traffic to the attacker.
+00:44 Or the attacker may put malware
+on the victim's computer
+00:47 to be able to gather information
+going across the network.
+00:51 Once the attacker
+has these details,
+00:53 they can replay this
+back to the server,
+00:55 effectively posing as
+the victim computer.
+00:58 The replay itself is
+not an on-path attack,
+01:02 although it is very common
+to perform an on-path attack
+01:05 to gather the details
+that later will
+01:08 be used for a replay attack.
+01:10 One form of a replay attack
+is called pass the hash.
+01:14 The hash in this context
+refers to a password hash
+01:17 that is normally used during
+the authentication process.
+01:20 This starts with the client
+or the victim computer
+01:23 sending a normal authentication
+request to a server.
+01:27 During that process, the
+attacker has put in place a way
+01:31 to redirect or get a copy
+of that traffic also sent
+01:34 to the attacker's computer.
+01:36 So effectively,
+they're capturing
+01:38 a username and a
+hashed password,
+01:40 which is identical to the
+username and hashed password
+01:43 being sent to the server.
+01:45 Once the attacker
+has this information,
+01:47 they can replay the
+username and hashed password
+01:51 back to the server posing
+as the original client.
+01:55 The server receives a
+username and hashed password
+01:58 that properly authenticates,
+so the attacker now
+02:00 has access to the server
+posing as the victim computer.
+02:05 One way to stop this replay
+attack from occurring
+02:08 is to use encryption so that
+none of the traffic sent
+02:11 across the network can be seen.
+02:13 And this also might include
+some additional salting
+02:16 of the password so that, each
+time an authentication occurs,
+02:20 it's using a different salt and,
+therefore, a different hash.
+02:24 The server is
+configured to not accept
+02:26 the same hash twice in a row.
+02:28 So if the attacker does
+somehow gain access
+02:31 to this salted
+hash, they wouldn't
+02:32 be able to use a replay attack
+to gain access to the server.
+02:36 Another valuable
+piece of information
+02:38 that an attacker would love
+to retrieve from your computer
+02:41 are your browser cookies.
+02:43 These cookies are simply
+files that store information
+02:46 about the sites that you visit.
+02:48 This is a way for your
+browser to maintain
+02:50 tracking and session
+management when
+02:52 you're connecting to websites.
+02:54 The cookie is not an
+executable, and it doesn't
+02:56 contain any malicious code.
+02:58 But it does contain
+information that
+03:00 would be valuable
+for an attacker
+03:02 to gain access to a server.
+03:04 This could also
+be a privacy risk.
+03:05 If you look through
+the information that's
+03:07 contained in the cookies
+stored in your browser,
+03:10 there's username
+information, other details
+03:12 about the connection, and
+things that a third party could
+03:15 use to learn more about you.
+03:17 The information that
+an attacker would
+03:19 love to pull out
+of these cookies,
+03:20 though, would be a session ID.
+03:23 The session ID could
+be used by an attacker
+03:25 to gain access to a server
+without needing any login
+03:28 credentials from the victim.
+03:30 The session hijacking
+or side jacking
+03:33 occurs when a user authenticates
+initially with a web server.
+03:37 So they provide a
+username and password,
+03:39 and a session ID is sent back
+to the victim's computer.
+03:43 If the attacker does gain
+access to the session ID,
+03:45 they can use it for subsequent
+sessions to the web server.
+03:49 And every time they
+use this session ID,
+03:51 the web server
+thinks it's coming
+03:52 from the original
+victim's computer, which
+03:55 is now logged in.
+03:56 And the attacker would now
+have access to everything
+03:58 the victim machine would
+have on that web server.
+04:01 This session ID and
+many other details
+04:04 are contained within the
+headers that are sent
+04:06 back and forth between systems.
+04:07 These headers could
+be gathered using
+04:09 some type of packet capture,
+such as Wireshark or Kismet.
+04:13 There are also exploits
+like cross-site scripting
+04:15 that can gather these
+details on a client machine
+04:18 and have those details
+sent to the attacker.
+04:21 The attacker might
+also modify the headers
+04:23 that they're sending
+to a victim server.
+04:25 And through the years,
+we've used tools
+04:27 like Tamper,
+Firesheep, and Scapy
+04:30 to be able to accomplish this.
+04:31 There are also a number
+of add-ons and extensions
+04:34 you can put in your browser to
+be able to view your cookies
+04:37 and modify the
+information that's
+04:38 contained within those cookies.
+04:40 One way to prevent
+this session hijacking
+04:42 is to simply encrypt everything.
+04:45 If you're encrypting from
+the source device and all
+04:47 of that data is encrypted
+all the way until you reach
+04:50 the destination device,
+anyone monitoring this traffic
+04:53 would not be able to
+see any of your session
+04:56 IDs or any other
+personal information.
+04:58 This requires the server to be
+configured to allow encryption
+05:01 using HTTPS.
+05:03 And these days, many
+servers are already
+05:05 configured to allow
+this type of encryption.
+05:08 There are also
+extensions that you
+05:09 can enable in your
+browser that will require
+05:12 that the connection between
+you and a web server
+05:14 is running HTTPS.
+05:16 And it will prevent
+any type of access
+05:18 that may be in the clear.
+05:20 If you can't encrypt
+end-to-end, you
+05:22 might want to encrypt from your
+device to a VPN concentrator.
+05:26 That would at least
+allow for encryption
+05:28 on the first part
+of the journey.
+05:29 And the only part that
+would be in the clear
+05:32 is the part that is after
+the VPN concentrator.

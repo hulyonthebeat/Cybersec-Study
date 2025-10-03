@@ -3,6 +3,44 @@ import { Question, SecurityDomain } from "./schema";
 import * as fs from 'fs';
 import * as path from 'path';
 
+// Load transcript excerpts for a domain
+function loadTranscriptExcerpts(domain: SecurityDomain): string {
+  const transcriptPath = path.join(process.cwd(), 'attached_assets', 'transcripts');
+  
+  // Map domains to their section numbers
+  const domainToSection: Record<SecurityDomain, string> = {
+    'general-security-concepts': '1.',
+    'threats-vulnerabilities-mitigations': '2.',
+    'security-architecture': '3.',
+    'security-operations': '4.',
+    'security-program-management': '5.'
+  };
+  
+  const sectionPrefix = domainToSection[domain];
+  
+  try {
+    const files = fs.readdirSync(transcriptPath);
+    const relevantFiles = files.filter(f => f.includes(sectionPrefix));
+    
+    // Load excerpts from up to 5 key transcripts for this domain
+    const excerpts: string[] = [];
+    const selectedFiles = relevantFiles.slice(0, 5);
+    
+    for (const file of selectedFiles) {
+      const content = fs.readFileSync(path.join(transcriptPath, file), 'utf-8');
+      // Extract first 2000 characters (key concepts) to keep prompt size manageable
+      const excerpt = content.substring(0, 2000).replace(/\d{2}:\d{2}\s*/g, '').trim();
+      const title = file.replace(' - CompTIA Security+ SY0-701', '').replace(/\.txt$/, '');
+      excerpts.push(`\n=== ${title} ===\n${excerpt}...`);
+    }
+    
+    return excerpts.join('\n');
+  } catch (error) {
+    console.warn('Could not load transcripts:', error);
+    return '';
+  }
+}
+
 // the newest OpenAI model is "gpt-4o" which was released May 13, 2024. do not change this unless explicitly requested by the user
 let openai: OpenAI | null = null;
 
@@ -289,13 +327,19 @@ export async function generateSecurityPlusQuestions(request: GenerationRequest):
   }
 
   const messerContent = professorMesserContent[request.domain] || '';
+  const transcriptExcerpts = loadTranscriptExcerpts(request.domain);
 
   const prompt = `Generate ${request.count} unique Security+ SY0-701 exam questions for the "${domain.name}" domain.
 
 AUTHORITATIVE SOURCE - PROFESSOR MESSER'S SY0-701 COURSE MATERIAL:
 ${messerContent}
 
-Use the above Professor Messer content as your PRIMARY reference when creating questions. Questions should:
+PROFESSOR MESSER'S VIDEO TRANSCRIPT EXCERPTS:
+${transcriptExcerpts}
+
+Use the above Professor Messer content AND video transcripts as your PRIMARY reference when creating questions. Questions should:
+- Mirror Professor Messer's exact explanations and teaching style from his videos
+- Use the same terminology and phrasing he uses in the transcripts
 - Align with Professor Messer's teaching approach and terminology
 - Test understanding of the specific concepts he emphasizes
 - Use realistic scenarios that apply these concepts

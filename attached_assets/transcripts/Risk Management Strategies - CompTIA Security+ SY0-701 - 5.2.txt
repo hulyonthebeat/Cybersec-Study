@@ -1,0 +1,133 @@
+00:02 An organization might use a
+number of different strategies
+00:05 to deal with risk.
+00:06 One of these strategies might
+be to transfer the risk.
+00:09 That means we move the
+risk under the control
+00:12 of a different party.
+00:13 A very good example
+of risk transfer
+00:16 would be the purchase of
+cybersecurity insurance.
+00:19 Another alternative might
+be that the company simply
+00:21 accepts the risk.
+00:22 This is usually the most
+common course of action,
+00:25 and it allows the company
+to decide what they would
+00:28 like to do with that risk.
+00:29 There may be times when a
+company accepts the risk,
+00:32 and they do it by exempting
+their existing policies.
+00:36 There may be a case where a
+particular security policy
+00:39 cannot be followed, and so
+an exemption is required.
+00:43 For example, an organization
+may have purchased a large piece
+00:46 of equipment used
+for manufacturing,
+00:48 and that equipment uses the
+Windows operating system.
+00:51 But the manufacturer
+of that equipment
+00:53 says that they do not
+support patching or updating
+00:56 the operating system
+on that device.
+00:58 That means that the monthly
+Microsoft updates could not
+01:01 be applied, but there
+is a company policy
+01:04 that says that every device
+must receive those patches.
+01:07 In that example, the
+company management
+01:09 may approve an exemption
+just for that device,
+01:12 provided the device is not
+connected to the network.
+01:15 There might also be cases
+where the risk is accepted
+01:18 but there is an exception
+to the security policies
+01:21 you have in place.
+01:22 An example of this might be that
+the organization has decided
+01:25 that every device
+must be patched
+01:27 within three days of the
+patch being made public.
+01:30 But during their
+testing, the company
+01:32 finds that this
+month's set of patches
+01:34 causes a critical
+software package to crash.
+01:38 To resolve this conflict
+between the time frame required
+01:41 to patch and the patch
+being operational,
+01:43 the company can
+create an exception.
+01:46 In this example, the company
+may have an exception
+01:48 that allows them to wait
+more than three days so they
+01:51 can update their software to
+work better with these patches.
+01:55 Another risk management
+strategy would be
+01:58 to completely avoid the risk.
+01:60 That means that there
+would not be a need
+02:02 to provide any additional
+risk management
+02:04 because that particular risk
+has been completely removed
+02:07 from the organization.
+02:08 And in some cases, we may be
+able to mitigate the risk.
+02:12 For example, if we're
+concerned about risk coming
+02:14 from the internet,
+we may want to invest
+02:16 in a next-generation
+firewall, which
+02:19 mitigates some of
+the issues associated
+02:21 with that connectivity.
+02:23 An organization may
+have tens or even
+02:25 hundreds of risks that
+need to be tracked.
+02:28 And one way to track
+these is through the use
+02:30 of risk reporting.
+02:31 This creates a list
+of all of the risks
+02:34 the company is
+tracking and allows
+02:36 for a description of
+each of those risks
+02:38 and how to handle them.
+02:39 This is a document
+that's commonly
+02:41 referenced by upper
+management, especially
+02:43 the management that needs to
+make business decisions on what
+02:47 to purchase and how
+to handle these risks.
+02:49 This is usually a document
+that is constantly updated,
+02:52 and it usually contains critical
+risks and emerging risks,
+02:56 especially those risks
+that should be considered
+02:58 by the management of the company
+when making additional business
+03:01 decisions.

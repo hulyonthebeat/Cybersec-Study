@@ -1,0 +1,243 @@
+00:02 Let's step through a
+number of different phone
+00:04 calls that have been
+received by individuals
+00:07 with this particular pretext.
+00:09 Of course, this is one
+where there is an actor,
+00:12 and there's a story
+that they tell.
+00:14 And these are actual scam
+calls taken from YouTube videos
+00:18 that are available.
+00:19 And they're probably
+very similar to ones
+00:22 that you may have received.
+00:23 The first one is, "Hello, sir.
+00:25 My name is Wendy.
+00:26 And I'm from Microsoft Windows.
+00:28 This is an urgent checkup
+call for your computer
+00:31 as we have found several
+problems with it."
+00:34 Obviously, this is not
+Wendy, and Wendy is not
+00:37 from Microsoft Windows.
+00:39 Another one says, "This is an
+enforcement action executed
+00:43 by the US Treasury intending
+your serious attention."
+00:47 Bad grammar aside,
+it's very unlikely
+00:50 that this voicemail was indeed
+left by the US Treasury.
+00:54 And lastly, "Congratulations
+on your excellent payment
+00:58 history."
+00:59 Well, already we know
+that this is not accurate.
+01:02 "You now qualify for 0%
+interest rates on all
+01:05 of your credit card accounts."
+01:07 And again, this is not
+someone from a credit card
+01:09 company or a financing company.
+01:11 This is all someone taking
+advantage of impersonation.
+01:16 Impersonation is when an
+attacker is pretending
+01:19 to be someone that they're not.
+01:20 This may be used to
+make you more trustful.
+01:23 For example, they
+could call and say
+01:25 they're from your
+company's help desk,
+01:27 and they understand there's
+some problems that need
+01:29 to be resolved on your system.
+01:31 Obviously, they're not from
+your company's help desk,
+01:33 but you thinking that they
+work for the same company
+01:36 as you immediately provides
+some level of trust.
+01:39 Or they may call you and
+say that they are the vice
+01:41 president for
+finance, or they're
+01:43 responsible for manufacturing
+within your organization.
+01:46 They're obviously not
+from your organization,
+01:48 but by introducing themselves
+as someone higher in rank,
+01:51 they're hoping that you will,
+without thinking, provide them
+01:54 with the information they need.
+01:56 Or the attacker may be
+using very large terms
+01:59 or technical details to get
+you thinking more about what
+02:02 they're saying rather than if
+this call is indeed legitimate.
+02:06 Attackers use
+impersonation all the time
+02:08 to be able to make
+you more comfortable
+02:10 with the conversation or to
+get you to provide information
+02:13 to someone who is more
+trustworthy than some stranger
+02:16 calling you from outside.
+02:19 One of the goals
+of the attacker is
+02:20 to elicit information from
+the person they're calling.
+02:23 They're looking for a
+piece of information
+02:25 or an important detail
+that they normally
+02:28 would not have access to.
+02:29 This is very commonly
+seen with voice
+02:31 phishing, or vishing,
+where someone
+02:33 is calling with a story that
+eventually will get you to give
+02:37 up your credit card number,
+your Social Security
+02:40 number, your bank details, or
+other important and sensitive
+02:43 information.
+02:44 But obviously, the
+attacker can't simply ask,
+02:47 so what's your bank
+account number?
+02:49 Instead, they need to have a
+story about how it's important
+02:53 that we get your bank account
+number because there's
+02:55 been a problem sending a payment
+to a particular third party.
+02:59 And through this entire
+story, somehow, they're
+03:01 getting to trust them
+and provide your banking
+03:04 information.
+03:06 Another use of impersonation
+is for the attackers
+03:09 to take advantage
+of identity fraud.
+03:11 This is when they'll
+pretend to be you,
+03:13 using your private information.
+03:15 But in reality, the attacker is
+the one opening these accounts.
+03:18 For example, an attacker
+might open a credit card
+03:21 account in your name
+with your information
+03:23 but use their address.
+03:25 So the credit card is mailed
+directly to the attacker.
+03:28 They'll then use
+this credit card
+03:29 to purchase products
+and services.
+03:31 And of course, the
+attacker has no intention
+03:33 to pay for any of these.
+03:35 And of course, all of this will
+appear on your credit report
+03:38 as nonpayment for an account
+that you allegedly opened.
+03:42 Attackers can also
+use identity fraud
+03:45 to open up their own bank
+account under your name.
+03:48 By using your
+personal information,
+03:49 they now have a bank
+account that they
+03:51 can use to store the funds
+that they are creating
+03:54 from their illegal activities.
+03:56 And they can now use
+that checking account
+03:58 and their position as a customer
+with the bank to open up loans.
+04:02 Those loans, of course,
+would be under your name.
+04:04 But of course, the
+attacker is going
+04:06 to take the money from that loan
+and use that somewhere else.
+04:09 And of course,
+identity fraud could
+04:11 be used with government
+agencies for the attacker
+04:14 to get benefits under your name.
+04:16 This is commonly seen with
+things like tax fraud,
+04:18 where the attacker will send
+in your tax forms as you,
+04:22 and they'll receive the
+overpayment to their account.
+04:26 They effectively have
+gotten your tax refund
+04:28 before you have a chance
+to do the same thing.
+04:32 There are a number of
+steps that you can use
+04:34 to help prevent impersonation.
+04:36 One is to not
+volunteer information.
+04:38 If somebody calls and tells
+you they're from the help desk
+04:41 and they need your
+password in order
+04:42 to fix a problem
+on your computer,
+04:44 then they're probably
+phishing for information
+04:46 because the support team
+does not need a password
+04:49 to gain access to your system.
+04:51 You should also
+not give away any
+04:53 of your personal information
+over the telephone, email,
+04:56 or any other method.
+04:57 The attackers would
+love to get information
+04:59 about your address, your Social
+Security number, your birthday,
+05:03 and other important details that
+they can then use to open up
+05:06 accounts in your name.
+05:07 And if you think the person
+contacting you is legitimate,
+05:11 but you're uncomfortable
+providing personal information,
+05:13 you might want to do
+your own verification.
+05:16 Most of the time, you
+can ask the person
+05:18 if you can verify
+them over the phone,
+05:20 and then you can check
+a public phone number
+05:22 to make sure that that
+is the person who's
+05:25 really contacting you.
+05:26 The process of
+verification is one
+05:28 that should be a normal process
+within your organization.
+05:31 No one should take a
+phone call at face value,
+05:34 especially if that
+phone call is looking
+05:36 for financial information
+or sensitive details.

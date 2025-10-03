@@ -1,0 +1,426 @@
+00:02 If you work in
+information security,
+00:04 then you're very focused
+on maintaining the uptime
+00:07 and availability of systems.
+00:09 And one way to provide
+that level of resiliency
+00:12 is through the use
+of high availability.
+00:14 To plan for outages,
+some administrators
+00:16 will purchase
+multiple components
+00:18 so that if one
+component fails, they
+00:20 can easily bring in the other
+component to replace it.
+00:23 But that doesn't necessarily
+mean that everything
+00:25 remains up and running.
+00:26 It may take time to pull
+the secondary device out
+00:29 of the box, put it into the
+rack, give it a configuration.
+00:32 And then finally,
+you're up and running.
+00:34 Instead, we can provide more
+enhanced availability with HA,
+00:38 or High Availability.
+00:39 In this configuration,
+everything
+00:42 would be up and running
+and always turned
+00:44 on and always available.
+00:46 If one system fails,
+you have another system
+00:48 running at the same
+time right beside it.
+00:50 And that other system will
+take up the additional load
+00:53 and continue to
+provide availability
+00:55 for that particular service.
+00:57 But of course, having
+additional components
+00:59 and having those systems always
+turned on and always operating
+01:03 means that there will
+also be additional costs.
+01:06 When we think about engineering
+for high availability,
+01:09 not only do we purchase
+multiple systems.
+01:11 We may need upgraded power
+for all of those systems.
+01:14 Maybe the components
+within those systems
+01:16 have a higher quality.
+01:18 And because of this,
+overall, everything
+01:20 will have a higher cost.
+01:22 Another way to provide
+this resiliency
+01:24 is through server clustering.
+01:25 This is when you can have
+multiple servers configured
+01:28 to all work together
+as one big server.
+01:31 And for the folks
+using these resources,
+01:33 they don't see
+individual servers.
+01:35 They simply see one
+single server cluster.
+01:38 This clustering also provides
+some scalability options
+01:41 because you can add and remove
+devices from the cluster
+01:44 in real time, either
+increasing or decreasing
+01:48 the capacity as needed.
+01:49 This clustering
+functionality is generally
+01:51 turned on within the operating
+system of the server itself.
+01:55 And usually, all of the servers
+are running identical operating
+01:58 systems to provide
+that interoperability.
+02:01 This is one design for
+a server cluster, where
+02:04 your users are down
+here at the bottom,
+02:06 communicating through a switch.
+02:07 And then that switch is
+connected to the entire server
+02:10 cluster.
+02:11 To be able to maintain
+synchronization between all
+02:13 of these servers, they
+don't write information
+02:16 to their local drive.
+02:17 Instead, very commonly, there's
+a separate shared storage
+02:20 directory.
+02:21 And they will all use
+that single shared storage
+02:24 so that all of
+those servers always
+02:26 have up-to-date data
+that they're referencing.
+02:29 A resiliency method very
+similar to server clustering
+02:32 is load balancing.
+02:34 Load balancing uses one
+central load balancer
+02:36 to be able to
+distribute the load
+02:38 between individual servers.
+02:40 Unlike server clustering,
+where each individual server
+02:44 in the cluster knows of
+all of the other servers
+02:46 in the cluster, load balancing
+works very differently
+02:50 because each of these
+servers have no idea
+02:52 that the other
+server even exists.
+02:55 The load balancer acts
+as that central point
+02:57 that manages what devices
+receive what requests.
+03:01 So it will distribute
+the load across all
+03:03 of the individual
+multiple devices.
+03:05 These devices could be
+running the same operating
+03:07 system or a different
+operating system.
+03:09 It doesn't matter because
+the load balancer is the one
+03:12 maintaining and managing
+the load across all
+03:14 of those systems.
+03:16 And similar to
+server clustering,
+03:18 you can add and remove
+devices from the load balancer
+03:21 as you need.
+03:22 So if you need additional
+capacity on your network,
+03:25 you simply add additional
+servers to the load balancer.
+03:28 This also works
+if a server fails.
+03:30 The load balancer
+will automatically
+03:32 identify a server that
+is no longer working,
+03:34 administratively remove
+it from the load balancer,
+03:37 and then simply spread the load
+against the remaining servers.
+03:41 We can also spread
+this resiliency out
+03:44 to physical locations.
+03:46 This is site resiliency.
+03:47 And you might have
+a recovery site
+03:49 that has already been allocated
+in case of a disaster.
+03:52 All of your data is
+synchronized at that site.
+03:55 And you're simply waiting
+for a problem to occur.
+03:57 When that disaster
+is called, a business
+03:60 could move their
+entire data center
+04:02 to a completely
+different location
+04:04 that would be physically
+separated from the disaster.
+04:07 This allows all of
+your normal operations
+04:09 to continue for the duration
+of that particular event.
+04:12 You might only switch
+over to the recovery
+04:14 site for a number of hours.
+04:15 Or you may be using
+that recovery site
+04:18 for weeks at a time.
+04:19 Once the disaster
+event is over, you
+04:21 can then move from
+the recovery site
+04:23 back to your
+original data center.
+04:26 One type of recovery
+site is a hot site.
+04:29 A hot site is an exact
+replica of your data center.
+04:32 It contains all of the
+hardware that you're
+04:35 running in your data
+center, which also means,
+04:37 of course, that every time you
+purchase for your existing data
+04:40 center, you also purchase
+for the hot site.
+04:43 We also keep all
+of our applications
+04:45 updated at the hot site.
+04:46 And all of our
+data is constantly
+04:48 synchronized to the hot site.
+04:50 This means that
+any time if we need
+04:52 to move all of our
+resources to the hot site,
+04:54 it will contain an exact
+duplicate of our existing data
+04:58 center.
+04:59 For some organizations,
+a disaster
+05:01 may be a relatively
+rare circumstance.
+05:03 So they may not require
+the needs of a hot site
+05:06 but instead might
+consider a cold site.
+05:09 A cold site means it's
+an empty building.
+05:11 There's, of course,
+power and lighting.
+05:13 But you'll need to
+bring all of your data
+05:15 so that you have something
+that you can reference,
+05:17 all of your equipment,
+and, of course,
+05:19 all the people required to
+run this particular site.
+05:23 And for some
+organizations, a better fit
+05:25 might be a warm site.
+05:26 This is a midrange between
+a cold site and a hot site,
+05:30 where there is some
+equipment on site.
+05:32 And perhaps some of
+the data is available.
+05:35 But you'll need to bring
+additional hardware
+05:37 and additional data
+to cover anything
+05:39 that may not be available.
+05:41 For most organizations,
+their recovery site
+05:44 is going to be at
+a location that
+05:46 is a significant distance away.
+05:48 This geographical
+dispersion means
+05:50 that if something
+physical happens
+05:52 to your primary location,
+it's very likely your recovery
+05:55 site will not be affected.
+05:57 For example, let's say
+there is a storm that
+05:59 affects a very large area such
+as a hurricane or a flood.
+06:03 That would certainly
+affect a recovery site
+06:05 that was located down the
+street from your main location.
+06:08 But if your recovery site
+was in a different state,
+06:11 it's very unlikely that
+that particular storm
+06:14 may be affecting both of
+those at the same time.
+06:16 As you can imagine,
+it becomes more
+06:18 challenging to have
+a recovery site that
+06:21 is farther and farther away.
+06:22 We have to think
+about how we're going
+06:24 to get equipment from our
+location to the recovery site.
+06:27 There will probably need
+to be employees that are
+06:29 on site at the recovery site.
+06:32 And we need to consider how
+we're going to transport them,
+06:34 especially if there's
+been a natural disaster.
+06:37 And of course,
+eventually, all of that
+06:39 needs to come back
+to the main site
+06:41 if this is something that
+will only be used temporarily.
+06:44 Another type of resiliency
+is platform diversity.
+06:48 We know that operating systems
+have inherent vulnerabilities
+06:51 that are located in the OS.
+06:53 Some of those
+vulnerabilities are known,
+06:55 and we can patch them.
+06:56 But other vulnerabilities simply
+haven't been discovered yet.
+06:59 However, it's very common
+that these vulnerabilities
+07:02 are specific to a type
+of operating system.
+07:04 For example, if you
+have vulnerabilities
+07:06 that have been identified in
+the Windows operating system,
+07:09 it's unlikely that those same
+vulnerabilities exist for Linux
+07:12 or macOS.
+07:14 So to minimize the potential
+for one single vulnerability
+07:17 causing a problem for
+all of your systems,
+07:20 it might make sense to have
+different operating systems
+07:23 used for different purposes.
+07:25 We might use Linux and
+Windows in our data center
+07:28 and then have macOS and
+Windows devices on our clients.
+07:31 This allows us to
+spread that risk around
+07:33 and perhaps could
+limit any exposure
+07:36 to one single vulnerability.
+07:38 We can also provide resilience
+in the cloud itself.
+07:41 Of course, there's not just
+one single cloud provider.
+07:44 We might be using a cloud
+that's from Amazon Web
+07:47 Services, Microsoft
+Azure, or Google Cloud.
+07:50 All of these cloud providers
+have their own processes,
+07:53 their own procedures.
+07:54 And of course, if there's an
+outage with one cloud provider,
+07:57 that generally does not
+affect other providers.
+08:00 Ideally, if there is an
+outage with one provider,
+08:03 we might have similar
+services available
+08:05 on a separate provider.
+08:07 We could provide application
+services from multiple cloud
+08:10 providers and have data in
+different locations as well.
+08:13 This also is important from
+a security perspective.
+08:16 If there is a security
+concern with one provider,
+08:19 having our information with
+different cloud providers
+08:22 may provide us with
+uptime and availability
+08:24 that wouldn't be
+there if we were only
+08:27 using a single provider.
+08:29 We've talked about disasters
+and outages with the idea
+08:32 that we'd have those
+services available elsewhere.
+08:35 But what if there are no
+available technologies
+08:37 elsewhere?
+08:38 We would have to then use
+some type of failback method.
+08:41 We refer to this as a Continuity
+Of Operations Planning,
+08:45 or COOP.
+08:46 We've almost become too
+accustomed to our technology.
+08:50 And when technology
+is not available,
+08:51 we need to find some
+nontechnical way to still
+08:54 provide the same services.
+08:56 For example, you could
+have a manual process
+08:59 for completing transactions
+and having people sign off
+09:01 on them physically.
+09:02 Or you may be providing
+paper receipts instead
+09:05 of the automated
+receipts that might come
+09:07 from your point-of-sale system.
+09:08 And if your automated credit
+card transaction approvals
+09:11 aren't working, there
+may be an option
+09:13 to call that particular card in
+to see if you can get approval
+09:16 over the phone.
+09:17 These are obviously
+processes and procedures
+09:20 that would need to be
+thought of and designed well
+09:23 before you would need
+them so when that issue
+09:25 or disaster suddenly
+arises, we know
+09:28 exactly what to do to keep all
+of our services up and running.

@@ -1,0 +1,362 @@
+00:02 In this video, we'll talk
+about cross-site scripting.
+00:05 And you may see this
+also abbreviated as XSS.
+00:09 It seems like we would
+use the abbreviation
+00:11 CSS for Cross-Site Scripting.
+00:13 But that abbreviation
+has already
+00:15 been taken by
+cascading style sheets.
+00:17 So instead, we use XSS to
+be able to differentiate
+00:20 between both of
+those technologies.
+00:23 This attack type was originally
+called cross-site scripting
+00:26 because of vulnerabilities
+that we found inside
+00:28 of our browsers.
+00:29 These vulnerabilities
+created a situation inside
+00:32 of your browser where
+information from one site
+00:35 could be shared
+with another site.
+00:37 Cross-site scripting is one of
+the most common vulnerabilities
+00:40 for web-based applications.
+00:42 This takes advantage
+of the trust
+00:43 that the browser has
+for different websites.
+00:46 Although there are challenges in
+creating a cross-site scripting
+00:49 exploit, once you
+have that exploit,
+00:51 there are many different
+ways to take advantage of it.
+00:54 Many of these cross-site
+scripting vulnerabilities
+00:56 are based around an
+attack using JavaScript.
+00:59 JavaScript is a very
+popular scripting language
+01:02 within our browsers,
+and practically everyone
+01:05 has JavaScript enabled
+in their browser.
+01:08 From a high level, let's see
+how a cross-site scripting
+01:11 attack might be exploited.
+01:12 Let's start with
+the victim, that
+01:14 would be our system, a trusted
+website that we might commonly
+01:17 associate with, and of
+course, there is the attacker.
+01:20 One way that you could
+exploit a cross-site scripting
+01:23 vulnerability is
+for the attacker
+01:25 to send a link to the victim
+that has a malicious script
+01:28 inside of it.
+01:29 This could be sent over email.
+01:31 It might be a text message
+or any other method
+01:33 that would get
+that malicious link
+01:35 into the hands of the victim.
+01:37 The victim will click the link
+inside of that message, which
+01:40 takes them to a
+legitimate site, and it's
+01:42 one that's trusted
+by the victim.
+01:44 But because the attacker
+has provided this link,
+01:47 there's additional information
+included with this connection.
+01:50 Usually, it's a
+malicious script that's
+01:53 also running along with the
+connection to the trusted
+01:55 website.
+01:56 This malicious script is not
+usually seen by the victim.
+01:59 But behind the
+scenes, there's data
+02:01 that's being sent
+directly to the attacker.
+02:03 This might include cookie
+information, session details,
+02:06 other specifics on that
+particular website,
+02:09 and anything else
+that may be considered
+02:11 private or secure information.
+02:14 One common type of a
+cross-site scripting attack
+02:16 is a non-persistent attack.
+02:18 This might also be called
+a reflected attack.
+02:21 This is one where a third party
+website might be configured
+02:25 in a way that would allow
+people to run scripts inside
+02:28 of these user input blocks.
+02:30 A website like this one
+providing a search engine
+02:33 should not allow someone
+to run their own JavaScript
+02:36 within that input box.
+02:38 That's exactly what has been
+found here by an attacker.
+02:41 The attacker is going to email
+that link that takes advantage
+02:44 of that vulnerability.
+02:46 And behind the
+scenes, that script
+02:47 is going to send those private
+details to the attacker.
+02:50 So the attacker is the one
+sending the malicious code
+02:52 to the user, but
+the user is the one
+02:55 executing that malicious code
+against a third party website.
+02:58 The third party website may
+send session ID information
+03:01 to the attacker, which
+means the attacker will now
+03:04 have the same access
+to that third party
+03:06 website as the victim's machine.
+03:09 Here's an example of a website
+that has a cross-site scripting
+03:12 vulnerability.
+03:13 This is one that has
+a shopping cart in it.
+03:14 And you can see there
+are a number of items
+03:16 within the shopping cart.
+03:17 And on this
+particular site, it's
+03:19 the credit card
+number field that
+03:21 does not do any type of
+checking for scripts, which
+03:24 means we could embed a script
+within that credit card number
+03:27 field to be able to perform this
+cross-site scripting attack.
+03:31 So here, I've created a very
+small amount of JavaScript.
+03:34 It's a very simple
+script that simply puts
+03:37 an alert message on the screen.
+03:38 And that alert message shows
+your session information
+03:41 and then the session ID within
+the cookie for this site.
+03:45 So when we're putting in
+credit card information,
+03:47 we would also include
+that entire script along
+03:50 with the credit card details.
+03:51 And you can see we've pasted it
+in on that credit card field.
+03:55 When we click the
+Purchase button,
+03:57 a message appears on the
+screen with the information
+03:59 about our session, and it
+includes the session ID.
+04:02 Now obviously, the
+attacker is not
+04:04 going to have a session ID
+message pop up on your screen.
+04:07 Instead, that session
+ID will be sent directly
+04:10 to the attacker
+behind the scenes.
+04:12 And the victim has no idea
+that session information is now
+04:16 in the hands of the attacker.
+04:18 Instead of the attacker trying
+to find some specific way
+04:22 to directly send
+a link to a user,
+04:24 what if the attacker simply
+posted the link on Facebook?
+04:28 This is the idea behind
+a persistent or stored
+04:31 cross-site scripting attack.
+04:33 The attacker will post a
+message on a social media site,
+04:36 and it will include
+with that message
+04:38 the malicious payload, which is
+probably malicious JavaScript.
+04:42 This is why it's now
+called persistent
+04:44 because the attacker
+has now stored
+04:46 that information on that third
+party social networking site.
+04:50 Everyone who visits that page
+with the malicious software
+04:53 will effectively have that code
+run inside of their browser.
+04:57 From the attacker's
+perspective, this
+04:58 means that they're effectively
+attacking everyone who visits
+05:01 that social networking page.
+05:03 So all of the viewers
+of that information
+05:06 will have that JavaScript run
+inside of their local browser.
+05:09 And because this is a
+social networking site,
+05:12 the attacker might
+include other code
+05:14 that would allow people to
+share their malicious code.
+05:17 So anyone who views
+this message can have it
+05:20 posted to their own feed
+on that social media site.
+05:23 And the next person that
+views it on their feed
+05:25 goes through the
+exact same process
+05:27 and again and again as
+this message has now
+05:30 spread to all of
+these different users
+05:33 using a persistent or stored
+cross-site scripting attack.
+05:37 An interesting cross-site
+scripting attack
+05:39 was found in June
+2017 by Aaron Guzman.
+05:42 He's a security researcher who
+was looking at the Subaru front
+05:46 end on their website
+that allows them
+05:48 to manage different capabilities
+within their vehicle.
+05:52 When you log into the Subaru
+website, you get a token.
+05:55 And this token never expires,
+which from a best practices
+05:59 perspective is probably
+not the best idea.
+06:02 Normally, there would
+be some expiration.
+06:04 For instance, the
+token might expire
+06:06 in a day, which would
+require you to log in again
+06:08 after 24 hours.
+06:10 Not only was there no expiration
+associated with this token,
+06:14 the token allowed you to
+perform any service request
+06:17 on your vehicle.
+06:18 Not only did this create
+a security concern
+06:20 for your vehicle, but you
+could add your email address
+06:23 to someone else's account
+and the same token
+06:26 would allow you access into
+managing their vehicle as well.
+06:31 The cross-site
+scripting part of this
+06:33 is a vulnerability that was also
+on the Subaru website, which
+06:37 means an attacker could send
+a link with malicious code
+06:40 inside of it and
+receive the token
+06:42 for that particular Subaru
+website from the victim.
+06:45 And now since we know that
+this token has such power,
+06:49 as soon as the attacker has
+that copy of a user's token,
+06:52 they're able to use it forever
+because the token doesn't
+06:55 expire.
+06:56 And if the attacker adds their
+email address to another Subaru
+06:59 account, that same token
+will also grant them access
+07:03 to that account.
+07:04 This is effectively
+a single token
+07:06 that allows an attacker full
+access to anyone's vehicle that
+07:10 may be registered on the
+Subaru website Fortunately,
+07:13 this particular
+vulnerability was
+07:15 found by a security
+researcher who
+07:17 informed Subaru of
+the issue, and they
+07:19 were able to resolve and
+remove these vulnerabilities.
+07:23 There's a few things we
+can do to protect ourself
+07:25 against a cross-site
+scripting attack.
+07:27 One of these is to not click a
+link that you may not already
+07:31 trust.
+07:32 You should not click links
+inside of your email,
+07:34 your messages, or
+anything else that's
+07:36 coming from a third party.
+07:38 Instead, you should open
+a browser separately
+07:40 and only type in domain
+names that you can trust.
+07:44 You may want to consider
+either disabling JavaScript
+07:47 or limiting the
+capabilities of JavaScript.
+07:50 Sometimes, you can do that
+with a browser plugin.
+07:52 But this offers
+limited protection
+07:54 and ultimately,
+it may limit what
+07:56 websites you're able to visit.
+07:58 Perhaps most importantly,
+you should always
+07:60 make sure that your browser
+and your applications
+08:02 are always updated to
+the latest version.
+08:05 As manufacturers
+locate and identify
+08:07 these cross-site
+scripting vulnerabilities,
+08:09 they will push out patches to
+prevent your browser from being
+08:12 susceptible to these problems.
+08:14 And if you're an
+application developer,
+08:16 you need to make sure
+that all of the inputs
+08:18 to your application are
+checked to make sure
+08:20 that a user can't add their own
+script to any of these input
+08:23 fields.

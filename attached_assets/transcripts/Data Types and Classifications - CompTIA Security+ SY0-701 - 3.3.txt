@@ -1,0 +1,245 @@
+00:02 One of the most important
+assets that an organization owns
+00:05 is their data.
+00:06 But not all data is the same.
+00:09 And in this video,
+we'll step through how
+00:11 the management of
+data can change
+00:13 depending on who has
+the data and what
+00:15 you're doing with the data.
+00:16 Some of the data that is
+stored by an organization
+00:19 may be regulated data.
+00:21 This means that a third
+party sets the rules on how
+00:24 that data should be protected.
+00:25 For example, if your
+organization stores credit card
+00:28 information, that
+credit card data
+00:30 is stored in a way that complies
+with the Payment Card Industry
+00:33 Standards.
+00:34 You also need to be concerned
+about government laws
+00:37 and regulations, which may
+dictate how data can be stored
+00:40 and for how long.
+00:42 Another important
+type of data to secure
+00:44 are the trade secrets
+owned by your organization.
+00:47 Every organization has their
+own set of secrets and processes
+00:51 that are known only
+to the organization.
+00:53 Many organizations would love to
+get their hands on these trade
+00:57 secrets, so it's important that
+we have the proper security
+01:00 for this type of data.
+01:02 And intellectual property
+is a type of data
+01:04 that often other
+people are able to see.
+01:07 But we protect that
+data in different ways.
+01:10 For example, it's very common
+to protect intellectual property
+01:13 using copyrights
+and trademark law.
+01:16 Legal information has
+its own challenges
+01:18 with being able to
+provide information that
+01:21 should be public but
+protect information
+01:23 that needs to be private.
+01:25 In many parts of the
+world, legal records
+01:27 are public information.
+01:28 You can view the court
+records, the judge and attorney
+01:30 information, and other details.
+01:32 But of course, aspects of
+those legal proceedings
+01:35 may contain private information.
+01:37 So anything that
+could be considered
+01:39 personally identifiable
+information
+01:41 and other sensitive
+details may be
+01:43 stored in a different format.
+01:45 And in many cases,
+all of this data
+01:48 is stored in different
+systems, some
+01:50 that are specific
+to the court itself
+01:52 and others that might be
+available to the public.
+01:55 And of course, financial
+details would qualify
+01:57 as sensitive information.
+01:59 Certainly, the internal,
+financial details for a company
+02:02 should be kept private.
+02:03 But of course, your own
+financial details, bank account
+02:06 information, and other
+payments that you're making
+02:08 are also a type
+of sensitive data
+02:11 that should not be
+shared with others.
+02:13 Some data types are very easy
+for a human to understand.
+02:16 We can read through a document
+or look at a spreadsheet,
+02:19 and it's very obvious what
+we're looking at on the screen.
+02:22 But other data types may
+be non-human readable.
+02:25 This could be something
+like encoded data.
+02:28 Maybe it's a barcode or
+some other type of image
+02:31 that contains details in a
+form that a human can't easily
+02:35 recognize.
+02:36 And some of those formats are
+a combination of human readable
+02:40 and non-human readable.
+02:41 We might have a
+barcode, which obviously
+02:44 is difficult to
+interpret for a human.
+02:46 But we might include the numbers
+at the bottom of the barcode
+02:49 so that humans can read this
+along with the computers.
+02:53 As you can already tell,
+different types of data
+02:56 may have different
+levels of sensitivity,
+02:59 and we might want to classify
+them in different ways.
+03:02 For example, in many
+states, license tag numbers
+03:04 can be easily
+referenced, and you
+03:06 can find out information about
+the owner of that license tag.
+03:09 But information about
+your medical history
+03:12 should never be
+accessible to others.
+03:14 And so we might set
+different sensitivity levels
+03:17 on those two types of data.
+03:19 So we might want to add specific
+permissions that would only
+03:22 allow certain individuals
+to gain access to that data.
+03:25 Or perhaps there's
+a different process
+03:27 to view the data depending on
+how sensitive the data might
+03:30 be.
+03:31 And for very sensitive data, we
+might create a restricted area
+03:35 of the network where
+only specific individuals
+03:38 might gain access to that data.
+03:41 Any data that an
+organization owns
+03:43 or information that they've
+gathered and created
+03:46 into their own set
+of trade secrets
+03:48 would be considered
+proprietary data.
+03:50 That means that it's
+data that is only
+03:53 used by that particular
+organization.
+03:55 This is data that is
+unique to this organization
+03:58 and would not commonly be
+found outside the company.
+04:01 There's also data
+that we can classify
+04:03 as being personally
+identifiable information.
+04:06 These are details that
+could tie information back
+04:09 to an individual,
+things like a name,
+04:12 a date of birth, a
+mother's maiden name,
+04:14 biometric information,
+address details,
+04:17 and anything else that might
+somehow point that data back
+04:21 to you.
+04:22 And from a health care
+perspective, we have PHI.
+04:25 This is protected
+health information.
+04:27 These are health details that
+are specific to an individual.
+04:31 So any information regarding the
+status of your health, details
+04:35 from your health
+care records, or even
+04:37 the payments that you're
+using for health care
+04:39 would all be qualified as PHI.
+04:42 Based on very broad
+categories of data,
+04:45 we should be able to create
+different classifications
+04:48 and, therefore, different
+levels of access
+04:51 into this type of data.
+04:52 For example, we might
+have a classification
+04:54 of sensitive data.
+04:56 This might include things that
+may be intellectual property,
+04:59 PII, or PHI.
+05:01 We could also have
+confidential data.
+05:04 This would be something
+that is more sensitive,
+05:06 and you would need additional
+access to be able to view it.
+05:09 If you're working
+with the government,
+05:10 you probably have seen
+public or unclassified data,
+05:13 which describes information that
+anyone should be able to view.
+05:17 If this data is a
+bit more sensitive,
+05:19 we might want to add an
+additional classification
+05:22 of private, classified,
+or restricted,
+05:24 which means you might
+need additional rights
+05:27 and permissions, or
+you may need to sign
+05:28 a non-disclosure agreement just
+to have access to the data.
+05:32 And anything that is
+classified as critical
+05:35 is data that should
+always be accessible.
+05:37 This means that we should
+create processes and procedures
+05:40 to maintain the uptime and
+availability to that data.

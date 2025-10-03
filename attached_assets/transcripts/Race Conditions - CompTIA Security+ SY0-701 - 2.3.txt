@@ -1,0 +1,182 @@
+00:02 A race condition is
+when two events happen
+00:04 at nearly the same time
+with an application,
+00:07 and the application
+doesn't take into account
+00:10 that these two conditions may
+be operating simultaneously.
+00:14 This is something application
+developers commonly
+00:16 check when they're
+building their application.
+00:18 But there may be times when a
+combination of different events
+00:21 inside the application might
+have an unexpected outcome.
+00:25 And this would be the textbook
+example of a race condition.
+00:29 One common type of a race
+condition is a TOCTOU.
+00:32 This is a Time-Of-Check
+to Time-Of-Use attack.
+00:36 This means the
+application is going
+00:38 to check the system to retrieve
+information that may be stored.
+00:42 And then after it
+retrieves that information,
+00:44 it may perform a particular
+function with that value.
+00:47 But sometimes, there's
+another process
+00:50 that occurs behind the
+scenes between the time
+00:52 when you've checked the
+system for the value
+00:54 and you're actually using
+that particular value.
+00:57 And if you don't take into
+account that that value might
+00:60 change without you
+knowing it, you've
+01:02 run into a race condition.
+01:04 Let's look at a practical
+example of a race condition
+01:07 where you have two users
+that are moving dollars
+01:10 between two different accounts.
+01:12 There's user 1 and user 2.
+01:15 And the two accounts are
+Account A and Account
+01:17 B. The race condition that
+you're going to see here
+01:20 is one that was created because
+the application developer takes
+01:24 deposits that are
+put into the account
+01:26 and has them immediately
+updated in the application.
+01:29 But if someone withdraws
+money from an account,
+01:32 that information may not
+be immediately updated
+01:35 in the ledger.
+01:36 Let's see how this
+would play out
+01:38 if the two users are
+transferring information
+01:40 from one account to another.
+01:42 We'll start with two accounts,
+Account A and Account B,
+01:45 and both have a starting
+account value of $100.
+01:48 User 1 is going to
+transfer $50 from Account A
+01:52 to Account B. User 1 is
+going to check the balance
+01:56 and see that Account A is
+$100 and Account B has $100.
+02:00 User 2 is also going
+to check the balance
+02:03 and see that both of the
+balances are indeed at $100.
+02:06 So far, everything is
+working as you would expect.
+02:09 Now user 1 is going to add $50
+to Account B. Because deposits
+02:14 are updated immediately, we
+know that Account A has $100,
+02:19 and Account B, with an extra
+$50 in it, has a $150 value.
+02:24 Now user 2 is going to
+perform the same function.
+02:27 They're going to add
+$50 to Account B.
+02:29 And when they do that, because
+this deposit is represented
+02:32 immediately, we now
+have Account A with $100
+02:35 and Account B with $200.
+02:38 And again, everything is still
+working exactly as expected.
+02:42 Now user 1 is going to remove
+$50 from Account A. From user
+02:45 1's perspective, Account A now
+has $50 and Account B has $200.
+02:51 Now user 2 is going to
+perform the same transaction
+02:54 and remove $50 from Account A.
+Because these withdrawals are
+02:58 not updated immediately
+for all users,
+03:01 from user 2's perspective,
+Account A has $50
+03:05 and Account B has $200.
+03:07 This is the step where the
+race condition really occurs.
+03:10 Because the application
+is not immediately taken
+03:12 into account any withdrawals,
+the final ending account value
+03:16 for user 2 is going to
+have Account A as $50
+03:19 and Account B as $200 when,
+in reality, Account A should
+03:23 have $0.
+03:25 These types of
+race conditions can
+03:26 occur anywhere the
+application is not
+03:29 taking into account one of
+these many different events
+03:32 that can occur.
+03:32 In 2004, we saw a race condition
+occur on the planet Mars
+03:37 with the Mars rover Spirit.
+03:39 There's a safety mechanism
+within the rover where
+03:42 it will reboot itself
+if it recognizes
+03:44 that a fatal error has occurred.
+03:46 And in the case of Mars rover,
+the problem that was occurring
+03:50 was with the file system itself.
+03:52 So during this reboot
+process, the rover
+03:55 recognizes that there's
+a file system error,
+03:57 and its programming knows
+that it should be rebooting
+03:59 itself to correct this.
+04:01 It reboots itself and runs into
+exactly the same file system
+04:04 error again.
+04:05 And we effectively
+have a reboot loop.
+04:08 In this example,
+the developers were
+04:10 able to send additional
+code to the rover
+04:12 to bypass this
+particular error and get
+04:14 the rover back up and running.
+04:16 And it seems appropriate that
+we should have a race condition
+04:19 that occurs inside of a car.
+04:21 And indeed, we had one during
+Pwn2Own in Vancouver 2023
+04:26 with a Tesla Model 3.
+04:28 This TOCTOU attack
+took advantage
+04:30 of a vulnerability in the Tesla
+of its infotainment system
+04:34 that you could access
+through Bluetooth.
+04:36 They were able to
+elevate privileges
+04:38 to be the root user of
+the infotainment system.
+04:41 And this allowed the attackers
+to earn a $100,000 US prize,
+04:45 and they keep the Tesla.

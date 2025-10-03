@@ -1,0 +1,402 @@
+00:02 If you've ever been
+away from the office,
+00:04 but you needed to connect
+back to resources that
+00:07 are on your corporate
+network, but you
+00:09 needed a secure form
+of communication,
+00:12 you probably used a VPN or
+Virtual Private Network.
+00:16 A VPN encrypts all
+of your private data
+00:19 and sends it across a public
+network, such as the internet.
+00:22 This is often managed
+with a VPN concentrator.
+00:26 This is a purpose-built
+device that
+00:28 is designed to be the endpoint
+for everyone to connect
+00:31 to using this encrypted link.
+00:33 On today's networks
+we often will
+00:35 use next generation firewalls
+or a similar type of firewall
+00:38 to provide this VPN
+endpoint capability.
+00:41 Although it's very common
+to find a VPN concentrator
+00:44 integrated into a
+hardware-based firewall
+00:47 or standalone
+concentrator appliance,
+00:49 you might also see
+VPN concentrators
+00:52 built as software solutions.
+00:53 And, very often,
+there is software
+00:55 that's installed on the
+client workstation that
+00:57 is able to connect
+and authenticate
+00:59 to the VPN concentrator.
+01:01 Often, the software is even
+integrated into the operating
+01:05 system itself.
+01:06 Here's a common description of
+an encrypted connection using
+01:10 a virtual private network.
+01:12 In this example, we're
+using a remote user
+01:14 that is outside of
+the corporate network.
+01:17 There's a VPN
+concentrator that provides
+01:19 that conversion between the
+outside and the inside network.
+01:23 And, finally, we
+have the resources
+01:25 available on our
+corporate network.
+01:27 The red section of this diagram
+is the encrypted tunnel itself.
+01:31 All of the traffic sent
+from the remote user
+01:33 to the VPN concentrator
+is all encrypted.
+01:36 If someone was able to capture
+this traffic traversing
+01:39 the internet, they
+would have no idea
+01:41 what was contained
+within those packets.
+01:44 The VPN concentrator is
+responsible for decrypting
+01:47 all of this traffic
+and sending it
+01:49 in the clear into our
+corporate network.
+01:53 But what's really
+happening inside
+01:54 of those packets that's
+being sent back and forth?
+01:57 And how are we able to
+encrypt all of this data,
+01:59 yet still find a
+way for that data
+02:01 to make it across the network
+to the VPN concentrator?
+02:04 For example, we'd
+like to send some data
+02:07 into our corporate network.
+02:08 And, of course, over
+the network we'll
+02:10 need to include an IP
+header that describes
+02:12 where this traffic is going.
+02:14 Obviously, this IP header
+and data is not encrypted.
+02:17 There's no security based
+on that communication.
+02:20 So we need to encrypt that
+data before sending it
+02:23 over the network.
+02:24 But obviously, if we're
+encrypting this original IP
+02:27 header and data, we will need
+additional headers included
+02:30 with this to be able to
+point this information
+02:33 to the correct
+concentrator IP address.
+02:35 We'll accomplish
+this by encrypting
+02:37 our original information and
+embedding it, or tunneling it,
+02:41 within other headers.
+02:42 In this example,
+we're encrypting
+02:44 the IP header and the data.
+02:45 To be able to tell where this
+encrypted data begins and ends,
+02:49 we will wrap around
+this an IPsec header
+02:52 and an IPsec trailer.
+02:54 And, of course, to be able to
+point all of this information
+02:57 to the appropriate
+IPsec concentrator,
+02:60 we'll add a new IP header
+that provides that information
+03:04 to the routers along the way.
+03:06 So in this example,
+we have now encrypted
+03:08 all of our private information.
+03:10 But we've wrapped around it the
+details necessary to send it
+03:13 across this IPsec tunnel.
+03:15 Once this packet is received
+by the IPsec concentrator
+03:19 on the other side,
+the concentrator
+03:21 removes the IP header, the
+IPsec header, the IPsec trailer,
+03:25 and then decrypts the
+IP header and data
+03:28 and sends the
+traffic on its way.
+03:31 If you're using a laptop, a
+desktop, or some other type
+03:34 of mobile device to be able to
+communicate across this VPN,
+03:38 you're probably using
+an SSL or TLS VPN.
+03:42 This, of course, stands
+for Secure Sockets Layer
+03:45 or Transport Layer Security.
+03:47 This is the same
+protocol that we
+03:49 use to encrypt
+web server traffic
+03:50 so it runs over TCP port 443.
+03:54 And because we're using the same
+port numbers that are commonly
+03:57 used for encrypted
+web communication,
+03:59 it very easily passes through
+the existing firewalls
+04:02 that we have on our networks.
+04:04 An SSL VPN is commonly used
+for remote access communication
+04:07 from a single device.
+04:09 This is usually a
+VPN client that's
+04:11 installed onto the workstation
+or is included as part
+04:14 of the operating system.
+04:16 To log into the VPN we would
+use the login credentials
+04:19 that we might normally use.
+04:21 We're not forced into using
+certain types of credentials,
+04:23 such as digital certificates
+or shared passwords.
+04:26 But we can use those for
+an SSL VPN if we'd like.
+04:29 And there are even
+VPN clients that can
+04:32 run inside of a browser itself.
+04:34 So you wouldn't even need to
+install additional software
+04:37 to be able to take advantage
+of VPN connectivity.
+04:41 An SSL VPN is the type of
+VPN that you'd commonly
+04:44 use to communicate from a
+laptop over a public network
+04:48 like the internet to
+a VPN concentrator.
+04:50 That VPN concentrator would
+then decrypt the traffic
+04:53 and send it into our
+corporate network.
+04:56 Some SSL VPNs can be
+configured as always on.
+04:59 So when you start
+up your laptop,
+05:01 it is automatically connecting
+to the VPN concentrator.
+05:04 And any time you send any
+traffic from the laptop,
+05:07 it will always be secured
+using this SSL VPN.
+05:13 Some organizations will
+build an encrypted tunnel
+05:15 between remote locations so
+everyone at a remote site
+05:19 will be able to communicate
+back to the corporate network
+05:22 over an encrypted channel
+that is provided automatically
+05:25 through firewalls acting
+as VPN concentrators.
+05:29 In this scenario,
+it's the firewalls
+05:31 that act as the VPN endpoints.
+05:33 So you don't need any additional
+software or configurations
+05:36 on any of the devices
+on either side.
+05:39 You simply send traffic
+normally to the remote site.
+05:42 And, in between, the encryption
+process occurs automatically.
+05:46 You'll often hear of SSL VPNs
+referred to as remote access
+05:50 VPNs, and these types of IPsec
+VPNs as site-to-site VPNs.
+05:57 A relatively new form
+of wide area networks
+06:00 is called an SD-WAN.
+06:02 That stands for software defined
+networking in a wide area
+06:06 network.
+06:06 This was specifically
+designed to address
+06:09 some of the challenges
+we have with connecting
+06:11 to cloud-based applications.
+06:13 Over the years, things have
+changed from very large data
+06:16 centers within our own
+buildings to data centers that
+06:19 are in the cloud and
+can be located anywhere.
+06:22 SD-WAN is designed to address
+some of these changes.
+06:25 Instead of having
+all of our users
+06:27 communicating to
+a set of servers
+06:29 within our building
+in our data center,
+06:31 we now have wide
+area networks that
+06:33 are designed to
+be flexible enough
+06:35 to allow application access
+from wherever we happen to be.
+06:38 Here is the traditional
+design of our data centers.
+06:41 There would commonly
+be a large data center
+06:44 that contained all of our
+applications-- web services,
+06:47 email, databases,
+and everything else.
+06:50 And we would have wide
+area network connections
+06:52 from all of our
+remote sites that
+06:54 allowed us to communicate
+back and forth
+06:56 that centralized data center.
+06:58 But, obviously, the
+cloud has changed where
+07:01 we access those applications.
+07:03 So instead of having that
+centralized data center,
+07:05 we've moved our databases,
+our web servers,
+07:08 and our email into the
+cloud, and in some cases
+07:11 into multiple clouds
+with different services
+07:14 in each one of those clouds.
+07:16 This certainly
+creates a challenge
+07:18 from a network
+engineering perspective,
+07:20 because all of
+these remote sites
+07:22 would therefore need to
+communicate to the data center
+07:25 but then from the data
+center out to the cloud.
+07:28 This obviously creates
+a network inefficiency
+07:30 because it takes multiple
+hops to get access
+07:32 to those centralized
+applications.
+07:35 With SD-WAN we are,
+of course, still
+07:37 able to communicate
+to the data center.
+07:39 But now we can build
+out dynamic networks
+07:41 that are able to communicate
+to our web-based applications.
+07:44 Now individuals at
+a remote site that
+07:46 are communicating to databases
+or web-based applications
+07:50 can use the appropriate network
+connection over the SD-WAN.
+07:55 So now we have
+more efficient ways
+07:56 to communicate to these
+web-based applications.
+07:59 But how can we integrate
+our secure VPN technologies
+08:02 which normally would
+only communicate
+08:04 to a single
+concentrator, and somehow
+08:06 expand those to be able
+to use these cloud-based
+08:09 infrastructures?
+08:10 Well, we do that by using Secure
+Access Service Edge or SASE.
+08:15 You can think of SASE as the
+next generation of VPN that
+08:19 allows us much
+more efficient ways
+08:21 to communicate to these
+web-based applications.
+08:24 Along with our applications,
+all of our security technologies
+08:27 are now also going to
+be based in the cloud.
+08:29 And they're generally going
+to be next to the services
+08:32 that we're planning to use.
+08:33 We would then install SASE
+clients on all of our devices
+08:37 so that we're able to
+communicate into the cloud
+08:39 securely and protect all of the
+data traversing our networks.
+08:43 So if you are a corporate
+office, a home user,
+08:46 or a mobile user, you would
+simply use that SASE connection
+08:49 into the cloud.
+08:50 And from there we're
+able to securely jump
+08:53 to any cloud-based service
+that we might need.
+08:56 Deciding on a secure
+communication method
+08:59 and the implementation of that
+technology can be challenging.
+09:02 And some organizations will use
+one or more of these together.
+09:06 They might use remote
+access VPNs or SSL VPNs
+09:09 for end user
+communication, and continue
+09:12 to use IPsec
+site-to-site VPNs for all
+09:15 of their remote locations.
+09:17 To provide a seamless connection
+for cloud based applications,
+09:20 an organization might
+implement SD-WAN.
+09:22 And to provide security for
+all of this communication
+09:25 over the SD-WAN, an
+organization can implement SASE.
+09:29 There are, of course,
+advantages and disadvantages
+09:32 to all of these different
+communication technologies,
+09:34 but depending on
+the implementation
+09:36 of the application and the
+connectivity that's being used,
+09:39 a security administrator might
+choose to use one or more
+09:42 of these to protect
+network traffic.

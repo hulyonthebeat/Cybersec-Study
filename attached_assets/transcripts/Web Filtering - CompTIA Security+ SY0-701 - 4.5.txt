@@ -1,0 +1,421 @@
+00:02 Many organizations
+have a firewall
+00:04 that provides them a way
+to allow or disallow access
+00:08 from certain applications.
+00:09 But what if you wanted to filter
+on the data inside of those web
+00:13 pages?
+00:13 You can do that by
+using a content filter.
+00:16 Sometimes you may hear
+these content filters
+00:19 referred to as a URL filter
+or simply website category
+00:23 filtering.
+00:24 Sometimes these web
+filters are designed
+00:26 to control what data is going
+out and what data is coming in.
+00:29 And this is especially
+important if your organization
+00:32 deals with a lot of
+sensitive types of data.
+00:34 Most organizations will
+implement some form
+00:37 of content filtering to restrict
+what type of information
+00:40 is seen in the browser
+on users' desktops.
+00:42 If you're at home performing
+the same function,
+00:45 we sometimes call
+this parental controls
+00:47 because we're filtering
+what information might
+00:50 be seen by others in your home.
+00:52 And some content filters
+are designed to block access
+00:55 to known-bad sites.
+00:56 These types of content
+filters might stop you
+00:59 from visiting a
+site where there is
+01:01 known to be viruses,
+malware, and other types
+01:04 of malicious code.
+01:05 One type of content
+filter is one
+01:08 that filters based on a Uniform
+Resource Locator, or URL.
+01:12 Sometimes you'll hear this
+referred to as a Uniform
+01:15 Resource Identifier, or URI.
+01:18 If you would like
+your users to be
+01:20 able to access a
+particular website,
+01:22 you can add that URL
+to an allow list.
+01:25 And if you want to
+block that site,
+01:26 you would add it
+to a block list.
+01:28 As you can imagine, adding
+individual fully qualified
+01:31 domain names to
+these lists can be
+01:33 somewhat difficult to manage.
+01:35 Instead, many of these
+filtering technologies
+01:37 will group together like URLs.
+01:39 For example, you can
+have URLs managed
+01:42 by a category for auction,
+hacking, malware, travel,
+01:46 recreation, and many others.
+01:48 URL filters are very good at
+controlling the information
+01:51 that you see inside
+of a browser window.
+01:53 But obviously, there
+are many different ways
+01:55 to access data on the internet.
+01:57 In this video, we'll not
+only talk about controlling
+01:59 information in a browser.
+02:01 But we'll talk about other ways
+to provide content filtering
+02:04 as well.
+02:05 There used to be a big market
+for standalone URL filters.
+02:08 These days, this URL
+filtering capability
+02:11 is commonly built into
+next-generation firewalls,
+02:14 so you need one
+single device to be
+02:16 able to manage all of
+your firewall rules,
+02:19 IPS, and URL filtering.
+02:22 A URL filter built
+into a firewall
+02:24 assumes that the users
+are going to be in a place
+02:27 where the firewall is
+managing that traffic.
+02:29 And in today's networks,
+where people are very mobile
+02:32 and there's many people
+working from home,
+02:34 you may not have that luxury.
+02:36 Instead, you may want to put
+the control of those URLs
+02:39 on the client itself.
+02:41 These would be agent-based
+content filters
+02:44 that are installed on the users'
+desktops and other devices.
+02:47 All of these are,
+of course, managed
+02:49 through a central console.
+02:50 But the decision process occurs
+on the user's device directly.
+02:54 This means we don't have to be
+behind a particular firewall
+02:58 or be located on a
+particular network
+02:60 to have this filtering
+work properly.
+03:02 Instead, the user can travel
+and connect to any network
+03:05 they'd like.
+03:06 And the agent that's
+on their system
+03:08 will manage the
+control of the content.
+03:10 With agent-based
+systems, we would also
+03:12 need to make sure that
+the agents were constantly
+03:15 updated with the latest
+list of URL categories.
+03:18 We would need to
+push out updates
+03:20 to all of these devices
+on a regular basis
+03:22 so that we always
+have the latest
+03:24 list of URLs on those agents.
+03:27 Instead of managing the
+control of this content
+03:30 from a standalone URL filter
+or next-generation firewall,
+03:33 some organizations use proxies.
+03:36 A proxy is a device
+that sits between users
+03:39 and an external
+network and allows
+03:41 you to control the flow of
+traffic through that proxy.
+03:44 With a traditional
+firewall, the users
+03:46 communicate directly
+to the websites that
+03:48 may be located on the internet.
+03:50 But a proxy sits in the
+middle of this conversation
+03:53 and makes those requests
+on behalf of the user.
+03:56 So the user makes a request
+to view a particular web page.
+03:59 The proxy then makes that
+request to the web page
+04:02 directly from the proxy
+and receives the response
+04:05 from that website to the proxy.
+04:07 The proxy can then
+make a decision
+04:09 based on what was received on
+whether that traffic should
+04:12 be forwarded to the user.
+04:13 And if everything in
+that response looks OK,
+04:15 it will send that down
+to the user's computer.
+04:18 Since this proxy is sitting in
+the middle of the conversation,
+04:21 we can have it do a lot
+more than simply provide
+04:23 URL filtering.
+04:25 For example, we could have
+this proxy act as a cache.
+04:28 If somebody makes a request
+to an external server,
+04:30 that information can be
+saved locally on the proxy.
+04:33 If someone else requests
+the same web page,
+04:36 the proxy can simply respond
+with the information that's
+04:39 in the cache instead of
+going out to the internet
+04:41 and making a second request.
+04:43 This proxy can also
+provide access control,
+04:45 which means it limits which
+devices are able to communicate
+04:48 to the internet.
+04:49 This control can be based on a
+username and password provided
+04:52 by the end user, or it may
+be based on an IP address.
+04:56 With some proxies, we have
+to tell our application
+04:58 to use a proxy for communication
+rather than communicating
+05:02 directly to a server.
+05:03 We refer to this as
+an explicit proxy
+05:06 because we are explicitly
+configuring that proxy
+05:09 in the application config.
+05:11 There are also proxies
+that don't require
+05:14 that type of configuration
+and are simply
+05:16 able to work without any special
+configuration on the client.
+05:20 Since this proxy is able to
+work without the end user even
+05:23 realizing that it's there
+we refer to this proxy
+05:26 as a transparent proxy.
+05:28 This is a configuration
+of a proxy
+05:30 that we would install
+specifically for users
+05:33 to gain access to the internet.
+05:35 We often refer to this
+as a forward proxy.
+05:37 Sometimes you'll
+see it referenced
+05:39 as an internal proxy.
+05:41 With a forward proxy,
+the user and the proxy
+05:43 are in the internal network
+of the organization.
+05:46 And generally, the
+organization has
+05:48 control over the
+configuration of that proxy.
+05:51 The user makes a
+request to the proxy,
+05:53 and then the proxy
+makes its own request
+05:56 to that website on the internet.
+05:57 The proxy receives a
+response from that website
+06:00 where it can then provide
+additional security,
+06:02 such as URL filtering
+and checking
+06:05 for any type of malware.
+06:06 Once the proxy has
+checked this data
+06:08 and it knows that all of
+the information is safe,
+06:10 it can send that response
+down to the user.
+06:13 These content filters
+and URL filters
+06:16 are designed to block based on
+a fully qualified domain name.
+06:19 And you could configure
+a block filter
+06:21 with a specific fully
+qualified domain name,
+06:24 such as professormesser.com.
+06:26 You can also set these rules
+based on a category of website.
+06:30 Most URL filters have over 50
+different categories of sites,
+06:34 including adult, educational,
+gambling, government, home
+06:38 and garden, and many more.
+06:40 This allows you to set
+some very granular controls
+06:42 over what types of
+sites might be allowed
+06:45 and what sites might be blocked.
+06:46 For example, in
+your organization,
+06:48 educational sites
+might be allowed.
+06:50 Home and garden sites
+might be allowed,
+06:53 but a message is put
+into a log or an alert
+06:55 is sent when someone
+visits one of those pages.
+06:58 And if someone tries
+to visit a page that's
+07:00 categorized as gambling, it may
+be blocked by your URL filter.
+07:05 Some content filters and URL
+filters look at more than just
+07:08 a fully qualified domain name.
+07:10 They might evaluate the
+reputation of that site
+07:13 and be able to allow or
+block based on the perceived
+07:17 risk of the data on that site.
+07:19 Websites with a good reputation
+would be allowed through,
+07:22 and anything with
+a bad reputation
+07:24 would be blocked
+by the URL filter.
+07:26 There are also different
+levels of reputation.
+07:29 It would not be unusual to see
+a URL filter with trustworthy,
+07:33 low risk, medium
+risk, suspicious,
+07:35 or high risk as categories you
+can associate with a website's
+07:39 reputation.
+07:40 With millions and
+millions of websites,
+07:42 it's not possible to
+manually look at every site
+07:46 and provide a reputation
+for every one.
+07:48 This process is often automated.
+07:50 A scan will look at a website,
+evaluate the information that
+07:54 was received from that site,
+and make a determination
+07:56 on what reputation should
+be associated with that URL.
+08:00 Of course, you can manually
+assign these reputations
+08:03 as well.
+08:04 If there is a particular
+site where you may not
+08:06 agree with the
+automated reputation,
+08:09 you can manually set
+the reputation yourself.
+08:11 This allows you to
+set some granularity
+08:13 with your filtering.
+08:14 If anything is
+categorized as high risk,
+08:17 you may decide to
+block that traffic.
+08:19 And anything that has
+been clearly marked
+08:20 with a reputation of
+trustworthy would be allowed.
+08:24 There's also a way to
+provide content filtering
+08:27 without a next-generation
+firewall, a proxy,
+08:30 or a URL filter.
+08:31 Instead, you can
+use DNS filtering.
+08:34 This is the Domain Name System.
+08:35 And every time you
+connect to a website,
+08:38 this is the device that provides
+an IP address when you give it
+08:41 a fully qualified domain name.
+08:43 There are many
+domain names that are
+08:45 known to have
+questionable content
+08:47 or may simply contain
+malicious code.
+08:49 In those cases, we
+can configure the DNS
+08:52 to not provide the user with
+the IP address of that site.
+08:57 All of this information
+is automatically
+08:58 updated in the DNS server using
+real-time threat intelligence.
+09:02 And there are both commercial
+lists and publicly available
+09:05 lists that you can
+use for DNS filtering.
+09:07 This means that a user
+who makes a request
+09:10 to visit
+www.malicioussite.org will not
+09:14 receive the IP address
+of that malicious site
+09:16 from the DNS server.
+09:18 Instead, they are either
+provided with a default IP
+09:21 address or no IP address
+at all, and the connection
+09:24 is simply not made.
+09:25 One nice feature
+of this DNS filter
+09:28 is it works on more
+than just web pages.
+09:30 If someone has installed
+malicious software that
+09:32 is trying to communicate to
+a command and control server,
+09:36 it may create a DNS request
+to receive the latest IP
+09:40 for that command and control.
+09:41 And if you have DNS
+filtering installed,
+09:43 that lookup for
+the malicious site
+09:45 will fail and hopefully will
+restrict the capabilities
+09:49 of that malware.

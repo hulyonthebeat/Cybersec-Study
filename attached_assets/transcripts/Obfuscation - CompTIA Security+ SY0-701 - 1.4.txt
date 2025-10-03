@@ -1,0 +1,354 @@
+00:02 Obfuscation is a process,
+where you take something
+00:05 that normally would be
+very easy to understand,
+00:08 and you make it much more
+difficult to understand.
+00:11 As we step through
+this video, you'll
+00:13 get an idea of all
+of the different ways
+00:15 that you could take a bit
+of information or data
+00:18 and turn it into something
+that's not quite as
+00:20 clear as it could be.
+00:22 One of the interesting
+aspects of obfuscation
+00:24 is that if you know how
+the obfuscation is done,
+00:28 you're able to reverse
+the process and gain
+00:30 access to the original data.
+00:32 With obfuscation, you're
+effectively hiding information,
+00:35 but it's in plain sight.
+00:37 And only if you know
+how it was hidden,
+00:39 would you recognize
+that there's actually
+00:41 data contained
+within that object.
+00:43 One very popular
+kind of obfuscation
+00:46 is steganography, where
+we can hide information
+00:49 within an image.
+00:50 And somewhere in this
+image is some data
+00:53 that we would be able to recover
+if we knew how that data was
+00:56 originally stored.
+00:58 Steganography has its roots
+in the Greek language.
+01:01 And it stands for
+"concealed writing."
+01:03 It's a way to hide data in
+an image such as this one.
+01:06 We often refer to steganography
+as a type of security
+01:09 through obscurity, which
+means that if the process that
+01:13 was used to hide the data,
+you can very easily recover
+01:16 the data.
+01:17 And that's why we often mention
+that security through obscurity
+01:20 is not really security at all.
+01:22 So in this example, we've
+used a third party utility
+01:25 to take a bit of information
+and hide that information
+01:28 within the image itself.
+01:31 Obviously, looking
+at the image, you
+01:32 can't see any of the data
+that's stored within it.
+01:35 But it is really stored
+within the data containing
+01:38 this particular image.
+01:39 Sometimes you'll hear this image
+referred to as the covertext.
+01:43 The covertext is the document
+that contains the data
+01:46 that you're hiding.
+01:48 Of course, hiding
+information within an image
+01:50 is only one type
+of steganography.
+01:52 You can use steganography
+in many different types
+01:55 of media and forms.
+01:56 For example, you
+can hide information
+01:58 within network traffic and embed
+messages within TCP packets
+02:02 that you're sending
+across the network.
+02:04 This data is obviously sent a
+few bits or bytes at a time.
+02:07 And if you know how
+the data is being sent,
+02:09 you can reconstruct that
+data on the other side.
+02:12 We've already mentioned how
+easy it is to use steganography
+02:15 with an image to hide data.
+02:17 And one of the more interesting
+ways to hide information
+02:20 is by putting dots
+on a piece of paper.
+02:23 These are almost
+invisible watermarks
+02:26 that are included
+with laser printers
+02:27 and other types of printers.
+02:29 And if you look very
+closely at the printed page,
+02:32 you'll start to see
+little yellow dots appear.
+02:35 These yellow dots are referred
+to as machine identification
+02:38 codes.
+02:39 And if you know the format
+of these yellow dots,
+02:42 you can match that back
+to the printer that
+02:44 was used to print this output.
+02:46 This is a little bit difficult
+to see with the yellow dots
+02:48 on a white page.
+02:49 So let's invert the image.
+02:51 And now, you'll see blue
+dots on this black page.
+02:53 If you look closely at
+a laser printer output
+02:56 from your printer, you should be
+able to find those yellow dots
+02:59 somewhere on the printed page.
+03:02 Well.
+03:02 If you can store information
+inside of an image,
+03:04 you could certainly
+store information
+03:06 in other types of media.
+03:08 For example, you can
+have audio steganography,
+03:10 where you're hiding information
+within an audio file
+03:13 or an audio track.
+03:14 We can also use
+video steganography.
+03:16 So a video, such
+as this one can be
+03:19 used to hide a great
+deal of information
+03:21 within that particular file.
+03:24 A very popular form
+of obfuscation that we
+03:26 use every day is tokenization.
+03:29 This is where we take something
+that is sensitive data,
+03:32 and we replace it with a
+token of that sensitive data.
+03:35 For example, we can take a
+Social Security number, which
+03:38 is relatively
+sensitive information,
+03:40 change it into a completely
+different number.
+03:42 But behind the scenes, we're
+matching those two together.
+03:46 This means we can
+transfer the modified
+03:47 number across the network.
+03:49 And on the other side,
+it will make that switch
+03:51 to what the actual
+number might be.
+03:54 If someone did happen
+to capture information
+03:56 containing that
+token, they would not
+03:58 be able to use it for
+anything practical,
+04:00 because it is not an actual
+Social Security number.
+04:04 You may not realize it, but
+this is the same process
+04:06 that's occurring when you
+pay for items at the store
+04:08 with your mobile phone
+or your smartwatch.
+04:11 There is a temporary token that
+is created from your credit
+04:14 card number.
+04:15 And that token is what's
+sent across the network.
+04:18 This is a one-time
+use token, which
+04:20 means if somebody does capture
+that token during the transfer
+04:23 and then they try
+to use it again,
+04:25 that token will be denied
+because it can only
+04:27 be used once.
+04:29 This means that we can transfer
+this data across the network
+04:32 without needing to
+encrypt any of the data.
+04:35 Since we've replaced the
+sensitive credit card
+04:37 information with
+a one-use token,
+04:40 we can send this information
+across the network
+04:42 without needing to encrypt
+or hash any information.
+04:45 If anyone got their
+hands on this data,
+04:47 they wouldn't be able
+to do anything with it.
+04:49 And since it doesn't have
+any mathematical relationship
+04:52 back to your credit card
+number, it's completely safe
+04:54 to send across the network.
+04:56 Here's how this credit
+card tokenization process
+04:59 works behind the scenes.
+05:00 The first step is to
+register a credit card
+05:02 number on our mobile phone.
+05:04 When you perform that
+registration process,
+05:07 it reaches out to a remote
+token service server
+05:10 to register this credit card.
+05:11 At that time, this
+server is going
+05:13 to provide you with a
+series of tokens that will
+05:15 be stored on your local phone.
+05:17 Notice that the token is
+a very different number
+05:20 than the actual
+credit card number
+05:22 that we've registered
+on our phone.
+05:24 In most cases, we usually
+don't see this token at all.
+05:27 Although if you do
+look at a receipt,
+05:29 you may notice that the receipt
+is showing a credit card
+05:31 number that doesn't match the
+actual credit card number.
+05:35 Now that we've
+received these tokens,
+05:36 our phone is ready to
+be used during checkout.
+05:39 So we'll go to a store.
+05:40 And during the
+checkout process, we'll
+05:42 use near-field communication
+to transfer that token
+05:45 into the payment system.
+05:47 So instead of sending our
+actual credit card number,
+05:50 we are now paying
+with one of the tokens
+05:52 that we originally received
+from the token service server.
+05:55 The merchant then
+sends that token
+05:57 to the token service server.
+05:59 And it does a reverse
+lookup to determine
+06:01 what the actual credit
+card number happens to be.
+06:04 Now that this system knows
+the actual credit card number,
+06:07 it can check to validate that
+you have the proper funds
+06:10 or credit to be able to
+perform this transaction.
+06:12 It validates the token and
+approves the transaction
+06:15 for the merchant.
+06:16 Now that this token
+has been used,
+06:18 your phone is going to
+throw that token away.
+06:21 It can no longer be used
+for any future transactions.
+06:24 Your phone then
+readies the next token
+06:26 that's in your
+list or it requests
+06:27 a new token from the
+token service server.
+06:29 And that's the
+token that will be
+06:31 used for the next transaction.
+06:33 When you get the receipt
+for your payment,
+06:35 you may notice there's
+additional obfuscation that
+06:38 is used on the receipt itself.
+06:40 If you look at the credit
+card number on your receipt,
+06:42 you'll usually see a string
+of asterisks and usually,
+06:45 the last four digits
+of the credit card.
+06:48 This is called
+data masking, where
+06:50 we are hiding parts
+of the original number
+06:52 and only showing you a portion
+of that number on the receipt.
+06:56 This is obviously
+preventing someone
+06:58 from gaining access
+to your receipts
+07:00 and being able to use those
+credit card numbers to make
+07:03 their own payments.
+07:04 Obviously, the entire
+credit card number
+07:06 is known by your
+credit card company.
+07:08 But for the purposes
+of printing a receipt,
+07:11 only a portion of
+that number is shown.
+07:13 This type of data
+masking might also
+07:15 be used for a customer
+service representative.
+07:17 So if you call in to
+your credit card company,
+07:19 they may tell you, we're
+looking at the credit card
+07:22 with the last four
+digits of 2512.
+07:25 To protect the security
+of the entire number,
+07:27 it's not uncommon for
+companies to limit who
+07:30 has access to that information.
+07:32 And the person you're
+calling on the phone
+07:34 may only be able to see a
+portion of your credit card
+07:37 number.
+07:37 There are a number of different
+ways to mask a number.
+07:40 You don't have to use asterisks.
+07:41 We could simply
+rearrange the numbers
+07:44 or replace certain numbers
+with others that we could then
+07:46 reverse later on.

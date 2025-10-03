@@ -1,0 +1,449 @@
+00:02 When you first install
+an operating system,
+00:04 the default configuration
+is rarely secure.
+00:07 You may need to provide
+additional configurations
+00:09 to increase the security posture
+of that operating system.
+00:13 Knowing exactly which
+configuration settings
+00:15 to change could be challenging.
+00:17 Fortunately, many manufacturers
+will create hardening guides
+00:21 that are specific to that
+application or that operating
+00:24 system.
+00:24 And if you run across
+a device or system that
+00:27 doesn't have a
+hardening guide, you
+00:29 might try reaching out
+to the manufacturer
+00:31 or check some online
+message boards.
+00:33 And you may find that some
+third parties have created
+00:36 their own security
+hardening guides
+00:38 helping to keep
+those devices secure
+00:40 for the entire community.
+00:42 The mobile devices
+we use every day
+00:44 are very good examples of
+devices that must be hardened.
+00:48 Fortunately, the
+manufacturer of these devices
+00:51 often provide hardening
+guides and suggestions
+00:53 for keeping those
+devices secure.
+00:55 Manufacturers will release
+patches for bug fixes.
+00:58 But many of these also
+include security updates.
+01:01 When we install the
+patch, we're closing
+01:03 any vulnerabilities
+that might be
+01:05 used to attack those devices.
+01:07 Another common
+hardening technique
+01:08 is to segment the data that is
+stored on these mobile devices.
+01:12 If you're working for
+a company, there's
+01:14 usually a segment
+that is set aside
+01:16 just for company data and
+another segmentation that's
+01:19 set aside for your user data.
+01:21 This provides a
+logical separation
+01:23 between your personal
+information and information
+01:26 that might be proprietary
+to your company.
+01:28 And if an attacker
+does find a way
+01:30 to gain access to one
+of those segments,
+01:32 they would not
+necessarily have access
+01:35 to any other data
+on that device.
+01:37 If you're managing a large
+group of mobile devices,
+01:40 then you're probably using
+a Mobile Device Manager,
+01:42 or an MDM, to be able
+to monitor those devices
+01:45 and push out any
+security updates.
+01:49 Of course, it's not
+just our mobile devices
+01:51 that need hardening.
+01:52 We also have to Harden
+our workstations that
+01:54 are running Windows, macOS,
+Linux, and other operating
+01:56 systems.
+01:57 These platforms also
+have periodic updates.
+01:60 These are bug fixes,
+security patches,
+02:02 and they can apply to the
+operating system itself,
+02:05 applications running on
+the operating system,
+02:07 or the firmware of the device.
+02:09 Many of these companies will
+compile the security patches
+02:12 and then release all of them
+on one day of the month.
+02:15 This allows you, as the
+security administrator,
+02:17 to test all of those patches at
+one time before deploying them.
+02:20 This simplifies the process and
+makes it much more efficient
+02:23 to get these patches
+out to those devices.
+02:26 And of course, a good
+security best practice
+02:28 is to always remove any
+software that you're not
+02:30 using on that device.
+02:32 Every piece of software
+is a potential opening
+02:35 for a vulnerability.
+02:36 So removing that
+from the system gets
+02:38 rid of that particular
+security risk.
+02:41 Our network
+infrastructure is always
+02:43 working behind the scenes.
+02:44 And we have to consider
+security hardening
+02:46 for our switches, routers,
+firewalls, and other network
+02:49 infrastructure devices.
+02:51 These devices generally don't
+run an off-the-shelf operating
+02:54 system.
+02:55 So you probably won't find
+Windows, Linux, or macOS
+02:58 running inside of a switch.
+02:60 Instead, this embedded
+operating system
+03:02 has been created specifically to
+run this network infrastructure
+03:05 device.
+03:06 And you'll usually
+have limited access
+03:08 to the operating system that
+is inside of these devices.
+03:12 One common best practice
+for these devices
+03:14 is to always change the
+default credentials.
+03:16 It's usually best to configure
+some type of authentication,
+03:20 whether it's local
+on this device
+03:22 or whether it points back to a
+central authentication server.
+03:25 And if you're not
+sure if there are
+03:26 any patches for
+these devices, you
+03:28 should check with
+the manufacturer.
+03:29 They're the only ones who
+have patches available
+03:32 for these purpose-built
+appliances.
+03:34 And they aren't usually
+updated that frequently.
+03:36 Because these updates
+are relatively rare,
+03:39 a security release or
+patch from the manufacturer
+03:42 would be an important event.
+03:44 So you should
+check those patches
+03:45 to see if that's something
+that should be deployed
+03:47 in your infrastructure.
+03:49 Many organizations will have
+centralized cloud management
+03:52 workstations that
+are used to manage
+03:54 all of the cloud-based
+infrastructure.
+03:56 This device tends to
+have complete access
+03:59 to the cloud-based
+systems, so it's important
+04:01 that workstation is also secure.
+04:03 We can also use our cloud
+management workstation
+04:06 to ensure that we're
+using least privilege.
+04:09 This means that we are
+configuring applications
+04:11 and devices in the
+cloud to only have
+04:14 the minimum access required
+to perform their function.
+04:17 So you would evaluate all
+of the services running
+04:19 in your cloud, any network
+settings, application rights
+04:23 and permissions,
+and anything else
+04:25 that might allow that
+particular application
+04:27 to work in the cloud.
+04:29 It's also useful to
+have Endpoint Detection
+04:31 and Response, or EDR, installed
+on these cloud-based systems.
+04:35 That way we can monitor
+for any potential attacks
+04:37 and confirm that those
+devices are up to date
+04:40 with the latest
+anti-malware technologies.
+04:42 And of course, you should
+always have a backup.
+04:44 Even cloud-based devices
+are prone to outages.
+04:47 So you want to be sure that
+you're constantly backing up
+04:50 all of these systems.
+04:51 And backing up to a
+separate cloud provider
+04:53 would also be a
+good best practice.
+04:56 We also need to
+make sure that we're
+04:57 hardening all of the servers
+that we have in place.
+05:00 These are usually
+running Windows, Linux,
+05:02 or a similar operating system.
+05:04 These may have individual
+updates for the operating
+05:07 system, or there may
+be groups of updates
+05:09 referred to as service packs.
+05:11 Any time there's a security
+patch for an operating system,
+05:14 we want to be sure we're
+addressing and installing
+05:17 that particular patch
+to keep that OS secure.
+05:20 These devices also have
+an authentication process,
+05:23 so we want to be sure that we're
+using a minimum password length
+05:26 and that our passwords
+are properly complex.
+05:28 We also want to
+set least privilege
+05:30 for all of the accounts
+on these servers
+05:32 and disable any accounts
+that may not be used.
+05:35 In some cases, these
+servers may only
+05:38 be communicating with a
+set number of devices.
+05:41 In that case, we may
+want to set policies
+05:43 within the server itself
+or on our firewalls that
+05:46 would limit what devices may be
+able to access these servers.
+05:50 And of course, these servers
+should have EDR, antivirus,
+05:53 anti-malware, or some
+other client-based security
+05:57 technology.
+05:58 If your organization uses
+large, industrial equipment,
+06:01 then you're probably
+familiar with SCADA.
+06:03 This is the Supervisory Control
+and Data Acquisition system.
+06:07 This might also be referred
+to as the Industrial Control
+06:10 System, or ICS.
+06:12 This is a combination of network
+connectivity and platforms
+06:15 that manage, monitor,
+and control all
+06:18 of these industrial devices.
+06:20 So if your organization
+manages power generation,
+06:23 you have manufacturing
+equipment, or anything else
+06:25 that is large-scale
+industrial systems,
+06:28 you're probably
+using SCADA and ICS.
+06:31 These usually take advantage
+of a distributed control system
+06:34 to provide real-time information
+on how the system is performing
+06:38 and monitoring the ongoing
+process of that device.
+06:41 If you ever need to make
+changes or control the device,
+06:44 you can also do that from this
+centralized control system.
+06:47 These devices tend to be very
+well secured to the point
+06:50 that, in many cases,
+these SCADA systems are
+06:53 on their own,
+isolated network that
+06:55 is separated from the rest of
+the organization by an air-gap.
+06:59 There's often very limited
+access to these systems
+07:02 and certainly no access
+from the internet.
+07:05 Embedded systems provide
+another challenge for device
+07:08 hardening because they
+have their own operating
+07:10 system running inside a
+purpose-built appliance.
+07:13 We often see these
+embedded systems
+07:15 in things like smartwatches,
+televisions, and purpose-built
+07:18 appliances.
+07:19 Because of this limited access
+to the operating system,
+07:22 these devices can sometimes
+be challenging to upgrade.
+07:25 And in the case of a
+purpose-built appliance,
+07:27 it may be very unusual to
+receive a security patch.
+07:30 This means, if you do receive
+a notification for a security
+07:34 patch for an
+embedded device, you
+07:36 should look into installing
+that as soon as possible.
+07:39 Because of this limited
+security that we often
+07:41 see with embedded
+systems, we want
+07:43 to be sure that we always
+keep those devices up to date
+07:45 with the latest
+security patches.
+07:47 And you might even
+want to consider
+07:49 taking these embedded devices
+and specialized systems
+07:52 and putting them on their
+own segmented network.
+07:55 It might be useful
+not only to have them
+07:57 on their separate network but
+provide additional security
+07:59 by using a firewall in
+front of that network.
+08:03 Some specialized equipment may
+include a Real-Time Operating
+08:06 System or an RTOS.
+08:08 Real-time operating systems
+tend to be deterministic,
+08:11 which means that there is a
+certain expectation of time
+08:14 frames for every process
+to occur on those systems.
+08:18 With a real-time
+operating system,
+08:20 individual processes have
+a certain expectation
+08:23 of running in that OS in
+a particular time frame.
+08:26 This is especially important
+for industrial equipment,
+08:29 military equipment,
+or automobiles
+08:32 where you need to make
+a lot of decisions
+08:34 in a very short period of time.
+08:36 These should
+obviously be isolated
+08:38 from the rest of the network
+so that no other device can
+08:41 affect the running of the RTOS.
+08:43 You should also consider
+running with the minimum amount
+08:46 of services.
+08:47 That way you would have only
+those services necessary
+08:50 running on those
+particular systems.
+08:52 And if those devices need to
+communicate out to the network,
+08:55 you may want to consider
+a separate firewall
+08:57 or a host-based
+security technology.
+09:01 And if you're managing
+devices that are communicating
+09:03 across the network to control
+lighting, heating and cooling,
+09:06 or some other type
+of automation,
+09:08 then you're dealing
+with security
+09:10 around Internet
+of Things, or IoT.
+09:13 It's very convenient to be
+able to control and monitor
+09:16 these systems
+across the network.
+09:17 But unfortunately,
+the manufacturers
+09:19 of heating and cooling
+systems or lighting systems
+09:22 are not necessarily
+security experts.
+09:25 So it might make sense to
+add a little extra security
+09:28 when it comes to IoT.
+09:30 For that reason
+alone, you'd probably
+09:32 want to put security patches
+at a higher priority when
+09:35 it comes to IoT devices.
+09:36 If there's a patch released for
+a cooling system or a lighting
+09:40 system, you want to be
+sure to deploy those
+09:42 as soon as possible.
+09:44 And if you want to limit the
+scope of any potential exploit,
+09:47 you may want to
+segment those IoT
+09:49 devices onto their own network.
+09:51 If an attacker was
+able to gain access
+09:53 to one of those
+IoT devices, they
+09:55 would only be limited
+to the other IoT devices
+09:58 on that segmented network.

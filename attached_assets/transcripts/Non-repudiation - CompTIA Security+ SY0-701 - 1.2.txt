@@ -1,0 +1,310 @@
+00:02 One of the important
+foundations of cryptography
+00:05 is ensuring that when someone
+sends data to a third party,
+00:08 that that third party is able to
+verify that information really
+00:13 came from the sender.
+00:15 This is something that we
+think of all the time as part
+00:17 of a contract.
+00:18 We sign a contract
+at the bottom.
+00:21 It's our name.
+00:22 It's our signature.
+00:23 And if somebody was to look
+at this contract later,
+00:26 they could see our signature
+and could reasonably
+00:28 say that the contract
+was signed by us.
+00:31 Just like our
+signed contract, we
+00:33 have a similar set of
+features in cryptography.
+00:36 And today, we'll look at how
+this nonrepudiation works,
+00:39 using proof of integrity
+and using proof of origin
+00:43 with high assurance
+of authenticity.
+00:47 Proof of integrity means that
+any data that we've received we
+00:50 can verify that it's
+exactly the same data that
+00:53 was originally sent.
+00:54 This means that our data
+is accurate, consistent.
+00:58 And we know that nothing inside
+of the data we've received
+01:01 has been changed.
+01:02 In cryptography, we
+can accomplish this
+01:04 by using a hash.
+01:06 A hash is a short
+string of text that we
+01:08 can create based on data that is
+contained within the plaintext.
+01:13 This is sometimes referred to
+as a message digest or something
+01:16 like a fingerprint.
+01:18 This means that if anything
+changes with that data,
+01:21 we'll have a
+different fingerprint
+01:23 or a different hash.
+01:24 This is the same as
+an actual fingerprint.
+01:27 If the person changes, you'll
+see that the fingerprint
+01:30 is very different.
+01:31 Although a hash is
+very good at verifying
+01:34 the integrity of the data, it
+doesn't associate that data
+01:38 with a particular individual.
+01:40 We can verify that the
+data that we've received
+01:43 is exactly the same as
+the data that was sent.
+01:46 But we can't verify
+who sent the data.
+01:49 However, there are
+ways to provide
+01:51 that additional integrity.
+01:52 We'll talk about those
+in just a moment.
+01:55 Let's see how this hashing works
+by using a practical example.
+01:58 There is an organization
+called Project Gutenberg
+02:01 on the internet, and they
+have published the Gutenberg
+02:04 Encyclopedia.
+02:05 I downloaded volume one
+of that encyclopedia,
+02:08 and it's 8.1 megabytes of data.
+02:11 And then I ran an application
+that took all of that data
+02:15 and created a hash
+or a fingerprint
+02:18 of that particular
+encyclopedia volume one.
+02:20 And here is the exact hash that
+I've created from that volume.
+02:25 Now, if I was to change one
+character inside of that file,
+02:29 anywhere, although
+the size of the file
+02:32 is exactly the same
+after making the change,
+02:35 somewhere in that
+haystack of data,
+02:38 there is some type
+of difference.
+02:40 But it would be very
+difficult for a human
+02:42 to read through all of that
+data, 8.1 megabytes of text,
+02:47 and somehow determine where
+that individual change might be.
+02:51 But if you perform a
+hash of the changed data,
+02:55 you'll see that the
+hash value that I create
+02:57 is very different than the
+hash value that was original.
+03:01 So if I have downloaded this
+file, perform my own hash,
+03:05 and compare it to
+the original, I
+03:07 can see that
+something has indeed
+03:09 changed with this particular
+volume one of the Gutenberg
+03:13 Encyclopedia.
+03:14 At this point, we might
+want to download again
+03:17 to see if we happen to get a
+corrupted or modified version.
+03:20 Or perhaps we perform a diff or
+a comparison between those two
+03:24 files to see exactly
+where the change might
+03:27 be between the original
+version of the volume
+03:30 one and the version
+that we received.
+03:34 By using these hashes,
+we're able to provide
+03:36 proof of integrity.
+03:38 We know if anything was changed
+when the information was
+03:40 sent from the original sender.
+03:42 But we can also add to
+this an additional level
+03:46 of integrity called
+proof of origin,
+03:49 where we can verify the person
+that sent the data to us.
+03:53 Sometimes you'll
+see this referred
+03:54 to as an authentication
+when we are looking
+03:57 at the source of the message.
+03:59 By using a digital signature,
+we provide nonrepudiation.
+04:03 So not only do we
+know the person
+04:05 that has sent that data
+to us, but anyone else
+04:08 could examine this
+transaction and verify
+04:11 that the information
+we received really
+04:13 did come from the sending party.
+04:15 Just as someone can use a pen
+and paper to sign a contract
+04:19 and send it to you,
+in cryptography
+04:22 we use a digital signature.
+04:24 This digital signature
+uses a private key
+04:27 that is only known to the
+person who's sending the data.
+04:30 No one else has a copy
+of this private key.
+04:33 To verify that
+private key was used,
+04:36 we use the public key associated
+with that private key.
+04:40 And that way, we can assure
+that the information we received
+04:43 is not only the same
+as what was sent,
+04:46 but we know that it had to
+be sent by the person who
+04:49 provided the digital signature.
+04:51 In practical terms, adding a
+digital signature to a document
+04:55 is usually created by
+clicking a box that
+04:57 says add a digital signature.
+04:59 And a lot of cryptography
+happens behind the scenes.
+05:02 Let's lift the hood a little bit
+and see what that process might
+05:06 be that's taking place when
+you check that box to add
+05:10 a digital signature.
+05:11 We'll start with a
+conversation that's occurring
+05:13 between Alice and Bob.
+05:15 Alice is sending a message to
+Bob that says, "You're hired,
+05:18 Bob."
+05:18 And the first thing
+that Alice will do
+05:21 is provide a digital
+signature before she sends it.
+05:24 The first thing
+that happens when
+05:25 she clicks that checkbox
+for the digital signature
+05:28 is that a hashing
+algorithm creates
+05:30 a hash of that plaintext.
+05:32 In this case, the plaintext
+is "You're hired, Bob."
+05:35 Once that hash is
+created, we now
+05:38 need to have some way to verify
+that it really came from Alice.
+05:41 And since Alice is the only
+one with her private key,
+05:45 we're going to encrypt that
+hash with Alice's private key,
+05:50 take that encrypted hash, send
+it along with the plaintext,
+05:54 so that Bob is going to
+receive a message that says,
+05:57 "You're hired, Bob."
+05:59 And then, attached
+to that message,
+06:00 is a digital signature.
+06:03 In most cases, Alice is going
+to send that message over
+06:06 to Bob using email or some other
+type of electronic delivery.
+06:10 Bob is going to receive
+exactly that message
+06:12 that was sent that
+says "You're hired,
+06:14 Bob" with the digital
+signature included with it.
+06:17 Bob is going to use
+Alice's public key, which
+06:20 is a key available
+to anybody, and he's
+06:23 going to examine the
+digital signature
+06:25 and decrypt it using
+that public key.
+06:28 Once that decryption
+takes place,
+06:31 we have the original
+hash that was created
+06:33 of that plaintext message.
+06:35 And at this point,
+Bob wants to see
+06:37 if the hash that was in
+that digital signature
+06:40 matches the hash of
+what he received.
+06:43 So he's going to perform
+the same hashing function
+06:46 that Alice originally performed.
+06:48 Bob is going to take the
+original plaintext, run it
+06:50 through the same
+hashing algorithm
+06:53 to come up with a hash
+of what he received.
+06:55 Bob can now do a
+comparison to see
+06:58 if the hash that was included
+with the digital signature
+07:01 is the same as the
+hash that he manually
+07:03 created from the plaintext.
+07:05 And if that matches,
+we not only know
+07:07 that the information
+we received is
+07:10 exactly the same as the
+information that was sent,
+07:12 but we know that it had
+to be sent from Alice.
+07:15 As I mentioned earlier,
+this entire process
+07:18 of creating a digital
+signature and verifying
+07:21 the digital signature
+is something
+07:23 that's usually created
+through clicking
+07:24 a button on your screen,
+or it's something
+07:26 that happens automatically.
+07:28 You normally never see
+this process occur.
+07:31 But having an understanding of
+the digital signature process
+07:34 and the verification of the
+digital signature process
+07:37 can help you better understand
+the integrity that we're
+07:40 looking for and the
+proof of origin that's
+07:42 so important when working
+with transactions like this.

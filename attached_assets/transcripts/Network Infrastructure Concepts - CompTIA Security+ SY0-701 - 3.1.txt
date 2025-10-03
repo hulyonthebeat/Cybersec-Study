@@ -1,0 +1,287 @@
+00:02 One concern in
+networking is that it
+00:04 might be possible
+for an attacker
+00:06 to move from one
+device to another
+00:08 using some type of connection
+that previously exists.
+00:12 But what if you're able to
+isolate the devices physically?
+00:15 You might, for instance,
+have switch A and switch B.
+00:18 And in this scenario,
+we've created an air gap
+00:21 between both of those devices.
+00:23 If an attacker does find a
+way to get access to switch A,
+00:27 they would have no way to
+gain access also to switch B.
+00:32 If there is a requirement
+for devices on switch A
+00:35 to talk to devices on
+switch B, then there
+00:38 would obviously need to be
+some type of connectivity.
+00:41 This might be a
+direct connection,
+00:42 or you might be passing the
+data through another switch
+00:45 or a router.
+00:46 This air gap can be
+configured for a number
+00:49 of different scenarios.
+00:50 For example, you might have
+all web servers in one rack
+00:53 and all database
+servers in another rack.
+00:56 And if you have an
+air gap in place,
+00:58 this physical isolation
+prevents either of those
+01:01 from communicating
+with the other.
+01:02 You might also see this in a
+managed service provider, where
+01:06 there are many customers being
+managed by that single company.
+01:09 And for highly
+secure environments,
+01:11 the managed service
+provider might
+01:13 use this physical
+isolation to put
+01:15 one customer on one switch
+and another customer
+01:18 on a completely separate,
+physically isolated switch.
+01:22 Here's what this
+might look like.
+01:24 We have customer A on
+one switch and customer B
+01:27 on the other switch.
+01:28 Devices plugged into customer
+A switch can communicate
+01:32 between each other, and
+devices plugged into customer
+01:35 B switch can also
+communicate to each other.
+01:37 But notice there's no
+connectivity between customer A
+01:41 and customer B. Of course,
+with physical isolation,
+01:45 we also need two separate
+physical switches.
+01:47 And if you have a
+hundred customers,
+01:49 you would need a
+hundred switches.
+01:52 Obviously, this is not
+going to scale very well.
+01:54 But there are technologies
+built into your switches
+01:57 that allow for
+segmentation but still
+01:59 have everyone connected to
+the same physical switch.
+02:02 This is using VLANs, or
+Virtual Local Area Networks.
+02:07 This allows you to
+configure certain interfaces
+02:09 on your switch as belonging to
+one VLAN and other interfaces
+02:13 on the switch as belonging
+to the other VLAN.
+02:16 VLANs cannot communicate
+to each other directly.
+02:19 So this has the same
+effect as having
+02:22 two separate physical switches.
+02:24 This would obviously
+simplify the network design,
+02:27 and you would need
+fewer switches
+02:28 to accomplish the same
+amount of segmentation.
+02:32 When we think about
+switching and routing,
+02:34 we often consider the physical
+aspects of those devices.
+02:37 There's interfaces
+we would connect to,
+02:40 there's a power connection,
+and we would send information
+02:43 through those devices to be
+able to forward traffic from one
+02:46 device to another.
+02:47 But inside those devices,
+there are different operations
+02:50 that are occurring
+all at the same time.
+02:53 We refer to these as
+planes of operation.
+02:55 And from the perspective of SDN,
+or Software Defined Networking,
+02:60 there are three separate
+planes that we'll focus on.
+03:03 One is the data plane.
+03:04 The other is the control plane.
+03:06 And then there is
+the management plane.
+03:08 This allows us to break
+these devices apart
+03:11 into their individual functions.
+03:13 And when you do that, you can
+begin coding that as software.
+03:16 This is a way to take
+the physical world,
+03:19 turn it into software
+that can then be
+03:21 used in our cloud-based world.
+03:24 The infrastructure
+layer, or the data plane,
+03:27 is the part of the device
+doing the hard work.
+03:29 Whenever we think about
+switching and routing,
+03:32 we're talking about the
+process of forwarding traffic
+03:34 from one device to another.
+03:36 And that forwarding
+process is what's
+03:38 happening in the data plane.
+03:40 This is also where network
+address translation occurs,
+03:43 any type of encryption,
+trunking, or anything else
+03:46 relating to the networking
+part of forwarding data.
+03:49 All of this data that's being
+transferred from one device
+03:52 to another is being managed
+by the control plane.
+03:55 For example, if
+you're using a router
+03:57 to forward traffic
+between IP subnets,
+03:59 there needs to be
+some type of routing
+04:01 table inside of the
+router so that we know
+04:04 where this traffic should go.
+04:05 And in that scenario,
+the control plane
+04:08 is responsible for
+managing the routing tables
+04:10 and then taking action on
+where this data should go.
+04:14 This also includes any type
+of dynamic routing updates,
+04:17 network address tables,
+or anything else that
+04:19 can tell the data plane how
+to get data from point A
+04:22 to point B. And of
+course, at some point,
+04:25 you'll need to make
+configuration changes
+04:27 to this device.
+04:28 When you're connecting to a
+switch at the command line
+04:30 through SSH and you're
+making configuration changes,
+04:33 all of those changes
+are occurring
+04:35 in the management plane.
+04:37 Those changes would
+then dictate how
+04:39 the control plane manages its
+session tables and routing
+04:42 tables.
+04:43 And ultimately, that
+determines how the data plane
+04:45 is going to forward traffic.
+04:48 If we look at a
+physical switch, we
+04:50 can almost pull apart where the
+different planes of operation
+04:53 exist.
+04:54 For example, on the
+front of the switch,
+04:56 we have a number of
+interfaces that we're
+04:58 connecting our devices to.
+04:59 This would be the data
+plane because this
+05:02 is what's sending information
+from one device to another.
+05:05 The control plane handles
+the lookup tables and address
+05:08 translations that are necessary
+for the data plane to operate.
+05:11 And obviously, we'll
+need to connect
+05:13 to this device over a console
+or management interface.
+05:16 And that all occurs at
+the management plane.
+05:19 Now, we can take these
+three planes of operation
+05:22 and turn them into more
+of a block diagram.
+05:25 Here's exactly the same
+switch, but now we're
+05:27 only dealing with the
+data plane, control plane,
+05:30 and management plane in
+more of a block diagram.
+05:34 We know that our network
+traffic flows on the data
+05:37 plane of this device.
+05:38 We have a control of
+that traffic occurring
+05:41 in the control plane, so things
+like dynamic routing protocols
+05:44 and static routes.
+05:45 And the configuration
+of this device
+05:47 occurs at the management plane
+using SSH, SNMP, or application
+05:52 programming interfaces.
+05:55 This has allowed us to
+create software versions
+05:58 of these physical devices
+that we traditionally
+06:01 have used so that we can now
+use these devices in the cloud.
+06:04 Here is a common
+cloud-based configuration.
+06:07 We have an internet
+connection that's
+06:09 connecting to a load balancer.
+06:10 And that load balancer is
+connecting to a web server
+06:13 A, web server B,
+and the database
+06:15 server for this application.
+06:17 With cloud
+technologies using SDN,
+06:19 we can now immediately build
+out infrastructure devices
+06:23 we might need.
+06:24 For example, in
+this scenario, we
+06:26 might want to add
+some firewalls.
+06:27 So we can add a firewall that
+would separate the internet
+06:30 from the load balancer.
+06:32 We might want another firewall
+to separate and control
+06:35 traffic between the web servers
+and the database server.
+06:39 We're able to click a button
+and dynamically create
+06:42 this technology in the
+cloud thanks to our software
+06:45 defined networking.

@@ -1,0 +1,119 @@
+00:02 The applications and
+operating systems
+00:04 that you're using
+right now most likely
+00:06 have security vulnerabilities
+inside of them.
+00:09 The problem is that
+we've not identified what
+00:12 those vulnerabilities are yet.
+00:14 But eventually, someone will
+discover this vulnerability,
+00:17 and we'll need to
+provide patches
+00:19 to be able to close
+those security
+00:21 holes in your operating
+systems or applications.
+00:24 People all over the
+world are working
+00:26 to identify
+vulnerabilities every day.
+00:29 These may be researchers, who
+can share these vulnerabilities
+00:32 with developers.
+00:33 But this can also be
+found by attackers.
+00:36 They would like
+to be able to find
+00:37 these vulnerabilities first.
+00:39 That would allow them to take
+advantage of the vulnerability
+00:42 without having any patches
+available to stop them.
+00:45 So the attackers are
+working constantly
+00:47 to identify and document these
+vulnerabilities so that they
+00:51 can create attack code that goes
+after that very vulnerability.
+00:55 The attackers, of
+course, are not
+00:57 going to share this
+information with the vendor
+00:59 of the software.
+00:60 And the vendor of
+the software has
+01:01 no idea that this
+vulnerability even exists.
+01:04 This also means there's no
+patch for this vulnerability
+01:07 because, from the
+vendor's perspective,
+01:09 the vulnerability has
+not yet been discovered.
+01:12 If the attackers then begin
+exploiting this vulnerability
+01:16 and there's no patch available
+to mitigate this issue,
+01:19 we refer to that as
+a zero-day attack.
+01:22 If the security
+community suddenly
+01:24 realizes there's a
+new type of attack
+01:26 that no one's seen before,
+there will suddenly
+01:29 be a flurry of work to create
+a patch to mitigate that issue.
+01:32 This means until a
+patch is created,
+01:34 the attacker can continue
+to take advantage
+01:37 of this vulnerability.
+01:38 It's very difficult to protect
+a system if you have no idea
+01:42 that the problem even exists.
+01:44 If you'd like to keep track
+of any zero-day attacks that
+01:47 may arrive or you'd like to
+know about vulnerabilities
+01:50 in general, you can visit
+the Common Vulnerabilities
+01:53 and Exposures website,
+or CVE, at CVE.mitre.org.
+01:59 Here's an example
+of zero-day attacks
+02:01 that you might find by
+visiting the CVE website.
+02:04 For example, in April of
+2023, the Chrome browser
+02:08 announced a zero-day attack
+that involved memory corruption
+02:11 and a sandbox escape.
+02:12 In May of 2023, Microsoft
+introduced a zero-day patch.
+02:16 In this attack,
+self-signed code was
+02:18 able to run during the UEFI
+boot process, which should not
+02:22 be possible if you're
+using secure boot.
+02:24 And also in May of 2023,
+Apple's iOS and iPadOS
+02:28 had zero-day attacks.
+02:29 There were three separate
+patches made available.
+02:32 One was a sandbox escape.
+02:34 The other was a disclosure
+of sensitive information.
+02:37 And the other was an
+arbitrary code execution.
+02:40 Many of these exploits were
+being used in the wild.
+02:43 So it was important for
+Apple, Microsoft, and Google
+02:46 to create patches that can
+close these vulnerabilities
+02:49 and prevent these zero-day
+attacks from occurring.

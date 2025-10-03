@@ -1,0 +1,296 @@
+00:02 Mitigation is the
+process of reducing
+00:04 the impact of a security event
+or a potential security event,
+00:09 and in this video we'll look
+at some of these mitigation
+00:11 techniques.
+00:13 One great way to stop
+an attack is well
+00:15 before the attack even happens.
+00:17 And the best way to do this
+is by patching any known
+00:20 vulnerabilities.
+00:21 This will not only keep
+your system more secure,
+00:23 but occasionally it will also
+keep your system more stable.
+00:26 Organizations like
+Microsoft create a series
+00:29 of patches every month
+that you can then push out
+00:31 to keep all of your
+systems up-to-date
+00:33 with the latest
+security patches.
+00:35 You might also get
+security patches
+00:37 from application developers
+or device manufacturers
+00:40 to make sure that those
+devices are also secured.
+00:43 And you may find that your
+operating systems at home
+00:45 patch themselves automatically.
+00:47 It's built into the
+operating system
+00:49 to constantly check to see
+if new patches are available.
+00:52 And if they are, it will
+download them and install them
+00:54 without any type of
+user intervention.
+00:56 In a large organization,
+however, this
+00:58 might not be an
+automated process.
+01:01 Instead, the information
+technology department
+01:04 may test the patches
+first, and only
+01:06 once they know that
+they're working properly
+01:08 do they push them out to
+everybody else's system.
+01:11 And although some
+of these patches
+01:13 arrive on regular
+intervals, there
+01:15 may be times when an
+emergency patch is pushed out,
+01:18 especially if it's a
+significant vulnerability
+01:21 and the attackers are
+actively taking advantage
+01:23 of this unpatched opening.
+01:26 Another way to mitigate
+these security events
+01:28 is to limit how much
+data an attacker
+01:30 could get their hands on.
+01:32 Many file systems include
+encryption as part
+01:34 of the file system itself.
+01:36 It's integrated into
+the operating system.
+01:38 So you can select the
+file or the folder
+01:41 and have the operating
+system only encrypt
+01:43 that specific piece of data.
+01:45 In Windows, you might see
+this file-level encryption
+01:48 referred to as EFS.
+01:49 That refers to the
+encrypting file
+01:51 system that is integrated into
+the Windows operating system.
+01:55 If there are devices that
+are leaving your building
+01:57 and you're concerned that
+someone might have access
+01:60 to the storage drives
+on those systems,
+02:02 you might want to enable
+full disk encryption, or FDE.
+02:06 This will encrypt everything
+on that storage volume,
+02:09 including the operating
+system and the user files.
+02:12 In Windows, you can enable
+this with BitLocker.
+02:15 Mac OS uses
+FileVault. And there's
+02:17 other technologies available
+for almost any operating system.
+02:20 Some applications don't assume
+that file system or full disk
+02:24 encryption is even in place
+and will encrypt data itself
+02:28 inside of the application.
+02:30 This ensures that
+regardless of the type
+02:33 of encryption being used,
+the application data
+02:35 will always be protected.
+02:38 In order to identify
+these security events,
+02:40 it's important to have
+constant monitoring
+02:43 and be able to log all
+of the information that's
+02:45 occurring on your network.
+02:47 Monitoring can be done
+using technologies built
+02:50 into switches, routers,
+and other devices,
+02:52 or you might have a
+separate sensor that
+02:55 sits external to those devices.
+02:57 Many security
+devices will include
+02:59 this type of
+monitoring, so if you're
+03:01 running a firewall or
+intrusion prevention
+03:03 system or an operating
+system where authentication
+03:06 is occurring, all of
+this log information
+03:08 is stored automatically
+in the operating system.
+03:11 Many times, these
+logs are spread
+03:13 across many different
+systems, so it
+03:15 can be useful to have all of
+those log files consolidated
+03:19 back to one central source.
+03:21 Very often we use a SIEM, or
+security information and event
+03:25 manager, to consolidate
+all of those logs
+03:28 and provide a central
+source for creating reports
+03:31 and monitoring data.
+03:33 If you look around at the
+rights and permissions assigned
+03:35 to users in your
+company, you may
+03:38 find that there are
+very few of them
+03:40 with administrative access.
+03:41 That's because most
+organizations use the best
+03:44 practice of least privilege.
+03:46 This means that the rights and
+permissions assigned to a user
+03:49 are limited to the specific
+job role for that individual.
+03:53 They don't need additional
+rights and permissions
+03:56 if their job doesn't require
+them to have those permissions.
+03:59 The best case scenario
+would be that no user
+04:02 runs with administrative
+permissions.
+04:04 If you need
+additional rights, you
+04:06 can elevate permissions
+temporarily and then bring
+04:08 those rights back down to normal
+permissions when you're done.
+04:12 If malicious
+software or an attack
+04:14 occurred on that
+particular user's account,
+04:16 the access would be limited to
+only what that user can see.
+04:20 This can limit the scope of
+an attack or a data breach,
+04:24 and it could be a significant
+difference between an attacker
+04:27 gaining access to a
+little bit of data
+04:29 and all of the company's data.
+04:32 Another good idea is to
+enforce the configuration
+04:34 of the systems that are
+connecting to your network.
+04:37 We would commonly do this
+during a login process
+04:40 and perform a
+posture assessment.
+04:42 This checks your system to see
+if you're running the latest
+04:45 version of the operating system,
+if you've installed the latest
+04:48 patches, if your
+antivirus is up to date,
+04:50 and it checks for other
+security features as well.
+04:53 This might check to see if
+you're running the latest
+04:55 version of an operating
+system, including
+04:57 all of the most recent patches.
+04:59 This might also
+check for the EDR,
+05:01 or endpoint detection
+and response version
+05:04 and make sure you're up to date
+with the latest signatures.
+05:06 This might check to see if
+your local firewall and EDR are
+05:10 configured and
+turned on properly.
+05:12 And it might even
+check for a certificate
+05:14 to see if your system
+that's connecting
+05:16 is really one that is
+trusted by the organization.
+05:19 If any of those settings
+are not up-to-date
+05:21 with the configuration
+that's expected,
+05:23 your system may be
+quarantined or set
+05:26 into a private
+VLAN where you can
+05:28 make changes to bring it
+up-to-date with the latest
+05:31 configurations.
+05:32 Once those changes are made,
+you can try logging in again,
+05:35 have the posture
+assessment complete.
+05:37 And if everything
+is working properly,
+05:39 you would now have
+access to the network.
+05:41 When we are past
+the usable lifetime
+05:44 of a piece of equipment, we
+often put it in the corner
+05:47 or forget about using it at all.
+05:49 But there may be sensitive
+information on that device
+05:52 that we need to remove before
+completing the decommissioning
+05:55 process.
+05:56 This is often associated
+with a storage drive.
+05:58 So if you have an SSD, a
+hard drive, a USB drive,
+06:02 or any other storage
+device, you may
+06:05 want to remove that or
+delete all information
+06:07 from that storage drive before
+decommissioning this equipment.
+06:11 If this decommissioned
+device has an SSD
+06:13 and you want to use that
+SSD for another system
+06:16 within your own
+organization, you
+06:18 can simply move that from
+one system to another.
+06:21 You may need to format
+that drive before moving it
+06:23 into another system,
+but at least you
+06:25 can recycle some of
+those storage drives.
+06:27 If that storage drive
+is no longer needed
+06:29 and you feel there might be
+sensitive information still
+06:32 on that drive, it
+might be a better idea
+06:35 to simply destroy the drive
+itself, which would certainly
+06:38 prevent anyone from gaining
+access to that data.

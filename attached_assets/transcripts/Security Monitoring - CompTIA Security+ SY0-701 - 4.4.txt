@@ -1,0 +1,466 @@
+00:02 Attackers are constantly
+trying to gain access
+00:04 to our systems and services.
+00:07 So for that reason, we
+also have to constantly
+00:10 be monitoring our networks.
+00:11 And there is a lot of
+information to monitor.
+00:14 We want to monitor
+authentications and logins
+00:16 to our network.
+00:17 We want to understand what
+services people might be using,
+00:20 what type of remote
+access we're providing,
+00:23 and we need to verify that all
+of that activity is legitimate.
+00:26 If we monitor in real
+time, we can also
+00:29 react to specific
+security events.
+00:31 We can view account access.
+00:33 We could look at the
+firewall rule base.
+00:35 And we can provide
+additional scanning
+00:37 to see what type of
+activities may be going on.
+00:40 It's very common to roll
+up all of this information
+00:43 into a series of
+dashboards so that we
+00:44 can see at a glance what
+the current status is
+00:47 of our current security posture.
+00:50 Some obvious
+monitoring points would
+00:51 be our computing resources,
+things like systems,
+00:54 where you have authentications,
+people logging in.
+00:57 And you want to see where
+they may be logging in from.
+00:60 If you start to see a
+lot of authentications
+01:02 from another country,
+and you don't
+01:04 have any employees
+in that country,
+01:06 that could be a
+cause for concern.
+01:08 And you would certainly be able
+to see that in your monitoring.
+01:11 You could also
+monitor the services
+01:13 that are running
+on these devices,
+01:15 including the type of activity
+and how much activity.
+01:18 You can see if any backups have
+been completed on that device
+01:21 and what versions of
+software may be installed,
+01:24 which could help you
+determine if a device needs
+01:26 to be patched.
+01:27 We also want to monitor
+our applications,
+01:30 checking for
+availability and making
+01:32 sure these systems
+remain running should be
+01:34 a major part of our monitoring.
+01:36 It's also interesting how
+many security breaches
+01:39 have been identified
+by monitoring
+01:40 the amount of traffic
+that has been transferred.
+01:43 If you start to see a lot
+of traffic suddenly being
+01:45 transferred that is
+well above the norm,
+01:47 that could indicate
+that an attacker is
+01:50 attempting to exfiltrate data.
+01:52 And you also want to keep
+the lines of communication
+01:54 open between the software
+developers or manufacturers
+01:57 of these applications so
+that you can be informed
+02:00 if any security
+issues are discovered.
+02:03 And it might be good to
+monitor the ongoing activity
+02:05 with your infrastructure.
+02:07 For example, you might
+have remote access systems
+02:09 where people are connecting
+in using the VPN.
+02:12 You might want to know how
+many of those connecting
+02:14 are employees, how
+many are vendors,
+02:16 and how many are guests.
+02:18 Firewalls and intrusion
+prevention systems
+02:20 can also be a very good
+source of information.
+02:23 If you suddenly see a
+large spike of attacks,
+02:26 that could give you a warning
+that someone is trying
+02:28 to gain access to your systems.
+02:30 But monitoring all of
+these very diverse systems
+02:33 can be challenging.
+02:34 You have different
+types of systems
+02:36 that keep logs in
+different formats,
+02:38 and they're obviously
+monitoring and looking
+02:40 for different types
+of information.
+02:42 Fortunately, there is
+a way to consolidate
+02:45 all of this information
+back to one single source,
+02:48 and that source would be a SIEM.
+02:50 That is a Security
+Information and Event Manager.
+02:53 This allows you to
+consolidate log files
+02:55 from many different devices.
+02:57 So you could grab files from
+firewalls, switches, servers,
+03:01 routers, and anything else
+in your infrastructure
+03:03 and bring all of
+that log information
+03:05 back to this central
+database in the SIEM.
+03:08 Because all of these logs are
+now consolidated and in one
+03:11 central place, it
+makes it very easy
+03:14 to start creating reports from
+this one reporting engine.
+03:17 And because all of these logs
+are contained in the database,
+03:20 you can begin comparing
+and correlating
+03:23 data across what used to be
+very diverse types of data
+03:26 that are now stored in
+one central database.
+03:29 So you might be able to
+look at a report that
+03:31 shows authentication
+to the VPN concentrator
+03:34 and then shows what
+type of information
+03:36 was accessed once the user
+was brought on to the network.
+03:39 You could also create a
+report showing what type
+03:42 of access users have to an
+application and show what
+03:45 process they use
+to get that access.
+03:47 And this might also
+be a good place
+03:49 to measure how much data has
+been transferred so that you
+03:52 can get a view of what
+the normal amount of data
+03:55 might be on your network and
+get an alert if you happen
+03:58 to exceed those numbers.
+04:00 Information technology
+professionals
+04:02 are discovering new
+vulnerabilities every day.
+04:05 So it's very useful to know
+what systems on your network
+04:08 may be susceptible to these
+specific vulnerabilities.
+04:12 Add to that challenge
+the fact that all
+04:14 of these systems
+that we're using
+04:15 tend to be constantly in motion.
+04:18 Our desktop computers don't
+tend to move very much,
+04:20 but our laptops, our mobile
+devices, and our tablets
+04:24 are constantly in motion.
+04:25 This makes it very
+challenging to be
+04:27 able to keep track of what
+type of vulnerabilities
+04:30 may exist in those systems.
+04:32 For that reason,
+many organizations
+04:34 have software and systems
+that can constantly
+04:36 scan all of the devices
+on their network
+04:39 and report on
+interesting metrics.
+04:41 For example, you could see
+what type of operating systems
+04:44 may be running on
+these devices and what
+04:46 versions are installed.
+04:47 You can see if there
+are particular device
+04:49 drivers installed and what
+versions they may be running.
+04:52 You might want to
+see what applications
+04:53 are installed on a mobile
+phone or a laptop computer.
+04:57 And you may be able to get a
+report on potential anomalies
+04:60 that have been
+identified and put
+05:01 into the logs of those devices.
+05:03 The scanning process can look
+for a lot of information.
+05:07 And it usually creates
+a mountain of details.
+05:10 The goal is to grab as much
+information as possible
+05:13 and store that into a database,
+where later you can create
+05:16 some very detailed reports.
+05:19 These reports can contain
+extensive information
+05:22 about the status of these
+systems on our network.
+05:24 And very often, we're looking
+for reports that can give us
+05:27 a clue of what to do next.
+05:29 We refer to these as
+actionable reports.
+05:32 For example, you
+might create a report
+05:33 that shows how
+many devices are up
+05:35 to date or in compliance with
+these vulnerability patches.
+05:39 What's probably
+more important is
+05:41 identifying what devices
+are not in compliance
+05:44 and then putting
+together what actions
+05:46 may be required to bring
+those devices up to date.
+05:49 We might also run
+reports that show
+05:51 what type of operating
+systems are in use
+05:53 and if any of those
+operating systems
+05:55 need to be updated or patched.
+05:57 With all of this information
+stored constantly
+05:59 in this database,
+we can instantly
+06:01 create reports, especially
+given the latest
+06:04 vulnerability of the day.
+06:05 For example, you may find that
+a new vulnerability is suddenly
+06:09 announced.
+06:09 And you can use this database
+to create reports to understand
+06:12 how many systems
+may be vulnerable
+06:14 to this specific vulnerability.
+06:17 And there may be
+times when you want
+06:18 to perform some what if analysis
+and perform ad hoc reporting.
+06:22 These are reports where
+you're considering
+06:24 what could happen in
+the future, and you
+06:27 create a report that shows the
+systems that may be affected
+06:30 by that hypothetical situation.
+06:32 For example, you may
+have an operating system
+06:34 you're using in
+your environment,
+06:35 and you know this operating
+system will be end
+06:37 of life in about six months.
+06:39 So the question will be
+when that six months is up,
+06:42 how many systems will be
+susceptible to vulnerabilities
+06:45 going forward?
+06:46 And an ad hoc report can easily
+provide that information.
+06:50 In the movies, an attacker
+will gain access to a network,
+06:53 and then instantly
+alarms will go off.
+06:55 And everyone is now discovered
+the attacker on the network.
+06:59 The reality, however,
+is quite different.
+07:01 In an IBM security
+report in 2022,
+07:04 they documented that
+it takes an average
+07:06 of about nine months for a
+company to identify and contain
+07:10 a breach.
+07:11 During that nine month
+period, the attacker
+07:13 is inside of the network,
+looking at other systems,
+07:16 gaining access to
+applications and resources,
+07:18 and finding their home
+inside of your network.
+07:21 This is just one
+of the reasons why
+07:23 having a very long-term backup
+strategy is so important.
+07:27 You never know when an attacker
+may gain access to the network.
+07:31 And they may be
+sitting in your network
+07:32 for months or even years
+before they're discovered.
+07:35 In some organizations,
+you may be mandated either
+07:38 by state or federal
+law to collect data
+07:40 over a certain amount of time.
+07:42 That's to not only
+provide information
+07:44 about how the business
+is performing,
+07:46 but it's also used from
+a security perspective
+07:49 to understand what may be
+happening with attackers inside
+07:52 of your network.
+07:54 It would be useful if
+we were able to get
+07:56 some type of notification the
+instant our system's discovered
+07:60 something unusual going on.
+08:02 For example, one of
+these alerts might
+08:03 be an increase in
+authentication errors, which
+08:06 could indicate that an attacker
+is trying to use a spring
+08:09 attack or some other
+type of brute force
+08:11 to gain access to
+someone's account.
+08:13 Or perhaps suddenly,
+there is a large amount
+08:16 of data that's being transferred
+out of your data center
+08:18 and onto a site that's
+on the internet.
+08:21 That type of activity should
+cause an immediate alarm
+08:24 or alert so that someone
+can look into what
+08:26 that type of traffic might be.
+08:28 You can probably think of a
+list of many different things
+08:32 you would like to
+know about if it ever
+08:34 occurred in your environment.
+08:35 That type of
+actionable data should
+08:37 result in some type
+of real time alert
+08:39 so that people can
+look into what's
+08:41 happening on your
+network and understand
+08:43 if this is legitimate traffic,
+or if it could be an attack.
+08:47 Instead of simply showing
+this information on a screen
+08:49 or waiting for someone
+to come in the morning
+08:51 and look at a report, you can
+inform someone immediately
+08:54 with a text message or SMS.
+08:56 Or maybe you send
+an email message
+08:58 so that they can see
+more detail about what's
+09:01 happening on the network.
+09:02 And if you're part of a
+security operations center,
+09:05 you can have a separate
+group of alarms and alerts
+09:07 that are specifically
+for the SOC.
+09:10 Once an alarm is
+generated, it may
+09:12 be important to
+react to that alarm.
+09:15 And one of the most
+common reactions
+09:16 is to quarantine that
+system from everything
+09:19 else on the network.
+09:20 This would prevent an attacker
+from gaining additional access
+09:23 to that particular system.
+09:25 And it would prevent
+anyone on that system
+09:27 from then jumping out to other
+devices on the same network.
+09:31 The challenge, of
+course, is making sure
+09:33 that these alerts are accurate.
+09:35 And this is an ongoing
+challenge for anyone
+09:37 trying to put together
+alerting or alarming.
+09:39 This is usually a
+balancing act, where
+09:41 you'd like to be able to view
+real time alarms and alerts.
+09:45 But there may be some of those
+alerts that aren't actually
+09:48 accurate.
+09:49 And that would be
+a false positive.
+09:51 Perhaps even worse, there
+might be certain events
+09:53 that aren't logged at
+all and therefore don't
+09:56 create an alert.
+09:57 We refer to those
+as a false negative.
+09:60 This usually takes a bit of
+time to tune these alerts
+10:03 and find the right place
+for your particular network.
+10:06 But once everything is
+adjusted, your alerts
+10:08 are now very accurate to
+what's going on your network,
+10:11 and you can start making
+immediate decisions
+10:14 about the information that's
+provided in those alarms.

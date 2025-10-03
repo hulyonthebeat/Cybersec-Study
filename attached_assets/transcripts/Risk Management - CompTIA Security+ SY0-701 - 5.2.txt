@@ -1,0 +1,142 @@
+00:02 Most organizations have some
+level of risk management
+00:05 that allows them to identify
+where risks might be and be
+00:09 able to address them before they
+become a much larger problem.
+00:13 This is an important
+part of any organization.
+00:15 And as an organization
+grows larger,
+00:17 the risk grows larger as well.
+00:19 So it's important to understand
+where those risky areas may be.
+00:23 The risk management
+in most organizations
+00:26 is there to identify and
+manage any potential risk.
+00:29 The threats to an
+organization may come
+00:31 from the inside or the outside.
+00:33 And risk management
+allows the organization
+00:35 to qualify those risks.
+00:37 There are different ways to
+perform a risk assessment.
+00:40 And every organization has
+a different requirement
+00:43 and different concerns
+regarding threats.
+00:45 An organization could perform
+a one time risk assessment.
+00:49 This is often related to
+some other project that
+00:51 may be going on, and
+the risk assessment
+00:53 is specifically
+designed to address
+00:55 any concerns with that project.
+00:57 For example, a company may be
+acquiring another organization.
+01:01 And they may want to
+perform a risk assessment
+01:03 to see what that acquisition
+might bring to the company.
+01:07 Or perhaps the organization
+is installing new equipment
+01:09 or new software and wants
+to understand the risks
+01:13 in installing that
+brand new technology.
+01:15 And in some organizations,
+this risk assessment
+01:18 is an ongoing process.
+01:20 We see this very often with
+the change control process.
+01:23 One of the steps
+of change control
+01:25 is understanding
+what the risk may be
+01:27 for implementing that change.
+01:29 And this is a
+process that occurs
+01:31 for every change that is put
+through the change control
+01:34 process.
+01:36 Ad hoc is a Latin phrase
+that means for this.
+01:39 We use it as for
+this purpose only.
+01:41 So when we're performing
+an ad hoc risk assessment,
+01:44 we're performing it for
+one specific purpose.
+01:47 For example, your
+CEO may have returned
+01:50 from a conference, where he's
+learned about a new attack
+01:53 type that has attacked
+other companies that
+01:55 attended the same conference.
+01:56 And he wants to determine
+if your organization is
+01:60 susceptible to
+this specific risk.
+02:02 To perform that study,
+an ad hoc assessment
+02:05 will be created that will look
+at just this specific attack
+02:08 type and see how it may
+apply to your organization.
+02:12 The way this would
+commonly proceed
+02:13 is the company may
+create a committee
+02:15 and perform a risk assessment
+of that specific threat.
+02:19 Once the assessment
+has been completed,
+02:21 the reports have been
+generated, and the presentation
+02:24 has been made to the CEO,
+that particular committee can
+02:27 be disbanded.
+02:28 And since the scope of
+this particular assessment
+02:31 was relatively
+narrow it's unlikely
+02:33 that you would need to have
+another risk assessment
+02:36 about this specific threat.
+02:38 Some organizations will
+perform risk assessments
+02:41 on a standard schedule.
+02:42 So you may be asked to perform
+an assessment every three
+02:45 months, every six months,
+or every year, for example.
+02:48 For some organizations,
+this assessment
+02:50 is done internally
+without the need
+02:52 to go out to an
+external third party.
+02:54 For example, your
+internal assessment team
+02:57 may request updates
+every three months
+02:59 and keep an ongoing set
+of documentation regarding
+03:02 this ongoing assessment.
+03:04 There may also be
+risk assessments
+03:05 required as part of a mandate.
+03:07 For example, if
+your organization
+03:09 keeps credit card
+numbers on file,
+03:11 they may be required to perform
+an annual risk assessment
+03:14 by the Payment Card Industry
+Data Security Standard,
+03:17 or the PCI DSS.

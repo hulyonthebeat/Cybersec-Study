@@ -1,0 +1,143 @@
+00:02 If you're working in an
+environment with many Windows
+00:05 devices, then you're
+probably taking
+00:06 advantage of Active Directory.
+00:09 Active Directory is
+a database containing
+00:11 all of the different
+components of your network.
+00:13 This includes all
+of the computers
+00:15 and other devices
+on your network.
+00:17 Every user account is listed in
+the Active Directory database.
+00:21 A list of the file shares and
+printers, the security groups,
+00:25 and anything else that
+makes up your network.
+00:27 Since all of this
+information is stored
+00:29 in a central
+redundant database, we
+00:31 can manage all of
+our authentication
+00:33 from this central resource.
+00:35 When a user needs to
+log in to a device
+00:38 or authenticate to
+another resource,
+00:40 they would use the
+username and password
+00:42 that is already defined in
+the Active Directory database.
+00:46 We can also use this database
+to assign access permissions.
+00:49 We can create a
+list of permissions
+00:51 and assign those permissions
+to an individual user.
+00:54 Or we can create
+a group of users
+00:56 and assign those permissions
+to the entire group.
+00:59 If you're adding accounts,
+managing these access rights,
+01:02 modifying passwords,
+or removing accounts,
+01:05 you're probably performing
+all of those functions using
+01:08 Active Directory.
+01:10 We can also overlay a
+group of security policies
+01:13 on this list of
+computers and users
+01:16 that are stored in
+Active Directory.
+01:18 We refer to this
+as group policy.
+01:20 And it allows us to set
+different configuration
+01:22 settings or permissions
+for each individual user
+01:25 or individual devices.
+01:27 This is usually run
+from a central console
+01:30 known as the Group
+Policy Management Editor.
+01:32 And it allows us to
+configure login scripts when
+01:35 a user connects to the network.
+01:37 We can set up network
+configurations
+01:39 such as quality of service.
+01:40 And of course, we can
+set security parameters
+01:43 that all of these devices
+and users must follow.
+01:46 This combination of Active
+Directory and group policy
+01:49 allows us to create a
+comprehensive control mechanism
+01:52 for everything that's
+on our network.
+01:54 If you need to set a
+configuration setting
+01:57 for a particular
+device or you need
+01:58 to configure security policies
+for an individual user,
+02:01 you can perform all of those
+functions using group policy.
+02:05 The Linux operating
+system, by default,
+02:08 works as a discretionary
+access control device.
+02:11 This means that the user
+has their own discretion
+02:14 to be able to assign
+rights and permissions
+02:16 to different resources in
+the Linux operating system.
+02:19 But in many highly
+secure environments,
+02:22 a discretionary access
+control is not appropriate.
+02:25 Instead, they would like to use
+mandatory access control, where
+02:28 all of those rights
+and permissions
+02:30 are assigned by a
+central administrator.
+02:32 One way to provide this
+mandatory access control
+02:35 is to install a
+number of patches
+02:37 that enables Security-Enhanced
+Linux, or SELinux.
+02:41 This allows the
+system administrator
+02:43 to take advantage
+of least privilege.
+02:45 This is where rights
+and permissions
+02:47 are associated
+with the user that
+02:49 allow them to do exactly
+what their job entails
+02:52 and nothing more.
+02:53 This means that if there
+is some type of security
+02:55 issue, a breach, or some
+type of malicious code,
+02:59 it will have a
+limited scope on what
+03:01 it's able to do on
+that Linux device.
+03:03 And like most things
+Linux related,
+03:05 SELinux is open source, can
+be downloaded and installed
+03:09 on many different
+Linux distributions.

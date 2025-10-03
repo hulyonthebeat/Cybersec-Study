@@ -1,0 +1,208 @@
+00:02 If you're working with
+a service provider,
+00:04 you may want to set
+certain requirements
+00:07 for uptime or availability.
+00:09 And you can integrate
+those requirements
+00:11 into a document called a
+Service Level Agreement, or SLA.
+00:15 This allows you to set minimum
+terms for the service that's
+00:18 provided by the third party.
+00:20 For example, you might
+have certain requirements
+00:22 when you're entering
+into a contract
+00:24 with an internet
+service provider.
+00:26 For example, you might want
+no more than four hours
+00:29 of unscheduled downtime.
+00:31 If there is downtime, you'd like
+a technician to be dispatched,
+00:35 and you might even
+agree to keep equipment
+00:37 on site by the ISP in case
+your equipment was to fail.
+00:41 All of this can be written into
+the service level agreement
+00:43 so that both parties understand
+the exact requirements
+00:47 for service levels
+between the two companies.
+00:50 If you're entering into a
+partnership with a third party,
+00:53 you might want to start with
+a Memorandum of Understanding,
+00:56 or MOU.
+00:57 These generally provide
+very broad goals
+01:00 of what the two
+organizations will
+01:02 accomplish by working together.
+01:04 This might also include
+confidentiality statements
+01:07 so that both sides only
+discuss this between each other
+01:10 until a later time.
+01:12 This is also something
+that is very informal.
+01:15 It's not a signed contract.
+01:16 It's more of a broad overview
+of how two organizations might
+01:20 work together in the future.
+01:22 What might come next
+in this partnership
+01:24 is a Memorandum of
+Agreement, or MOA.
+01:27 This is one step above the MOU.
+01:30 And it describes in more
+detail the relationship
+01:33 between the two organizations.
+01:35 This document
+provides more detail
+01:37 about how two companies may
+work together with each other.
+01:40 And it may have some
+legally binding information
+01:43 within the document.
+01:44 But this is not a contract,
+and generally, it's
+01:47 not something that provides
+any legal enforceable
+01:50 of the information
+inside the MOA.
+01:53 If you're going to have
+an ongoing relationship
+01:56 with a third party, you might
+want to create a Master Service
+01:59 Agreement, or MSA.
+02:01 This master service
+agreement is a legal contract
+02:04 that sets the terms
+between both organizations.
+02:07 And it sets up a
+framework that can
+02:09 be used for additional work
+that might occur in the future.
+02:12 For example, the MSA
+might include the terms
+02:15 for the service.
+02:15 There might be an
+overview of the billing
+02:18 and describe how the
+payment system might work.
+02:20 This is often used
+as a foundation
+02:23 that additional services
+will use going forward
+02:26 between the two companies.
+02:27 Those additional services
+would be documented in a work
+02:30 order or a statement of work.
+02:33 This statement of work often
+includes a detailed breakdown
+02:36 of exactly what services
+will be provided and when.
+02:40 This is often used in
+conjunction with the MSA
+02:43 so that we don't
+have to renegotiate
+02:44 all of the basic
+terms of the contract
+02:47 and can instead focus on
+this particular set of tasks.
+02:51 A common statement
+of work would have
+02:53 the scope of the
+job, the location
+02:55 that this particular
+job will take place,
+02:57 the deliverables schedule,
+and a list of exactly what is
+03:00 expected during this service.
+03:02 This is a valuable
+document for both entities
+03:05 because it describes in detail
+what the expectations might be.
+03:09 And if there's any question
+at the end of the service,
+03:11 if something was
+done or not done,
+03:14 you can always refer back
+to the statement of work
+03:16 to see if that was covered.
+03:18 There may be times
+when information
+03:20 shared between two organizations
+needs to be confidential.
+03:24 One way to contractually
+agree of this confidentiality
+03:28 is through the use of an NDA,
+or Non-Disclosure Agreement.
+03:32 An NDA allows both
+organizations to speak
+03:35 freely about trade secrets
+or other business activities
+03:38 without the worry that
+information will get
+03:41 into the hands of someone else.
+03:43 Anything that you need
+to keep confidential
+03:45 will go into the
+details of the NDA.
+03:48 The NDA can be written so that
+only one party is required
+03:51 to maintain confidentiality.
+03:53 We refer to that as a
+unilateral or one way NDA.
+03:56 But many NDAs are written
+so that both parties
+03:59 must maintain confidentiality.
+04:01 That is a bilateral
+or mutual NDA.
+04:04 Or if more than two
+parties are involved,
+04:06 it would be a multilateral NDA.
+04:09 This is a formal
+contract, and it's
+04:11 expected that both parties
+will sign this contract
+04:14 before discussing the terms that
+are associated with this NDA.
+04:18 If you're entering into a formal
+partnership with a third party,
+04:22 you may want to create
+a Business Partners
+04:25 Agreement, or BPA.
+04:26 This describes the
+financial details
+04:29 associated with the
+agreement and describes
+04:31 what type of ownership
+stake is acquired
+04:33 as part of this agreement.
+04:35 But this might also describe
+how the business will work
+04:39 with this partnership in place.
+04:41 For example, who
+in the partnership
+04:43 gets to make the
+business decisions?
+04:44 That information is
+documented in the BPA.
+04:47 This BPA is also valuable
+for detailing what
+04:51 happens when things go wrong.
+04:53 For example, what if
+there are financial issues
+04:54 between the partners?
+04:56 Or what if there is a disaster
+that shuts down the business?
+04:59 How does that affect
+the partnership?
+05:01 All of this should be
+documented and agreed
+05:03 to as part of the business
+partners agreement.

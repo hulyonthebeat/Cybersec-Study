@@ -1,0 +1,171 @@
+00:02 Trying to predict how
+much capacity you might
+00:04 need for any particular
+service is an ongoing challenge
+00:08 in information technology.
+00:10 We obviously have a demand
+for a particular service
+00:13 and we need to be sure that
+we're able to supply everything
+00:16 we need to meet that demand.
+00:17 If we make the mistake of not
+providing enough resources,
+00:20 then we have too much
+demand and you ultimately
+00:23 will have application slowdowns
+and potentially outages.
+00:27 If you've built out
+an infrastructure
+00:28 with too much
+supply, then you've
+00:30 spent more money
+than you've needed.
+00:32 The key, of course, is to create
+just the right amount of supply
+00:35 so that you can
+handle the demand.
+00:37 This will involve having
+the right number of people,
+00:40 you want to be sure
+that you're using
+00:41 the appropriate technology,
+and of course, you'll
+00:43 need to build out an
+appropriate infrastructure.
+00:46 Although a large scope of
+what we discuss in this course
+00:49 revolves around
+technology, there's
+00:51 obviously an important human
+component to all of this.
+00:54 For example, if you
+have a call center,
+00:56 there will certainly be
+applications and services that
+00:58 are provided, but
+you need humans
+01:00 to be able to answer
+the phones and be
+01:02 able to input information
+into those services.
+01:05 Humans are also a
+difficult resource
+01:08 to easily ramp up or ramp down.
+01:10 If you have too few
+employees, you're
+01:12 going to need to hire
+additional people
+01:14 and get them properly trained
+for this particular job
+01:17 function.
+01:17 This is obviously
+time consuming and you
+01:19 will need to spend money hiring
+people to put in those seats.
+01:23 But of course, employees are
+a large business expense.
+01:26 And if we have too
+many employees,
+01:28 we'll need to either
+ship them around
+01:30 to other parts of
+the organization that
+01:31 need additional resources
+or we may end up
+01:34 downsizing them and having
+them leave the organization.
+01:38 We also have to pick
+a technology that
+01:39 can easily scale based on
+the supply and the demand.
+01:43 Not all technologies
+have the ability
+01:45 to grow and shrink as
+these different demands are
+01:47 presented.
+01:48 So it's important that
+we think about that
+01:49 in the very early stages
+of engineering this design.
+01:53 For example, if
+we're implementing
+01:55 a new series of
+web servers, we may
+01:57 want to have an implementation
+that includes load
+01:59 balancers and multiple servers.
+02:01 That way if we have
+a large demand,
+02:03 we can increase the number
+of servers behind the scenes
+02:06 invisibly to the users.
+02:07 And if the demand decreases,
+we can easily remove servers
+02:11 from that particular
+load balancer
+02:13 to have exactly the number
+we need for the demand.
+02:16 If our technology concern is
+based on database services,
+02:19 we might have multiple SQL
+servers that we would enable.
+02:22 And in some cases, we can split
+databases into smaller pieces
+02:26 and distribute those databases
+across multiple servers.
+02:30 And of course, if you have
+services running in the cloud,
+02:32 you have the ability to pull
+in additional cloud services
+02:35 to handle additional demand.
+02:37 There is, of course, a
+seemingly unlimited number
+02:40 of resources available
+at these cloud providers,
+02:43 but of course, the difference
+is, the more resources we use,
+02:46 the more we'll need to pay.
+02:48 It's these cloud-based
+services that
+02:50 have changed the
+way that we think
+02:51 about deploying
+application instances
+02:53 in our infrastructure.
+02:54 Whenever we're
+building out a new app,
+02:56 we need to think about all of
+the storage that we'll need,
+02:59 application servers, the
+network connectivity,
+03:02 and anything else
+required to run that app.
+03:04 If this is in our
+physical data center,
+03:06 then we'll probably need to
+purchase additional equipment
+03:09 that will need to
+be shipped in, we
+03:11 will need to unbox it, configure
+it, install it in the rack,
+03:14 test it, and then finally
+deploy it to production.
+03:17 In the cloud, the deployment
+process is much easier.
+03:20 There's no acquisition
+of new hardware
+03:22 and you don't have
+to install it.
+03:24 You simply click a few buttons
+on your cloud-based console
+03:27 and you've created a new
+application instance.
+03:30 This allows us to easily ramp up
+in the cloud when we have times
+03:33 where there is a higher demand.
+03:35 And as the demand goes
+away, we can easily
+03:37 rightsize our cloud-based
+infrastructure
+03:40 so that it meets the
+needs of our customers.

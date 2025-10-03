@@ -1,0 +1,734 @@
+00:02 A threat vector is the
+method that an attacker uses
+00:05 to gain access to your systems.
+00:07 Sometimes, you'll
+hear this referred to
+00:09 as an attack vector.
+00:11 The attackers are
+constantly trying
+00:13 to find new ways to gain
+access to your systems.
+00:16 And so they're spending
+all of their time trying
+00:18 to either discover or
+create new threat vectors.
+00:22 We're not only looking
+for threat vectors
+00:24 that are well known.
+00:25 We're also looking
+to see if there's
+00:27 any opportunity for
+someone to take advantage
+00:29 of an unknown threat vector.
+00:31 One very common
+place for attackers
+00:33 to start their threat vectors
+is with a messaging system.
+00:37 And that's probably
+because most of us
+00:39 use some type of messaging
+to be able to communicate
+00:42 with others.
+00:43 For example, it's very
+likely that you have
+00:44 an email address that you use.
+00:46 And that's a perfect place for
+an attacker to send information
+00:50 that they can use against you.
+00:51 For example, they might put
+malicious links in an email
+00:55 and entice you to click
+that link, at which point,
+00:58 they may install
+malicious software
+00:60 or try to gain access
+to one of your systems
+01:02 by providing a phishing page.
+01:04 Another good threat
+vector, especially
+01:06 on our mobile devices, is
+through Short Message Service,
+01:09 or SMS.
+01:10 These are text messages.
+01:12 And the attackers
+will use text messages
+01:14 to try to get your attention and
+have you click links that you
+01:17 should not be clicking.
+01:18 And if you use a
+messaging system that
+01:21 includes instant messages
+or direct messages,
+01:24 it's a perfect way to have the
+attacker talk directly to you
+01:27 to try to gain access
+to your systems.
+01:30 Phishing attacks work
+exceptionally well
+01:32 using these
+messaging-based attacks
+01:34 because they can communicate
+with you directly and entice
+01:38 you to click links that
+normally you would not click.
+01:40 And then once you click
+a link and visit a site,
+01:43 it may present you with a
+front page that looks exactly
+01:46 like your bank's login.
+01:47 But it's not really your bank.
+01:49 And that's where the
+phishing is able to take
+01:51 advantage of this trust that you
+have for your messaging system.
+01:54 The attackers might
+also use that message
+01:56 to be able to either embed
+malware within the message
+01:59 itself or provide
+you with a link that
+02:02 takes you to a website, which
+then downloads the malware.
+02:05 This is also a great entry
+point for the attacker
+02:08 because they can also use many
+different social engineering
+02:11 techniques.
+02:12 For example, the attacker
+could send you an invoice
+02:15 over email asking for payment.
+02:17 But in reality, it's
+payment for a service
+02:19 that was never rendered.
+02:20 Or perhaps they're trying
+to use a cryptocurrency scam
+02:23 to either gain access to your
+existing cryptocurrency wallet
+02:26 or to try to sell
+you cryptocurrency
+02:29 that doesn't really exist.
+02:31 Here's an example of a spam that
+I received in my text messages.
+02:35 This one was sent from an
+onmicrosoft.com email address.
+02:39 And you can see that it says
+from the United States Postal
+02:42 Service.
+02:42 "Message-- you have a package
+that needs to be delivered,
+02:46 but it has been suspended due to
+an incorrect delivery address."
+02:49 And now they expect you to
+click this link that's embedded
+02:52 within the text message.
+02:53 Obviously, I did
+not click this link.
+02:55 But undoubtedly, it would
+take me to a US Postal Service
+02:58 site or some other
+site that might
+03:00 have malware or some
+other malicious software.
+03:03 And for those of
+you wondering, I
+03:04 did click the Report Junk link.
+03:06 And hopefully, this
+particular message or sender
+03:09 was able to be removed
+from the service.
+03:11 Not only can our
+messaging systems
+03:13 be used as an attack vector.
+03:15 The images that we
+see on our screen
+03:17 can also be used as
+an attack vector.
+03:20 A good example of this would
+be the SVG image format.
+03:23 That's the Scalable
+Vector Graphic format.
+03:26 And it's a format
+understood by most browsers
+03:29 that you might find.
+03:30 This is actually more
+than just an image.
+03:32 It's an XML file that
+describes the image
+03:35 and allows you to embed other
+information within the XML.
+03:39 This means an attacker
+could put information
+03:41 within the image description
+that would then run inside
+03:45 of your browser.
+03:46 So they might inject HTML code.
+03:48 Or there may be JavaScript
+contained within the XML that
+03:52 describes an SVG image.
+03:54 Some browsers allow you
+to enable or disable
+03:57 certain image types.
+03:58 Or it may have the process
+to provide input validation
+04:02 for these SVG descriptions.
+04:04 Here's an XML file that contains
+a description of an SVG image
+04:08 and code that could potentially
+be used as an attack vector.
+04:12 And it's all within just
+a few lines of software.
+04:15 When you run this inside of your
+browser, it will show an image.
+04:19 That is the description
+of this triangle
+04:21 that you can see within the XML.
+04:23 But as it's showing you
+this image on the screen,
+04:26 it's also running any
+JavaScript that you
+04:28 have embedded within the XML.
+04:30 In this case, it's a
+relatively benign message
+04:33 that simply says, "This is a
+cross-site scripting attack."
+04:36 And when you run this,
+it will put a message
+04:38 on your screen that
+says exactly that.
+04:40 Most browsers will look
+for cross-site scripting
+04:43 and will prevent these types
+of scripts from running.
+04:45 But if your browser has a
+vulnerability or the JavaScript
+04:48 that it's trying to
+run is not necessarily
+04:51 a cross-site
+scripting attack, this
+04:53 may be able to get through
+using this XML embedding.
+04:57 It may be relatively
+obvious that the files
+04:60 that we run on our systems could
+be a potential threat vector.
+05:04 And this is certainly
+the case for executables,
+05:06 since that's software
+that actively
+05:08 runs within the
+memory of your system.
+05:10 But an executable is not the
+only type of threat vector
+05:13 you might see in a file format.
+05:15 For example, an Adobe PDF
+would be a very good place
+05:19 to try to fit some type
+of malicious software
+05:22 because it's effectively
+a holding place where
+05:24 you put other types
+of objects within it.
+05:27 When you open a PDF,
+you'll find text, images,
+05:30 and, in some cases,
+even scripting.
+05:32 And this would be a perfect
+place to start an attack.
+05:35 Or perhaps the attacker
+simply hiding the threat
+05:38 within an existing set
+of compressed files
+05:41 that may be compressed
+with zip or rar or, really,
+05:44 any compression type.
+05:45 In many ways, this
+obfuscates that there's
+05:47 an attack inside
+because all you see
+05:50 is the compressed file
+format, such as a zip file.
+05:53 But within the zip file, there
+may be hundreds or thousands
+05:57 of files.
+05:57 And one of those may
+contain malicious software.
+06:01 And our documents, spreadsheets,
+and other office-related files
+06:04 might also be a good place
+to use as a threat vector.
+06:08 For example, Microsoft Office
+allows you to include macros
+06:11 with your documents.
+06:13 And although most
+of those macros
+06:14 are probably very useful
+and relatively benign,
+06:17 it is possible for
+an attacker to write
+06:19 a macro that may gather personal
+information from your computer
+06:23 and send it to the attacker.
+06:25 We also see this quite a bit
+with add-in files or extensions
+06:28 that you might have in your
+browser, where the extension
+06:31 itself contains
+malicious software.
+06:33 And by simply adding
+it to your browser,
+06:35 you've now put your
+entire system at risk.
+06:38 Our mobile phones
+and call systems
+06:40 make another valuable threat
+vector for the attacker.
+06:44 This is vishing,
+or voice phishing,
+06:46 where they may call you to
+try to get you to give up
+06:49 credit card information or
+other type of personal details.
+06:53 We've also seen spam over
+IP, where the attackers will
+06:56 use voice-over-IP systems to
+send all of these spam messages
+06:59 all through an
+automated process.
+07:02 There are also still
+instances where attackers
+07:05 are trying to find unpublished
+phone numbers that may
+07:07 gain them access to systems.
+07:09 We often refer to
+this as war dialing.
+07:12 And it is a process that we
+still see occurring even today.
+07:15 And sometimes, an
+attacker is not
+07:17 interested in
+gaining information
+07:19 but is instead trying
+to disrupt your systems
+07:21 through a
+denial-of-service attack.
+07:23 And they can certainly do this
+by using your messaging systems
+07:26 as a threat vector.
+07:28 I've worked with companies that
+have spent millions of dollars
+07:31 to install the latest type of
+firewalls, intrusion prevention
+07:35 systems, and network
+filtering products.
+07:37 But an attacker can
+circumvent those millions
+07:40 of dollars of security products
+with a single $10 USB drive.
+07:45 This can be especially
+useful if an attacker needs
+07:48 to get onto a network
+that is air gapped, which
+07:51 means there's no direct
+network connection
+07:53 into that internal network.
+07:55 Instead, the attacker
+will go into the parking
+07:58 lot of that company, throw a
+few USB drives on the ground
+08:01 and hope that someone
+will pick up the drive,
+08:03 take it inside the
+building, and plug it in.
+08:06 Of course, on the
+USB drive, there's
+08:08 malicious software that
+might disrupt the operations
+08:10 or provide some way to get
+data out of those networks.
+08:14 Many of the keyboards that
+we use on our computers today
+08:17 connect through USB.
+08:18 And specially
+modified USB drives
+08:21 can also appear to your
+computer as a keyboard.
+08:24 And when you plug
+in the USB drive,
+08:26 suddenly, your system is able
+to automatically type things
+08:29 on the screen.
+08:30 And it's all coming from this
+USB drive acting as a keyboard.
+08:35 And of course, allowing someone
+to plug in a USB drive even
+08:38 on an air-gapped network
+makes it very easy for someone
+08:42 to transfer large amounts
+of data, unplug it,
+08:44 and now they have all of that
+information on a USB drive.
+08:47 They can put into their
+pocket and walk out the door.
+08:51 One of the challenges for
+the security professional
+08:54 is making sure that all of our
+software is always up to date
+08:57 to the latest version.
+08:58 That's because often, we
+will find security issues
+09:01 and vulnerabilities built into
+existing versions of software
+09:05 that will require an upgrade.
+09:07 This might be a situation
+where an application has
+09:10 an infected executable.
+09:11 And if you run that
+application, you're effectively
+09:14 infecting your local computer.
+09:16 But if this is an
+unknown vulnerability
+09:18 and the attackers find
+that vulnerability first,
+09:21 they may have an advantage
+to get into your systems.
+09:24 This is why we're
+constantly updating
+09:26 the software on our systems.
+09:28 Not only do we perform
+monthly Microsoft updates,
+09:31 but we also update all
+of our other software
+09:33 whenever a security
+patch is released.
+09:35 But what about software that's
+not installed on your computer?
+09:39 What if it's more of an
+agentless system, where
+09:41 you have to connect
+to a separate system
+09:43 to be able to see that software?
+09:45 This is very common with
+web-based applications,
+09:48 for example, where you don't
+have to install anything
+09:50 local on your computer.
+09:51 You simply use your browser to
+connect to an external system.
+09:55 This means if an
+attacker does find a way
+09:57 to infect the
+central server, they
+09:59 could potentially also infect
+all of the connecting clients.
+10:03 This would also be very
+easy for the attacker
+10:05 to distribute because they
+know that each person who
+10:08 is logging in for
+the day is running
+10:10 a new instance of that
+software because everything
+10:13 is contained on the server.
+10:15 As we've already
+mentioned, patching
+10:17 is a great way to prevent an
+attacker from gaining access
+10:20 to a known vulnerability.
+10:21 And we spend a great
+deal of time and effort
+10:24 to be able to keep all
+of our systems up to date
+10:26 to the latest
+version of software.
+10:28 However, there might be
+systems within your network
+10:31 or your data center that are
+unsupported systems, where
+10:34 the manufacturer
+no longer provides
+10:36 patches for those systems.
+10:38 And in that case, you
+may not have the option
+10:40 for installing new software.
+10:42 This is very
+common, for example,
+10:44 on unsupported versions
+of operating systems.
+10:46 Eventually, an operating
+system will no longer
+10:49 be supported by
+the manufacturer.
+10:51 And that makes it an
+enormous security risk.
+10:53 If there's no security
+patches, then that system
+10:56 could potentially be a
+risk for your organization.
+10:59 And as many
+companies have found,
+11:01 you need to make sure that all
+of these unsupported systems
+11:04 are identified.
+11:05 There have been instances where
+someone is running an older
+11:07 version of an operating
+system, and it's
+11:09 running on an old
+computer that's
+11:11 underneath someone's desk.
+11:12 And the IT department
+has no idea
+11:15 that that system even exists.
+11:17 That's why it's so
+important to make sure
+11:19 you always have an updated
+list of your entire inventory
+11:22 of systems and that
+you're able to access
+11:24 all of the individual
+devices on the network.
+11:27 This would allow you to scan
+your network periodically
+11:29 to make sure that
+you know that all
+11:31 of these unsupported
+systems have been addressed
+11:34 and can be properly secured
+by your IT department.
+11:37 The attackers know
+that your own network
+11:40 creates a digital
+highway that allows
+11:42 them to move very
+freely between all
+11:44 of the systems
+within your network.
+11:46 And they take advantage
+of vulnerabilities
+11:49 that are built into this
+networking infrastructure.
+11:51 For example, if you have
+a wireless infrastructure,
+11:54 you need to make sure that
+you're using all of the latest
+11:56 security protocols.
+11:58 If you're using
+WEP, WPA, or WPA2,
+12:02 you may want to
+consider updating
+12:03 to the latest WPA3 protocol.
+12:06 And many organizations
+will perform periodic scans
+12:09 of their network
+to see if anyone
+12:10 may have open or rogue
+wireless access points that
+12:14 would allow an
+attacker easy access
+12:16 to the rest of your network.
+12:17 For both wired and
+wireless networks,
+12:20 it's usually a good
+idea to enable 802.1X.
+12:23 This is an
+authentication protocol
+12:25 that prevents anyone from
+gaining access to the network
+12:28 unless you provide the
+proper credentials.
+12:30 Even wireless protocols
+like Bluetooth
+12:32 could be used by an
+attacker as a threat vector.
+12:34 For example, they could
+use this for reconnaissance
+12:37 to see where a particular
+system might be.
+12:39 Or the Bluetooth
+implementation in a system
+12:42 may have limitations or not
+the proper amount of security,
+12:45 and that would be a great
+entry point for the attacker.
+12:48 When you install a web
+server into a data center,
+12:51 there are a number
+of open ports that
+12:53 are enabled to provide those
+services across the network.
+12:56 For example, a web server might
+use TCP port 80 and TCP port
+12:60 443.
+13:01 And once you open those
+ports in a device,
+13:03 that provides a third
+party with a way
+13:05 to gain access to at least
+a portion of that system.
+13:09 Normally, we have
+security in place
+13:11 that prevents
+unauthorized access.
+13:13 But if an attacker does know
+of a vulnerability in that web
+13:16 server software, they may be
+able to use these open ports
+13:19 as a way into that computer.
+13:21 This is another reason
+why we're always
+13:23 updating the software
+on these services
+13:25 so that we always can patch any
+of these vulnerabilities that
+13:28 may be associated with our web
+services or other applications.
+13:32 And of course, it's very easy to
+misconfigure one of these very
+13:35 complex applications.
+13:37 And sometimes, a
+simple misconfiguration
+13:39 can allow unauthorized
+access into a system.
+13:42 Each time you install a new
+service onto this computer,
+13:45 it needs to have its own
+port number to provide
+13:48 that service to the outside.
+13:49 So the more services
+you install,
+13:51 the more open ports and
+potentially the less secure
+13:55 a system might be.
+13:56 This is one of
+the reasons we use
+13:57 port-based firewalls or
+application-aware firewalls
+14:01 to create additional
+security for these systems
+14:03 with open ports.
+14:05 For example, if we've installed
+five or six different services
+14:08 on a computer, we might only
+limit access from the outside
+14:11 to only one of those services,
+which would certainly
+14:14 limit the number of possible
+attacks to that system.
+14:18 Let's see if I can guess
+the credentials used
+14:20 for your cable modem or wireless
+router that you use at home.
+14:24 Let's say that you're
+using the username of admin
+14:26 and the password of admin.
+14:28 After all, those are
+the default credentials
+14:30 that are included on many
+access points and routers.
+14:34 This is a good example of
+using default credentials.
+14:37 And if you know what the default
+credentials are for a device
+14:40 and someone has not
+updated those credentials,
+14:42 you now have complete
+access to that system.
+14:45 Fortunately, many of
+the devices we use today
+14:48 will require you to change that
+password the first time you
+14:51 log in, which means that the
+administrative access that you
+14:54 would normally have by using
+these default credentials
+14:57 is no longer available once you
+log in for the very first time.
+15:01 It's very easy to find
+the default credentials
+15:03 for these devices.
+15:04 And there's even websites
+such as routerpasswords.com
+15:07 that has documented all of
+these default credentials
+15:11 across thousands of
+different devices.
+15:14 Once this video
+is over, you might
+15:15 want to check the devices
+that are on your network
+15:18 and make sure you're not using
+any of these default settings.
+15:21 Sometimes, these threat
+vectors appear on your network
+15:24 through the front door by
+way of a supply chain vector.
+15:28 This allows a third
+party to gain access
+15:30 to your infrastructure
+by writing inside
+15:33 of existing equipment
+that you're installing.
+15:36 This might be added during
+the manufacturing process.
+15:39 The manufacturer might have
+no idea what's going on.
+15:42 Or it may be added after
+the manufacturing process
+15:44 by a third party that then wants
+to gain access to your systems.
+15:48 Sometimes, these threat
+vectors are in place
+15:50 because you're working
+with a third party that
+15:52 is part of your supply chain.
+15:54 For example, your network
+may be managed by an MSP.
+15:58 This is a Managed
+Service Provider.
+15:59 You may be paying this third
+party to monitor your systems
+16:02 and inform you if anything
+needs to be updated or changed
+16:05 in your infrastructure.
+16:07 This also makes a perfect
+place for an attacker
+16:09 to start because if they
+gain access to the MSP,
+16:12 they will then therefore
+have access to your systems.
+16:15 This was the threat vector used
+by attackers that gained access
+16:19 to Target's network in 2013
+and was able to install malware
+16:23 on all of their
+point-of-sale systems
+16:25 in order to steal
+credit card numbers.
+16:27 The attackers gained
+access to systems
+16:29 that were controlled by
+HVAC contractors that
+16:32 were hired by
+Target and therefore
+16:34 were able to jump from the HVAC
+network to the Target network
+16:38 and then to all of the
+stores in the Target systems.
+16:41 And there have been cases
+where counterfeit hardware
+16:44 itself was used as
+a threat vector.
+16:46 For example, in 2020,
+there was a documented case
+16:49 of fake Cisco Catalyst
+switches being installed.
+16:52 These switches were
+identified because they
+16:54 weren't able to update
+their software properly.
+16:56 But certainly,
+those systems could
+16:58 be used as a threat vector
+and have malicious software
+17:01 that would allow an attacker
+to take over those switches.

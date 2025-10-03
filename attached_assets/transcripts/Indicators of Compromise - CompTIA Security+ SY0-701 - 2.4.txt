@@ -1,0 +1,478 @@
+00:02 As an IT security
+professional, you'll
+00:04 often be looking
+for any evidence
+00:06 that someone may have
+breached or gained access
+00:09 to your systems.
+00:10 We refer to this
+evidence as an Indicator
+00:13 Of Compromise, or IOC.
+00:15 This describes the
+situation where
+00:17 you are highly
+confident that there
+00:19 has been some type of
+compromise to your systems.
+00:22 For example, you
+may find that there
+00:24 is an unusually large amount
+of traffic being transferred
+00:27 over a particular network,
+or perhaps the hash values
+00:30 associated with files that
+have been stored in your system
+00:33 have now changed indicating
+that something has
+00:35 been modified with those files.
+00:37 Perhaps most of your traffic
+is within your own country,
+00:40 but you're noticing
+an uptick of traffic
+00:42 that's coming from
+international sites.
+00:44 Or maybe the DNS information
+in your servers have
+00:47 been modified, and that could
+be an indication that someone
+00:50 is trying to manipulate where
+traffic can go on your network.
+00:54 There might also
+be unusual patterns
+00:57 when people are authenticating
+or logging in to the network.
+00:60 And there may be
+certain files that
+01:02 are suddenly being read a
+lot more often than they
+01:04 might normally be.
+01:06 All of these situations
+and many more
+01:08 could be interpreted as an
+indicator of compromise.
+01:11 And in this video,
+we'll step through some
+01:13 of these very
+important indicators
+01:15 to see what it might mean
+if we were to see it.
+01:18 One very telling
+indicator of compromise
+01:21 might be that your account
+has been locked out.
+01:23 This would be especially unusual
+if the account was locked
+01:26 because of too many
+attempts to log in
+01:29 even though you were not the
+one that made those attempts.
+01:32 Most accounts will lock
+themselves automatically
+01:34 after a certain number of
+incorrect password attempts.
+01:37 And at that point, you would
+need to unlock the account
+01:40 to allow the legitimate login.
+01:42 Of course, the account could
+have been administratively
+01:45 disabled, which means it wasn't
+a password attempt that caused
+01:48 that account to be locked.
+01:49 Someone specifically went
+into your management system
+01:53 and disabled that
+particular user's account.
+01:55 That would certainly be an
+indicator of compromise,
+01:58 especially if no one
+at your organization
+02:00 was tasked with the process
+of disabling that account.
+02:04 And this indicator might be
+part of a much larger plan
+02:07 by the attacker.
+02:08 They might be trying
+to intentionally
+02:10 have this account locked
+so they can call the help
+02:12 desk pretending to
+be the user and have
+02:15 the helpdesk reset the password
+on the phone with the attacker.
+02:19 This is another good
+reason why there
+02:21 should be very strong processes
+and procedures for a password
+02:24 reset to avoid this
+type of impersonation.
+02:28 Traditional physics tells us
+that if we are in one location,
+02:31 it's not possible
+for us to also be
+02:33 in another location
+at the same time.
+02:36 This is something we can also
+apply to log ins and session
+02:39 usage on our systems.
+02:40 If one person is logged
+in from one facility,
+02:43 and we notice that
+person is also
+02:45 logged in from a
+different location,
+02:47 that may indeed be an
+indicator of compromise.
+02:50 Of course, this may
+not always be the case,
+02:53 and this may be very difficult
+to track down as well.
+02:55 Many of us have
+accounts that are
+02:57 running on different
+devices simultaneously.
+02:60 You might have an
+account that's logged
+03:01 in on a desktop, a laptop,
+and a mobile device.
+03:04 And sometimes, those devices can
+exist in different locations.
+03:08 Or this may be an
+automated process,
+03:10 perhaps a service log in.
+03:12 And the service log in
+is obviously not the same
+03:14 as an interactive login.
+03:16 Here's a report that I ran
+from my Google Mail account.
+03:19 It lists out all of the
+different types of access,
+03:22 the location with
+the IP addresses,
+03:24 and when this particular
+activity occurred.
+03:27 This can show me if I was the
+person logged in and using
+03:30 my Google Mail
+account or if there
+03:32 may be an account running
+elsewhere that may have access
+03:35 to my mailbox.
+03:37 Once an attacker has done all of
+the hard work of gaining access
+03:40 to a system, they
+want to be sure
+03:42 that they remain in that
+system as long as possible.
+03:45 And they also know
+that if you're
+03:47 able to patch this system,
+you would effectively
+03:49 close the vulnerability
+and perhaps
+03:51 lock them out of this system
+that they previously had access
+03:54 to.
+03:55 This is why you'll notice that
+viruses and malware will tend
+03:58 to disable any type of updates
+from the antivirus software
+04:01 once it is infected
+that machine.
+04:04 This means the user would not
+be able to download any security
+04:07 patches or update any
+signatures for antivirus, which
+04:10 of course, means that
+the attacker can remain
+04:12 on that system for
+as long as they need.
+04:15 If you're finding
+that you're not
+04:16 able to connect to certain
+security websites or download
+04:19 security patches,
+that could certainly
+04:21 be an indicator of compromise.
+04:24 Normally, you would think
+logging in, all you would need
+04:27 is a username, password,
+and any other type
+04:29 of authentication mechanism
+to gain access to a system.
+04:33 And indeed, most of
+the time that's true.
+04:35 But what if these logins
+occur in very different parts
+04:38 of the world?
+04:39 We should be able to look
+at all of the log ons
+04:42 and log offs for a
+particular account
+04:44 to see exactly where the
+users might be located.
+04:47 For example, there
+may be someone logging
+04:48 in from your corporate
+office in Omaha, Nebraska
+04:51 right in the middle
+of the United States.
+04:53 And you notice that a
+few minutes later, you
+04:56 have another log in from the
+same user located in Australia.
+05:01 This should immediately create
+some type of alert or alarm,
+05:05 indicating that these
+two logins should not
+05:08 be occurring so quickly together
+at such a very far distance.
+05:12 These types of impossible
+logins should be something
+05:15 that you can easily identify by
+looking at the authentication
+05:18 logs.
+05:19 This would tell you
+when a person logs in
+05:21 and where they're
+logging in from,
+05:23 and then that can be compared
+to any of the other log
+05:26 ins occurring for that user
+during a particular time frame.
+05:29 When an attacker gets inside of
+your network and gains access
+05:33 to your systems, there
+is always something
+05:36 the attacker is doing
+that should allow you
+05:38 to track any of their progress.
+05:40 This is called
+resource consumption.
+05:43 For example, the attacker
+may be transferring files
+05:45 from one system to another
+or transferring data out
+05:49 of your network and onto
+the attacker's servers.
+05:51 This would certainly
+show a spike in traffic.
+05:54 And if you happen to notice that
+your network is suddenly busier
+05:57 than it normally might be
+at 3:00 in the morning,
+05:59 that could be an
+indicator of compromise.
+06:02 Your firewall logs
+would certainly
+06:04 show a transfer of
+information associated
+06:06 with a flow of traffic.
+06:08 And you might even have IP
+addresses and time frames
+06:10 associated with that as well.
+06:12 This can often be your
+first notification
+06:14 that someone may be
+inside of your network
+06:17 and transferring data from
+one place to the other.
+06:19 And there have
+been breaches where
+06:21 the only notification that
+something was a little unusual
+06:24 was one small file transfer
+occurring at a time
+06:27 when nothing else
+should be happening.
+06:30 Sometimes, not being
+able to access a resource
+06:32 on your network is relatively
+innocuous and not something
+06:35 that is an IT security concern.
+06:38 But there are times when a
+resource being unavailable
+06:41 could be an indicator
+of compromise.
+06:43 For example, a
+server may suddenly
+06:45 be inaccessible
+across the network
+06:46 because an attacker was trying
+to find a vulnerability,
+06:49 and in that process,
+caused the server to crash.
+06:52 Or it may be that there's
+network that's being disrupted
+06:55 in one part of the network.
+06:57 This may be caused by the
+attacker transferring data
+06:59 on the network, or
+they may be trying
+07:02 to create a problem
+on the network
+07:04 so that they can run
+other exploits elsewhere.
+07:06 This attempt to
+exploit a vulnerability
+07:08 can certainly cause
+the server to fail.
+07:11 And there have been more
+than one case in my career
+07:13 where we found a
+system that had failed
+07:16 because someone
+tried to find a known
+07:18 vulnerability in that system.
+07:20 If you access some
+data on a file system,
+07:22 you may find that
+the data is suddenly
+07:24 encrypted and not available.
+07:26 And if that's the case, you may
+be infected with ransomware.
+07:29 And as we've already
+mentioned, if you
+07:31 try to log in to a
+server, and it tells you
+07:33 that your account is
+locked, that resource
+07:35 will certainly be inaccessible.
+07:37 And it's probably locked
+because an attacker tried
+07:40 to brute force your password.
+07:42 In the world of IT, we try
+to log as much information
+07:46 as we can.
+07:47 And very often,
+those logs may also
+07:49 be an indicator of compromise.
+07:51 For example, it might be
+an out-of-cycle logging,
+07:54 which means the log or
+the information contained
+07:57 in the log is something that
+should not be in that log
+07:60 during that
+particular time frame.
+08:02 For example, your
+organization probably
+08:04 has a change
+control process that
+08:06 manages the updates
+of security patches.
+08:09 These security
+patches are probably
+08:11 installed on a very
+regular schedule.
+08:13 And everyone knows
+the time and date
+08:15 that these security patches
+are commonly pushed out.
+08:18 But if you happen to see
+log information showing
+08:21 that patches or applications are
+being installed at times when
+08:25 you would not expect
+them to be there,
+08:27 this may be a case of
+out-of-cycle logging.
+08:30 We see this quite a
+bit with firewalls
+08:32 because firewalls tend to
+record every single traffic
+08:35 flow and all of the details
+associated with those traffic
+08:38 flows.
+08:39 This means that we can look
+at every bit of traffic
+08:42 traversing that
+firewall to understand
+08:44 what was sent at any
+particular time of the day.
+08:47 And if we're
+examining the firewall
+08:48 logs and notice that
+some information
+08:50 is being transferred at an
+unusual time frame, that
+08:53 may indeed be an out-of-cycle
+logging and an indicator
+08:57 of compromise.
+08:58 The attackers also
+know that there
+09:00 are extensive logs being
+stored on operating
+09:03 systems, workstations,
+firewalls, and other devices.
+09:06 Because of this,
+attackers will very often
+09:08 delete log information
+in order to hide the fact
+09:11 that they were on that system.
+09:13 Each time the attacker
+authenticates, transfers files,
+09:16 sends data through a firewall,
+or accesses a server,
+09:20 they will most likely be a log
+associated with those actions.
+09:24 This is why it's a
+good best practice
+09:26 not only to create reports
+based on that log information,
+09:29 but to also set up notifications
+if any of that log information
+09:33 is missing.
+09:34 This would give you
+some type of indication
+09:36 that there might be a compromise
+occurring on your network.
+09:40 And a very clear
+indicator of compromise
+09:43 is when suddenly, your private
+organizational data is suddenly
+09:47 made available on the internet.
+09:49 It's very possible
+for an attacker
+09:51 to gain access to
+all of your systems,
+09:53 exfiltrate all of your
+sensitive information,
+09:56 and you have no idea that any of
+that data was even transferred,
+09:59 at least not until
+that data suddenly
+10:02 appears on the internet,
+and everyone can now
+10:05 view this sensitive information
+that normally would only
+10:08 be private to your company.
+10:10 This is sometimes done in
+conjunction with ransomware.
+10:13 The attackers will embed
+ransomware in your environment
+10:16 and encrypt all of that
+data on your systems.
+10:18 But before doing
+that, the attackers
+10:21 will send all of that sensitive
+information to their servers.
+10:24 They'll then inform
+the victim that they're
+10:26 expecting a payment so that they
+can send the decryption key.
+10:29 And if you don't
+send any payment,
+10:31 they'll start releasing
+your private information
+10:34 to the public.
+10:35 Sometimes, this
+information will suddenly
+10:37 appear on a server
+that's publicly
+10:39 available on the internet.
+10:40 Researchers will then need
+to go through the data
+10:43 to see if they can discover
+where this information was
+10:45 stolen from and contact
+the original owner.

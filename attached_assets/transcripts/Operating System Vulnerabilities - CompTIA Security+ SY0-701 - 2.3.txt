@@ -1,0 +1,182 @@
+00:02 One of the things
+you'll constantly
+00:04 hear security
+professionals discuss
+00:05 is the need to keep operating
+systems patched to the latest
+00:09 versions.
+00:10 That's because operating systems
+are foundational computing
+00:13 platforms, and everybody is
+running an operating system.
+00:16 From the perspective
+of an attacker,
+00:18 this makes it a very
+attractive place
+00:21 to start looking
+for vulnerabilities.
+00:23 And by keeping your
+operating system up to date,
+00:25 you can close any of these
+known vulnerabilities.
+00:29 One of the challenges associated
+with these operating systems
+00:32 is that they are
+remarkably complex.
+00:34 Windows 11 is estimated
+to have tens of millions
+00:38 of lines of code.
+00:39 And the more code you have
+in an operating system,
+00:42 the more opportunity
+for security
+00:44 vulnerabilities to appear.
+00:45 So if you think about
+it, the operating system
+00:47 that you're using
+right now contains
+00:50 many different security
+vulnerabilities,
+00:52 but we just don't know what
+those vulnerabilities are yet.
+00:55 Researchers and attackers will
+find these vulnerabilities.
+00:58 They'll be reported to the
+manufacturer of the software.
+01:01 They'll create a
+patch and an update,
+01:03 and we'll install that
+patch on our systems.
+01:06 In the case of
+Microsoft Windows,
+01:08 we receive updates of that
+operating system every month,
+01:11 specifically on what
+we call Patch Tuesday.
+01:13 This is the second
+Tuesday of each month.
+01:16 Microsoft will release
+entire sets of patches
+01:19 on that single day of the month.
+01:21 And then security
+professionals will
+01:23 begin testing and deploying
+those patches to their systems.
+01:26 Let's look at what a normal
+Patch Tuesday might look like.
+01:30 We'll look at the
+Tuesday of May 9, 2023.
+01:33 And in that update,
+Microsoft released
+01:35 almost 50 separate
+security patches
+01:37 for Microsoft Windows operating
+systems and other applications.
+01:41 This single set
+of patches for May
+01:43 resolves a number of different
+security vulnerabilities.
+01:47 This pack includes
+eight Elevation
+01:49 of Privilege Vulnerabilities,
+four Security Feature Bypass
+01:52 Vulnerabilities, 12 Remote
+Code Execution Vulnerabilities,
+01:56 and so on.
+01:57 Although this seems like a
+large number of vulnerabilities,
+02:00 and it is a large number
+of vulnerabilities,
+02:02 the previous Patch
+Tuesday, in April of 2023,
+02:06 had almost 100 different
+vulnerabilities
+02:09 that were patched.
+02:10 If you'd like to see the
+latest set of patches
+02:12 available for your
+Windows operating system,
+02:14 you can visit the Microsoft
+Security Response Center
+02:17 at MSRC.microsoft.com.
+02:21 There are a number
+of best practices
+02:22 you may want to put
+in place when it comes
+02:24 to operating system updates.
+02:26 The first is that you should
+always plan on updating.
+02:29 When that monthly update
+occurs or an on-demand update
+02:33 occurs at some
+other time, you need
+02:35 to be sure to patch
+that version of software
+02:37 as quickly as possible.
+02:38 Once a previously unknown
+vulnerability is suddenly
+02:42 announced to the
+world, the attackers
+02:43 will start looking for
+ways to reverse engineer
+02:46 that particular
+vulnerability so they
+02:48 can use it against
+other operating systems.
+02:51 If you get your system
+patched before they're
+02:53 able to create attack
+code, then your system
+02:56 will be safe from any
+subsequent attacks.
+02:58 If you're updating
+a system at home,
+02:60 you may just want to make
+sure you have a backup,
+03:02 and you can perform the patch.
+03:04 But in very large and
+complex environments
+03:06 containing hundreds or
+thousands of devices,
+03:08 you may want to perform a test
+before deploying this patch
+03:12 into a production environment.
+03:14 This ensures that the patch
+that you're going to deploy
+03:16 doesn't in some
+way break something
+03:18 else with the operating system.
+03:20 Sometimes, these patches can
+be automatically installed
+03:23 behind the scenes and no
+other work is required.
+03:26 But there are some
+patches, especially
+03:28 those that are built into the
+core parts of the operating
+03:30 system, that may require
+you to reboot the system
+03:33 to be fully patched.
+03:35 In that particular
+case, you want
+03:36 to make sure that you've
+saved all your data,
+03:38 and then you can
+reboot the system.
+03:40 And of course, even with
+all of the precautions
+03:42 and testing that
+you put in place,
+03:44 you may still find
+that there are
+03:46 problems that occur
+after this patch has
+03:48 been put into production.
+03:49 That's why it's so
+important to have a backup.
+03:51 So if you need to go back
+to the configuration prior
+03:54 to the patch installation,
+you can easily
+03:56 do that using your
+known good backup.

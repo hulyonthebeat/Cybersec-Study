@@ -1,0 +1,421 @@
+00:02 I'm James Messer.
+00:03 And welcome to Professor
+Messer's SY0-701 Security+
+00:08 Training Course.
+00:09 In this video, I'll give you
+an overview of this training
+00:11 course and give you an idea of
+what to expect in this course
+00:15 as we go forward.
+00:16 If you're working towards
+your Security+ certification,
+00:19 then you're probably already
+aware that CompTIA is one
+00:22 of the largest certification
+bodies in the world.
+00:25 And if you're working in
+information technology
+00:27 or you're looking to get a
+job in information technology,
+00:30 then you're probably familiar
+with their A+, Network+,
+00:34 Security+, and many of their
+other industry certifications.
+00:38 And of course, if you're
+working towards a career
+00:40 in cybersecurity, IT security,
+or any of those related fields,
+00:45 Security+ is a great
+place to start.
+00:47 You might also find that many
+organizations require you
+00:50 to have a Security+
+certification to work for that
+00:53 organization.
+00:54 This is especially true
+for governmental agencies
+00:57 or very large
+corporations that have
+00:59 an emphasis in cybersecurity.
+01:01 But even if you're not
+required to earn a Security+
+01:05 certification for your job,
+this can still provide you with
+01:08 a great deal of personal
+knowledge and satisfaction.
+01:11 CompTIA stands for the
+Computing Technology Industry
+01:14 Association, and they
+are the largest provider
+01:17 of independent certifications
+in the IT industry.
+01:21 There are a number
+of organizations
+01:23 that are part of CompTIA, and
+these include IT resellers,
+01:27 distributors, manufacturers,
+and other organizations
+01:30 that have key technologies
+associated with the IT field.
+01:34 The CompTIA certifications are
+recognized in over a hundred
+01:37 countries, and you'll
+find that the exam is
+01:39 available in many
+different languages.
+01:42 If you're looking for Security+
+course from someone who has
+01:45 been in the IT industry and
+worked in cybersecurity,
+01:48 then you're in the right place.
+01:50 My IT experience ranges from
+supercomputer operations,
+01:53 software engineering, network
+analysis, and ultimately
+01:57 cybersecurity
+systems engineering.
+01:59 I'm also a training
+course author
+02:01 and publisher with many
+different courses available.
+02:04 And of course I have
+A+, Network+, Security+,
+02:07 and many other IT
+industry certifications.
+02:10 The version of the Security+
+exam that we're going to talk
+02:14 about in this course is the one
+that was released on November
+02:17 the 7th of 2023, and it's
+labeled with a version number
+02:21 of SY0-701.
+02:24 If you're working to
+take the SY0-701 exam,
+02:28 then you should be sure that
+all of your study materials
+02:30 have been specifically written
+for this version of the exam.
+02:34 Depending on when you're
+watching this video,
+02:36 you might want to go
+to the CompTIA website
+02:38 and verify that the
+SY0-701 is still the most
+02:42 current version of this exam.
+02:44 If there's a newer version
+of the exam available,
+02:47 you might want to come back to
+the Professor Messer website
+02:49 and look for the most updated
+version of this course.
+02:53 You'll also find that
+this course consists
+02:55 of over 120 different videos.
+02:58 I've taken all of the topics
+from the exam objectives
+03:01 and created bite-sized
+videos so that you
+03:03 can find exactly
+what you're looking
+03:05 for learn that piece
+of information,
+03:07 and then you can decide
+to watch another video
+03:10 or come back later and
+continue your studies.
+03:13 This is also a complete course
+for the SY0-701 Security+ exam.
+03:18 We haven't left out
+any information,
+03:20 and all of our
+videos are written
+03:22 to correlate exactly with
+the CompTIA exam objectives.
+03:25 The videos I make available
+are not a subset of the videos.
+03:29 I don't hide anything
+behind a paywall.
+03:31 And you'll find
+that every minute
+03:33 of every video in this
+course is available for you
+03:35 to watch for free on YouTube.
+03:37 The goal in this course
+and all of the courses
+03:40 that we create at
+Messer studios is
+03:42 to give you your first job in IT
+or get you a better job in IT.
+03:46 Earning these industry
+certifications
+03:48 can help with your overall
+professional development
+03:50 and ultimately provide
+you with more flexibility
+03:53 for higher-paying
+jobs in the future.
+03:56 There's nothing
+special you have to do
+03:57 to gain access to these videos.
+03:59 All of these videos are
+fully indexed on my website,
+04:02 and you can watch
+them for free online.
+04:05 One of the things
+that I also provide
+04:06 is an offline version
+that you can purchase
+04:09 so that if you wanted to
+download every video and all
+04:12 of the audio files
+associated with this course,
+04:14 they're available on
+my website for a fee.
+04:17 We also make additional study
+materials such as course notes
+04:20 and practice exams,
+and you can also
+04:22 find out about those
+on my website as well.
+04:25 To watch the videos
+or learn more
+04:27 about these additional
+training materials,
+04:29 visit our website at
+professormesser.com.
+04:32 To earn your Security+
+certification,
+04:34 you take a single exam.
+04:36 This exam is 90
+minutes long and you
+04:38 can get a maximum
+of 90 questions,
+04:40 although you could get
+fewer than 90 questions
+04:43 during your exam.
+04:44 The scoring system
+for this exam may
+04:46 be different than what you
+might be accustomed to.
+04:48 It's on a scale from 100 to
+900, and you need to score a 750
+04:53 to pass your exam.
+04:55 There are five areas
+of focus for this exam.
+04:58 CompTIA refers to
+these as domains.
+05:00 Domain 1.0 is the General
+Security Concepts,
+05:04 and it's 12% of your exam.
+05:06 Domain 2 is Threats,
+Vulnerabilities,
+05:09 and Mitigations, and that is 22%
+of the exam that you'll take.
+05:13 Security architecture
+is domain 3.
+05:16 That is 18% of your exam.
+05:18 Security Operations is domain 4.
+05:20 That is 28% of your exam.
+05:23 And domain 5 is Security Program
+Management and Oversight,
+05:26 and that makes up
+20% of your exam.
+05:30 A majority of the questions
+that you'll get on your exam
+05:33 are multiple choice
+questions where
+05:35 you'll get a single question
+and multiple answers
+05:38 to select from.
+05:39 That's obviously
+very straightforward.
+05:41 You can choose A, B,
+C, or D, and if you
+05:43 get the right answer, then you
+earn points for that question.
+05:46 But CompTIA also asks
+other types of questions,
+05:49 and you may get a handful
+of these questions
+05:51 at the very beginning
+of your exam.
+05:53 These are questions
+that might be matching,
+05:56 drag and drop, sorting, or some
+other type of question format.
+06:00 CompTIA refers to these as
+performance-based questions,
+06:04 and they require you
+to perform a task
+06:06 or complete some other
+type of process that's
+06:09 different than a typical
+multiple choice question.
+06:13 To be able to answer
+these multiple choice
+06:15 questions or
+performance-based questions,
+06:17 you'll need to know the
+content that comes directly
+06:20 from the CompTIA
+exam objectives,
+06:21 and these videos step
+through every single bullet
+06:24 that's in those
+objectives to be sure
+06:26 that you know exactly
+what's expected to you
+06:28 when you walk into
+the exam room.
+06:31 Those official objectives
+are free for you to download,
+06:34 and they are a wealth
+of information.
+06:36 You can get a link from them
+directly at comptia.org.
+06:39 I have links on the
+Professor Messer website
+06:42 that will lead you also to the
+correct pages on the CompTIA
+06:45 website.
+06:46 Once you have those
+exam objectives,
+06:47 you can put them side
+by side with our videos
+06:50 and step through
+each video at a time
+06:52 to cover every topic
+from the objectives.
+06:55 I also recommend that
+you get a good book.
+06:57 We have some choices that
+might be good for you
+06:59 on the Professor Messer website.
+07:01 And get plenty of hands-on
+so you can try out
+07:04 some of these different ideas
+and techniques in your own time
+07:07 using your own system.
+07:09 And before you walk
+into your actual exam,
+07:12 you might want to step through
+a series of practice exams.
+07:14 And we have plenty of practice
+exams on the Professor Messer
+07:17 website for you to go through.
+07:20 You'll notice that the exam
+objectives from CompTIA
+07:22 are numbered by domain
+and sub-domain numbers.
+07:25 And my videos are numbered
+exactly the same way,
+07:29 which makes it very easy for you
+to look at a topic in the exam
+07:32 objectives and immediately find
+the right video that correlates
+07:35 back to those topics.
+07:36 If you're using a
+third-party book,
+07:38 it's very common
+that there would
+07:40 be an appendix for
+cross-reference,
+07:42 or they may give you a
+list of the exam objectives
+07:45 at the very beginning
+of a chapter.
+07:47 That makes it very easy
+for you to correlate what's
+07:49 in your book with the
+appropriate videos
+07:51 to watch for that topic.
+07:53 We've designed this
+course so that you
+07:54 can start at the beginning
+and watch all the way through.
+07:57 Or if you're reading
+a book or need
+07:59 to find a particular topic, you
+can easily jump into a video,
+08:02 learn exactly what
+you need to learn,
+08:04 and jump right back out again.
+08:06 You can use the
+technique that works
+08:07 best for your style of study.
+08:09 There are two different
+ways to take your exam.
+08:12 You could either take
+it at a testing center
+08:14 or you can take it at home.
+08:15 There are advantages and
+disadvantages to both,
+08:17 so you should find the method
+that works best for you.
+08:20 A third-party testing
+center is usually
+08:23 a training center, a community
+college, or something
+08:26 very similar, and they have
+inside of their facility
+08:29 a training room specifically
+set up to provide these exams.
+08:33 That means all you have to
+do is register for your exam
+08:36 and show up at the right
+time at the testing center,
+08:38 and they'll take care of
+everything from there.
+08:41 CompTIA wants you to have as
+secure a testing environment
+08:44 at home as they can provide
+in a testing center,
+08:47 so be sure to check the CompTIA
+website so that you know
+08:49 the rules and
+regulations when you're
+08:51 taking an exam in your home.
+08:54 That's everything you
+need to get started.
+08:56 And you can check
+the Professor Messer
+08:57 website for books, training
+videos, and so much more.
+09:01 Whether you're stepping
+through our comprehensive video
+09:03 training course, you're looking
+through our course notes
+09:06 or practice exams,
+everything you
+09:08 need to be successful
+for this exam
+09:10 is available at
+professormesser.com.
+09:13 As I mentioned earlier, you'll
+also want the exam objectives,
+09:16 and I have a link
+to the website from
+09:19 professormesser.com/objectives.
+09:22 We also maintain an
+amazing community
+09:24 of people that are working
+towards their certifications.
+09:27 You'll find our Discord
+chat is available
+09:30 at professormesser.com/discord.
+09:32 And if you'd like to have
+some fun with your studies,
+09:34 join us for our
+monthly study groups
+09:36 where I ask you questions that
+come from the exam objectives.
+09:39 And you'll have an opportunity
+to ask questions of me
+09:42 regarding the exam,
+technology, or anything else
+09:45 that you'd like to ask.
+09:46 We'll be with you for every
+step of your Security+ studies,
+09:49 and we wish you the best with
+your certification efforts.
+09:52 We'll see you in the next video.

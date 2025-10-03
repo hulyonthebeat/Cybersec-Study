@@ -1,0 +1,526 @@
+00:02 If you take a look around
+your network, your servers,
+00:05 and other devices, you
+may find opportunities
+00:07 to make those devices just
+a little bit more secure.
+00:10 And in this video, we'll
+go through a number
+00:12 of hardening techniques.
+00:14 Let's start with a server.
+00:15 The system hardening refers
+to the operating system
+00:19 that's running on this server.
+00:20 Operating systems like Windows,
+Linux, macOS, and others
+00:24 are very different.
+00:26 But there are some
+best practices
+00:27 to ensure that these operating
+systems remain secure.
+00:31 One of the first,
+most significant steps
+00:33 for keeping these
+systems hardened
+00:35 is to always apply
+the security updates.
+00:38 These would be updates
+to the operating
+00:40 system and security
+patches that are usually
+00:43 included with those.
+00:44 Manufacturers like Microsoft
+will release these patches
+00:47 every month, and
+other manufacturers
+00:49 follow a similar schedule.
+00:51 You should also make
+sure that the user
+00:53 accounts on these
+systems are well secured.
+00:56 One of the ways to do that
+is with a password policy.
+00:58 You could set a rule that
+says that there should
+01:01 be a certain minimum
+password length,
+01:03 and there should be a
+certain complexity associated
+01:06 with those passwords.
+01:07 For example, your
+password should
+01:09 be at least eight characters
+long, and the password
+01:12 itself should include
+uppercase characters,
+01:14 lowercase characters, numbers,
+and special characters.
+01:18 Another good idea is
+to have limited access
+01:20 for these accounts.
+01:21 Not every account on the system
+should be an administrator.
+01:24 And each individual
+user account should only
+01:26 have the rights and permissions
+necessary for that user
+01:29 to do their job.
+01:30 If you're accessing this
+device across the network,
+01:33 it's also a good best practice
+to limit who may have access
+01:36 to this particular system.
+01:38 You might include
+an IP address range
+01:40 that's permitted to
+access this server.
+01:42 And if someone tries to access
+this server from a different IP
+01:45 address, they would
+be denied access.
+01:48 And of course, it's always
+good to monitor and secure
+01:50 the system with
+antivirus, anti-malware,
+01:53 or some other type of
+endpoint detection.
+01:56 Another good
+hardening technique is
+01:58 to encrypt any data
+that you would like
+01:60 to protect on these systems.
+02:02 One way to do this is with
+the file system itself.
+02:04 You can select individual
+files or folders
+02:07 and tell the operating
+system to only encrypt
+02:10 that specific data.
+02:11 This is easily done using things
+like the Windows Encrypting
+02:14 File System, or EFS.
+02:16 If you would like to secure
+the entire drive with operating
+02:20 system, user documents,
+and anything else that's
+02:23 stored on this
+system, you might want
+02:24 to use FDE, or Full
+Disk Encryption.
+02:28 This does encrypt
+everything that is
+02:30 stored on a particular volume.
+02:32 And you can do this
+with built-in tools
+02:34 like Windows BitLocker or the
+FileVault utility in macOS.
+02:38 And if you're communicating
+between devices
+02:40 across the network,
+you might also
+02:42 encrypt all of your
+network traffic.
+02:44 This can be done using a
+Virtual Private Networking
+02:47 option, or VPN.
+02:48 And the applications
+that you're using
+02:50 may have encryption built into
+those applications already.
+02:53 For example, if you're
+connecting to other devices
+02:56 from your browser, you're
+probably using HTTPS
+02:59 on that address bar.
+03:01 And that encrypts all of the
+data between that browser
+03:03 and the web server.
+03:05 It's common these
+days for people
+03:06 to have two, three,
+or even more devices
+03:09 that they might use
+throughout the day.
+03:11 And we also need
+to think about how
+03:13 to harden each of these
+individual user endpoints.
+03:16 We're of course
+concerned about attacks
+03:18 that may be inbound to
+any of these devices.
+03:21 There could be someone on
+the internet trying to access
+03:23 those devices directly.
+03:24 If a device does become
+infected with malware,
+03:27 it's possible that
+that malware may
+03:29 try to attack other systems
+using the user workstation
+03:33 as the starting point.
+03:34 We need to think about
+the type of security
+03:36 that we might put on a desktop
+computer, a laptop computer,
+03:40 or even the mobile
+tablets or mobile phones.
+03:43 All of these are probably
+running different operating
+03:45 systems, using
+different applications,
+03:47 and we need to apply
+the proper security
+03:49 for each individual platform.
+03:51 And of course, there's never
+one single option or button
+03:54 to push to enable
+or disable security.
+03:57 You need to use many different
+types of security tools
+03:60 and utilities, and all
+of those work together
+04:02 to provide defense in depth.
+04:05 It's estimated that there are
+over 1 million malware variants
+04:09 created every day.
+04:10 To address this
+scalability problem,
+04:12 the industry is focusing
+on the next generation
+04:15 of malware detection
+through an EDR.
+04:18 This stands for Endpoint
+Detection and Response.
+04:22 EDR can certainly
+recognize known malware
+04:24 and vulnerabilities
+based on a signature.
+04:27 But it goes beyond signatures
+to provide additional security.
+04:30 For example, the EDR could
+use behavioral analysis--
+04:33 watching what the
+user does, watching
+04:35 what the applications
+do, and identifying
+04:38 when something malicious may
+be occurring even though it
+04:41 may not have a signature
+for that particular piece
+04:44 of malware.
+04:45 EDR might also include
+machine learning
+04:47 for rapid identification of
+malware and malicious software.
+04:50 And process monitoring
+can constantly
+04:53 watch all of the processes
+running on your system.
+04:55 And if a new process suddenly
+began on your system,
+04:58 EDR can recognize
+that process and begin
+05:01 monitoring it for any type
+of malicious activity.
+05:04 EDR also has the ability
+to go much further than a
+05:08 traditional antivirus or
+anti-malware application.
+05:11 For example, the EDR itself
+can perform root-cause analysis
+05:15 on the threats that it's seeing.
+05:17 Once EDR recognizes something
+that could be malicious
+05:20 it begins performing
+additional studies
+05:23 on what that particular
+process might be.
+05:25 And after doing
+some research, it
+05:27 can make a decision
+on whether that
+05:29 is something that is
+malicious or something that
+05:31 should be allowed.
+05:32 And once malicious
+code is recognized,
+05:34 the EDR itself can
+immediately take action.
+05:38 You don't need to wait for a
+technician or a helpdesk ticket
+05:41 to be created.
+05:42 Instead, EDR will isolate the
+system, quarantine that threat,
+05:46 and even roll back
+to a previous config
+05:48 to remove that virus
+from the system.
+05:50 This entire process
+can be automated
+05:52 through the use of an
+Application Programming
+05:55 Interface, or API,
+so the EDR can
+05:57 perform all of its functions
+autonomously and then report
+06:01 all of that information back to
+a central management console.
+06:05 It's very common
+these days to have
+06:06 a host-based firewall running
+on your operating system.
+06:09 This is a
+software-based firewall
+06:11 that runs behind the scenes.
+06:13 And it provides a way
+to allow or disallow
+06:15 certain traffic flows
+both inbound and outbound
+06:18 from your system.
+06:19 Since this
+software-based firewall
+06:21 is sitting on your
+operating system itself,
+06:23 it gets to see all of
+the data before or after
+06:26 encryption has occurred.
+06:27 So it has complete visibility
+to what might be going on.
+06:30 And it can decide
+which processes
+06:32 should be allowed to
+communicate on the network
+06:35 and which processes
+should be blocked.
+06:37 This is also a great
+place to monitor
+06:39 for unknown processes that
+may have been launched because
+06:42 of malware or some type
+of security vulnerability.
+06:45 And if the host-based firewall
+sees something unusual,
+06:48 it can be configured
+to automatically block
+06:50 that traffic until
+administratively
+06:52 approved by the user.
+06:54 This software-based
+firewall is running
+06:56 on each individual
+system, but it
+06:58 can be managed from
+one central console.
+07:01 It's very common to
+look for known attack
+07:03 types on the network by running
+an intrusion prevention system.
+07:07 But there are also host-based
+intrusion prevention systems
+07:10 that can provide
+this type of security
+07:12 on each individual device.
+07:14 This is often
+built into your EDR
+07:17 or your anti-malware software.
+07:19 And it watches all
+of the traffic that
+07:21 is inbound to your system
+to look for anything that
+07:23 might be a known vulnerability.
+07:26 The Host-Based IPS,
+or HIPS, can also
+07:28 secure application
+configurations
+07:31 and operating system configs.
+07:32 And it can look for and
+verify any inbound updates
+07:36 for securing that system.
+07:38 We commonly associate
+intrusion prevention
+07:40 with looking for some
+type of malicious action.
+07:43 So this might be something
+based on signatures
+07:46 that are stored in the IPS.
+07:47 It might be based on heuristics
+or behavioral changes.
+07:51 Since the IPS is on the
+operating system itself,
+07:54 it can extend this visibility
+into the way the operating
+07:57 system is working.
+07:59 For example, if
+the host-based IPS
+08:00 recognizes a buffer overflow
+or registry change or perhaps
+08:05 some files were modified in the
+core Windows operating system
+08:08 folder, it can send an alert and
+block that particular process
+08:12 from continuing.
+08:13 Each time you install an
+outward-facing service
+08:16 on a server or
+workstation, ports
+08:19 are opened inside of
+the operating system.
+08:21 And those ports can be
+accessed across the network.
+08:24 Ideally, you should close
+as many of these ports
+08:27 as possible.
+08:28 Each one of those ports is an
+opportunity for an attacker
+08:31 to find a vulnerability that
+would allow them to gain access
+08:34 to that system.
+08:35 This control of open
+ports can certainly
+08:37 be done on the server
+or workstation itself.
+08:41 You can also install
+a firewall to provide
+08:43 this port-based protection.
+08:44 Ideally, you could even use
+a next-generation firewall
+08:47 to provide much more granularity
+of not just the port number
+08:51 but the service that's
+using that port number.
+08:54 Sometimes these ports are
+opened without the knowledge
+08:57 of the end user.
+08:58 When you initially install an
+operating system or you install
+09:01 additional applications
+onto that operating system,
+09:04 you could be unknowingly
+opening ports in that system.
+09:08 And there are cases
+that I've documented
+09:10 that show an application
+manufacturer saying that you
+09:13 can install this application.
+09:15 But once this
+application is installed,
+09:17 you need to open port
+0 through 65,535.
+09:22 This would effectively
+open every port
+09:24 on that particular server, which
+would certainly not be the best
+09:28 practice for a secure system.
+09:30 If you see an example
+like this for software
+09:32 that you're installing, it's
+not because the software needs
+09:35 to have all of these ports
+open, but they'd rather not
+09:38 be called if there happens
+to be an issue communicating
+09:41 across the network to the port
+number used by the application.
+09:45 And if you're not sure
+which ports are open
+09:47 and which ports are
+closed on your system,
+09:49 you can run a scan.
+09:50 Nmap is a great tool for
+scanning available port numbers
+09:54 on a system.
+09:55 And after a few
+minutes, it can give you
+09:56 a great deal of information
+about exactly what ports
+09:59 might be open on an
+individual system.
+10:02 If you install a router, a
+switch, a firewall, an access
+10:06 point, or almost
+any other device,
+10:08 there will be a
+default configuration
+10:10 screen that allows you to set
+the settings in that device.
+10:14 These management
+interfaces might also
+10:15 be found in applications that
+you've installed on a system.
+10:18 And all of these might
+contain very sensitive data
+10:21 and certainly
+information that would
+10:23 be interesting to an attacker.
+10:25 Normally, when you
+would first log
+10:27 in to one of these
+management consoles,
+10:29 it will prompt you to
+change the password.
+10:31 But not all systems
+provide that prompt.
+10:34 So it's important that you
+manually go into these devices
+10:38 and change the
+default configuration.
+10:40 The attackers can
+very easily find
+10:42 what the default settings are
+for a username and password.
+10:45 And you want to be sure
+that all of your systems
+10:47 are secured against
+that type of attack.
+10:50 And in some cases,
+you can configure
+10:52 multifactor
+authentication or perhaps
+10:54 centralized authentication
+that synchronizes with all
+10:57 the accounts in your network.
+11:00 Every piece of software
+that you use on a system
+11:03 has some type of
+bug inside of it.
+11:06 This may not be a bug
+that you found yet,
+11:08 but eventually you
+may find something
+11:10 that is a security vulnerability
+built into this software.
+11:14 And of course, you
+may have installed
+11:15 tens or hundreds of different
+applications on your system.
+11:18 And each one of
+those applications
+11:20 probably has a different
+process for performing security
+11:24 updates.
+11:25 This makes it very challenging
+to keep these applications up
+11:28 to date and secure
+because you would
+11:29 have to go into every
+single application
+11:32 with their unique
+update process to ensure
+11:35 that everything is always
+running the latest version.
+11:38 Instead, the best practice might
+be to delete any applications
+11:42 that you're no longer using.
+11:44 This would certainly remove
+any security concerns.
+11:46 And if you're not using
+the application anyway,
+11:49 you certainly don't need to
+have it loaded on that system.
+11:52 This is a relatively easy fix.
+11:54 And it allows you to
+remove one more application
+11:57 from the list of
+keeping everything up
+11:59 to date on your system.

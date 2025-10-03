@@ -1,0 +1,149 @@
+00:02 As we've already
+discussed in this course,
+00:04 attackers have many
+things they can
+00:06 do to try to gain
+access to your systems.
+00:08 They might use
+social engineering
+00:10 to trick you into giving up
+access to an area or username
+00:13 and password.
+00:14 Or they might try using default
+credentials that unfortunately
+00:18 may not have been changed on
+newly installed equipment.
+00:21 And of course,
+misconfigurations can easily
+00:23 leave a door open for an
+attacker to walk right
+00:26 into your network.
+00:27 These attacks may require some
+knowledge of the organization
+00:30 or of the users, but they're
+not solely technical attacks.
+00:34 Logging in with
+default credentials
+00:36 or misconfigurations are errors
+that were left by the user
+00:40 and don't require a huge
+amount of technical know how.
+00:43 But if the users
+are not susceptible
+00:45 to social engineering
+techniques,
+00:47 and the device has not
+been misconfigured or left
+00:50 with the default credentials,
+then the attacker
+00:52 needs some other method to
+gain access to those systems.
+00:55 Instead of walking
+in an open door that
+00:58 was left unlocked because
+of default credentials,
+01:00 malicious code requires a
+bit more technical know how.
+01:04 And in this video, we'll look
+at some of the techniques
+01:06 that attackers use
+with malicious code
+01:08 to gain access to your network.
+01:10 When we mention
+malicious code, we
+01:13 are really referring to
+many different methods
+01:15 that could be used to gain
+access to these systems.
+01:18 This malicious code could be
+packaged in an executable.
+01:21 There could be scripts that
+are running on that system.
+01:24 There might be macro
+viruses or Trojan horses
+01:27 or many other methods
+of malicious code
+01:30 that can gain access
+to this system.
+01:32 Because there are so many
+different methods that
+01:34 could be used, we
+have to present
+01:36 a very strong defense
+against any possibility
+01:40 of malicious code.
+01:41 So we might be using
+anti-malware to block
+01:44 executables and perhaps some
+scripts or macro viruses.
+01:47 We have a firewall
+to block traffic
+01:49 that may be known malicious
+passing through your network.
+01:52 We have continuous
+updates and patches
+01:55 that will always close these
+vulnerabilities if a security
+01:58 issue does exist.
+01:59 And of course, we need
+to train our users
+02:02 to use secure computing habits
+so that they don't give people
+02:05 information over the phone
+or click unknown links inside
+02:09 of an email.
+02:10 Malicious code was used with
+the WannaCry ransomware attacks
+02:14 to infect devices that
+were Windows systems that
+02:18 had a vulnerability using SMB,
+or Server Message Block version
+02:23 1.
+02:23 This vulnerability allowed
+for arbitrary code execution
+02:27 so the attacker
+could effectively
+02:28 run any software they'd
+like on a user's machine.
+02:32 This allowed the attacker access
+into the operating system.
+02:35 And from there, they can
+install additional malware
+02:38 to run the ransomware software.
+02:40 Another type of
+malicious code was
+02:42 the one that affected
+British Airways
+02:44 with cross-site scripting.
+02:46 The attackers were
+able to gain access
+02:48 to the British Airways website.
+02:49 And they placed 22 lines of
+malicious JavaScript code
+02:53 on the pages used to check
+out when purchasing a flight.
+02:57 This allowed the attackers to
+start collecting credit card
+02:60 information.
+03:00 And by the time
+this was discovered,
+03:02 approximately 380,000
+victims potentially
+03:05 could have had
+their credit cards
+03:06 stolen for this cross-site
+scripting attack.
+03:09 And another type
+of malicious code
+03:11 was used with the Estonian
+Central Health Database.
+03:14 This is a database for the
+entire country of Estonia.
+03:18 And it was accessed
+using SQL injection
+03:21 as the malicious code.
+03:22 This allowed attackers access
+to the entire database,
+03:25 effectively breaching
+all health information
+03:28 for citizens of Estonia.

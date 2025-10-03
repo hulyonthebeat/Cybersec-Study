@@ -1,0 +1,152 @@
+00:02 One security challenge we
+have in many organizations
+00:05 is port security.
+00:06 This refers to the security on
+the individual interfaces that
+00:11 are on a switch or connections
+to a wireless access point.
+00:15 You may have even
+used port security
+00:16 without even knowing it.
+00:18 If you connect to a
+wired or wireless network
+00:21 and it first prompts you
+for a username and password,
+00:24 you may have taken advantage
+of this type of security.
+00:27 This is a very effective way
+to secure a wireless network,
+00:31 because it provides
+authentication
+00:32 before anybody can
+access the resources
+00:35 on that wireless
+connection, but this is not
+00:38 limited to wireless networks.
+00:39 You can also implement
+port security
+00:41 on traditional switches.
+00:43 Behind the scenes, the protocol
+that allows this port security
+00:47 to operate is called EAP.
+00:49 This is the Extensible
+Authentication Protocol,
+00:52 and it's a framework
+for authentication
+00:54 that can be applied to many
+different types of networks
+00:56 and connections.
+00:57 This means, if you're a
+wireless manufacturer,
+00:60 you can create an
+EAP configuration
+01:03 that works with your
+wireless access point.
+01:05 And if you create
+wired switches,
+01:07 you can enable EAP
+on that wired switch
+01:10 and integrate all
+of them together.
+01:12 The most common integration
+of EAP is with 802.1X.
+01:16 This is an IEE standard that
+manages the authentication
+01:20 process for users and
+devices onto your network.
+01:23 Sometimes you'll hear
+802.1X referred to as NAC
+01:27 or Port-based Network
+Access Control.
+01:30 If you were to plug into
+an available interface
+01:33 that's on a switch, you
+would not be able to access
+01:35 the network that's on that
+switch until you authenticated
+01:38 using 802.1X.
+01:41 EAP and 802.1X work together
+so that you can provide login
+01:45 credentials, and then have those
+credentials provide you with
+01:48 access to the network.
+01:50 You'll often see these used in
+conjunction with other types
+01:53 of authentication protocols,
+or databases, such as, RADIUS,
+01:56 LDAP, TACACS+,
+Kerberos, and others.
+01:60 This is usually a
+process that involves
+02:02 three separate components.
+02:04 One of the components is
+the end user or client.
+02:06 We refer to this device
+as the supplicant.
+02:09 There's also usually a
+switch or access point
+02:12 that you'd like
+to gain access to,
+02:13 we refer to this as
+the authenticator.
+02:16 There's also usually
+a back-end database
+02:18 that contains all of
+these login credentials.
+02:20 This might be an existing
+Active Directory database
+02:22 that you can access
+with Kerberos, or LDAP,
+02:25 or you might have a RADIUS,
+or a tacacs database.
+02:28 We refer to this as the
+authentication server.
+02:31 When the supplicant first
+connects to the network,
+02:33 there's no authentication,
+and the authenticator
+02:35 will not allow any
+access to the network
+02:38 until the authentication
+is complete.
+02:40 Once the authenticator
+sees this initialization,
+02:43 it sends a message
+back to the supplicant
+02:45 asking for login credentials.
+02:47 We refer to this request
+from the authenticator
+02:49 as the EAP request.
+02:52 The supplicant provides
+an EAP response
+02:54 with the name of the device
+trying to access the network.
+02:58 That request is passed
+from the authenticator
+03:01 to the authentication server.
+03:02 And if the authentication
+server is accepting logins,
+03:05 it will send a request back
+to the authenticator asking
+03:08 for additional details that
+can be used for authentication.
+03:12 The authenticator
+sends a request
+03:14 for those additional
+details to the supplicant,
+03:16 and then the supplicant provides
+the credentials required
+03:19 to log in to this network.
+03:21 The final step will be to
+confirm that these login
+03:23 credentials are correct.
+03:25 The authenticator then
+sends those credentials
+03:27 to the authentication server.
+03:29 And if the username and password
+and other login credentials
+03:32 match, the authentication
+replies with successful login
+03:36 and tells the authenticator
+to allow that user
+03:38 access to the network.

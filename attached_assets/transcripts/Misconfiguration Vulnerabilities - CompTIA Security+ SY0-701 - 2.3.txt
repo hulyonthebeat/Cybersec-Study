@@ -1,0 +1,285 @@
+00:02 One very easy way
+to get your data
+00:04 into the hands of
+the attacker is
+00:06 to simply leave all of
+the information sitting
+00:09 in an open area of the internet.
+00:11 Surprisingly, this happens
+very often on the internet,
+00:14 so much that the
+attackers will use
+00:16 this as a method
+of reconnaissance
+00:18 to see if someone may have put
+some data on a cloud service
+00:21 and simply forgotten
+to secure it.
+00:24 They know that
+eventually, they're
+00:25 going to run across some data
+that someone forgot to secure.
+00:29 And from there, they can easily
+download it and disseminate it
+00:32 to others on the internet.
+00:33 A popular example of this
+occurred in June of 2017,
+00:37 when 14 million
+Verizon records were
+00:40 found on the internet, open
+and available to be downloaded.
+00:44 A third party had
+left an Amazon S3
+00:47 data repository open without any
+type of passwords or security.
+00:51 Fortunately, this
+information was
+00:53 found by a researcher
+and not an attacker.
+00:56 So they were able to close this
+particular security loophole
+00:60 and confirm that no
+one else had downloaded
+01:02 any of this information.
+01:04 Although this story
+turned out to be rather
+01:06 insignificant for the 14 million
+records that were exposed,
+01:10 there are many other
+examples of information
+01:12 being made public
+on the internet
+01:14 without the intention
+of the data owner.
+01:18 Another security challenge is
+with unsecured admin accounts.
+01:21 This, in the Linux world,
+is the root account.
+01:24 In Windows, this is the
+administrator account.
+01:27 And sometimes, we refer to
+both of these as the superuser
+01:30 account.
+01:31 Usually, there are methods built
+into the operating system that
+01:34 would prevent you from creating
+a root or administrator account
+01:38 with no password on it at all.
+01:40 But unfortunately,
+administrators
+01:42 will often assign a very
+easy to guess password
+01:45 to the root account, a
+password like "123456"
+01:48 or "ninja" or "football,"
+which makes it very
+01:52 easy for an attacker to brute
+force a password on this root
+01:55 account.
+01:56 A good best practice is
+to completely disable
+01:59 the ability to log in with
+the administrator account.
+02:03 This means you would first have
+to log in with your normal user
+02:06 account and then use an elevated
+access by using the su or sudo
+02:11 option to be able to get
+a root account access.
+02:14 This is very similar in
+Windows, where you would log in
+02:17 with your user account.
+02:18 But if you needed to run
+something with elevated access,
+02:21 you would use the
+Windows feature
+02:23 to run as administrator.
+02:26 Ideally, you should
+have very few accounts
+02:28 that have root or
+administrator access.
+02:30 This would certainly limit
+the scope of an attack
+02:32 and make it much
+harder for an attacker
+02:34 to even find an administrator
+account that they could then
+02:37 compromise.
+02:39 So far in this
+course, we've talked
+02:40 quite a bit about encryption,
+encryption algorithms, and ways
+02:44 that we can protect
+data when we're
+02:45 sending it across the network.
+02:47 But this encryption
+isn't going to help
+02:48 very much if we
+use protocols that
+02:50 don't take advantage of any of
+these encryption technologies.
+02:54 Protocols such as Telnet,
+FTP, SMTP, and IMAP
+02:58 send all of their traffic
+across the network in the clear.
+03:02 You would need to use the secure
+versions of these protocols
+03:05 to be able to enable encryption
+and other security features.
+03:09 One way to tell
+if the data you're
+03:10 sending across the network
+is secure or insecure
+03:14 is to simply perform
+a packet capture.
+03:16 I have the results of a packet
+capture on the screen here.
+03:19 And you can read
+everything that is listed
+03:22 in this particular packet.
+03:23 And we know that we
+can read everything
+03:25 because right at
+the top, you can
+03:27 see that the protocol that we're
+using is HTTP and not HTTPS.
+03:33 This means we can see
+information about which version
+03:35 of browser is being used, the
+referral URLs, information
+03:39 about the cookies, and any other
+information that's transferred
+03:42 between these two devices.
+03:44 This is something that a quick
+packet capture in Wireshark
+03:47 can easily display
+in the clear data.
+03:50 And it might prompt you to
+use more secure protocols,
+03:52 such as SSH, SFTP,
+HTTPS, and others.
+03:57 This is a picture taken
+at DEFCON 22, which
+04:00 is a security conference.
+04:01 At this conference,
+they are constantly
+04:03 monitoring the traffic going
+across their wireless networks.
+04:06 And if there are any insecure
+protocols, such as HTTP, IMAP,
+04:11 or POP3, they will pull the
+data out of those frames,
+04:15 show you the email
+addresses, part
+04:17 of the passwords associated
+with this transaction,
+04:20 the IP addresses,
+and other information
+04:23 that was sent over the
+network in the clear.
+04:25 They refer to this as
+the "wall of sheep."
+04:28 And you can see that
+there's a lot of details
+04:31 that are listed when you
+send this information
+04:33 across the network
+without any encryption
+04:36 or additional security.
+04:38 If you've connected a device to
+the network for the first time,
+04:41 you were probably prompted
+for a username and password.
+04:44 And of course, there is a
+default username and password
+04:47 for all of these devices.
+04:48 Some of these
+devices will prompt
+04:50 you to change the password
+the first time you log in.
+04:53 But a great deal of devices
+have no security associated
+04:57 with the username or password.
+04:58 There's a botnet that takes
+advantage of these default
+05:02 accounts.
+05:02 It has a list of all of
+the default account names
+05:05 and passwords for every
+Internet of Things,
+05:08 or IoT, device that
+you can think of.
+05:10 There are more than 60
+default configurations
+05:13 that this will look for on your
+network, including cameras,
+05:16 routers, doorbells,
+garage door openers,
+05:18 and anything else that
+connects to the network.
+05:21 If this botnet finds one of
+these devices with the default
+05:24 credentials, it's able to
+gain access to that device
+05:27 and then provide the attacker
+with information on where
+05:30 they can connect as well.
+05:32 This is also
+software that anyone
+05:34 can run because the
+Mirai botnet has
+05:36 been released as open source.
+05:38 So both researchers
+and attackers
+05:40 are using this
+open source botnet
+05:42 to identify places where the
+default credentials may still
+05:46 be in use.
+05:48 Each time you enable an
+inbound service on a server,
+05:51 you are opening a port number.
+05:53 That port number
+is used by someone
+05:55 on the outside to gain access
+to that specific application.
+05:59 This process of
+opening port numbers
+06:01 is effectively giving someone
+a little bit of access
+06:04 into a section of your server.
+06:06 So it's important to limit
+the number of open ports
+06:09 that might be
+accessible by others.
+06:12 We will often manage
+this type of access
+06:14 to port numbers using
+something like a firewall.
+06:17 This gives us the option of
+allowing or disallowing access
+06:20 to a specific port number
+on a specific IP address.
+06:24 Unfortunately, this also adds
+a level of complexity that
+06:27 might cause a security issue.
+06:29 These firewall rule sets
+tend to be relatively large.
+06:32 And it's very easy to
+accidentally provide access
+06:36 to a specific IP
+address or port number.
+06:38 This means that the
+firewall administrator
+06:41 may have enabled access to a
+device that normally should not
+06:44 be accessible.
+06:45 And of course, if it's open, the
+attackers are bound to find it.
+06:49 This is why we should always
+schedule periodic audits
+06:52 to make sure that our firewall
+rule base is in good shape
+06:55 and we're limiting the
+number of open ports
+06:57 available on our network.

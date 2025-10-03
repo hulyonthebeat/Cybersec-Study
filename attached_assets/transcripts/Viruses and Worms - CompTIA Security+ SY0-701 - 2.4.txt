@@ -1,0 +1,254 @@
+00:02 Just like a virus inside
+of the human body,
+00:05 a virus inside of
+a computer is one
+00:07 that's able to replicate itself
+from one computer to another.
+00:10 To get this virus to start,
+it requires some type
+00:13 of intervention, very
+commonly from a human,
+00:16 to be able to click a link
+or start an executable.
+00:19 Once the virus is
+running, it can
+00:20 move through the file
+system on a computer
+00:22 or try to access other file
+systems across the network.
+00:26 We commonly associate
+viruses with some type
+00:29 of outage or downtime.
+00:31 And for the vast majority of
+viruses, that's probably true.
+00:34 But there are some viruses that
+sit quietly in the background.
+00:38 And you might not even
+realize that you're infected.
+00:40 From a user's
+perspective, a virus
+00:43 is probably one of
+the most common types
+00:45 of security concerns.
+00:46 And that's why if you look
+at the operating systems
+00:48 we use today, many
+of them include
+00:51 or have the option to include
+an antivirus software.
+00:54 This software is always
+running on the computer.
+00:57 And it's watching
+for executables
+00:59 to see if it recognizes
+software that may have already
+01:02 been identified as malicious.
+01:04 It's one of the reasons we
+often tell you to always keep
+01:07 your signature file
+updated in your antivirus,
+01:09 because that's what
+the antivirus is
+01:11 using to be able to identify
+this malicious software.
+01:15 There are also different
+types of viruses.
+01:17 The one we commonly
+think about is
+01:19 when we click a link
+or an executable
+01:21 to run this as an application.
+01:23 But there are also viruses
+that will sit in the boot
+01:26 sector of your system.
+01:27 And when you boot
+up your computer,
+01:29 the virus automatically runs
+as the system is booting.
+01:32 Your browser, your operating
+system, and many applications
+01:36 are able to run scripts.
+01:37 And those scripts can contain
+malicious software as well.
+01:40 And if you're using
+an application,
+01:41 like Microsoft Office, that
+has the ability to run macros,
+01:45 there are viruses written
+in that macro language
+01:47 to take advantage
+of vulnerabilities
+01:49 in that software.
+01:51 There's also a
+type of virus that
+01:53 doesn't use any files that are
+stored on your storage systems.
+01:57 This type of virus
+is a fileless virus
+01:59 because it's never writing any
+software or any malicious code
+02:02 to your storage drives.
+02:03 And since most antivirus
+software is also
+02:06 looking for information
+to be written to a drive,
+02:09 this is one way that
+the virus can help avoid
+02:11 any of your antivirus software.
+02:14 A fileless virus
+doesn't install itself
+02:16 as software on your system.
+02:18 And it doesn't
+require that software
+02:19 to be loaded from
+your storage drive.
+02:21 Instead, almost
+everything associated
+02:23 with a fileless
+virus is occurring
+02:25 in the memory of your system.
+02:27 Here's a very common example
+of how a fileless virus is
+02:30 able to first infect your system
+and then, from that point,
+02:34 install additional
+malicious software.
+02:36 This usually starts with
+the end user performing
+02:39 some type of function.
+02:40 So it might be that
+the user is clicking
+02:42 on a malicious link
+that's inside of an email
+02:45 or part of an existing website.
+02:47 That link will take
+the user to a website.
+02:50 And that website is set up
+to exploit a vulnerability
+02:53 within your operating system
+or the applications running
+02:56 on your operating system.
+02:57 So exploits associated
+with Flash, Java,
+03:00 or a known Windows
+vulnerability would
+03:03 be a perfect way for
+this fileless virus
+03:05 to get into your
+operating system.
+03:07 Now that the virus is
+running on your system,
+03:09 it can run other
+applications, like PowerShell,
+03:12 which then downloads
+additional PowerShell scripts
+03:15 and runs those scripts
+in memory as well.
+03:17 At this point, the virus can run
+additional PowerShell scripts.
+03:21 It can install
+other applications.
+03:23 It can now start removing
+data from your system,
+03:26 and even transferring that
+data to a third party.
+03:28 Since this virus is not
+saving any malicious software
+03:31 to the file system,
+it needs some way
+03:34 to restart if your
+system is rebooted.
+03:36 So normally, this type of
+virus may add an autostart
+03:39 to the registry of your
+Windows operating system
+03:42 so that the next time
+you start your system,
+03:44 this process occurs
+all over again.
+03:47 So far, we've
+talked about viruses
+03:49 and how the user
+has to click a link
+03:51 or have some type
+of interactivity
+03:53 to get that virus
+running in memory.
+03:55 But there are certain
+types of malicious software
+03:58 that can run without
+any user intervention.
+04:01 This malicious software
+is called a worm.
+04:04 This malware is able to
+self-replicate itself
+04:06 between systems without any
+type of user intervention.
+04:10 And obviously, these
+days, most of our systems
+04:12 are networked, which makes it
+very easy and very efficient
+04:15 for a worm to replicate
+itself to every system that
+04:19 may be on your network.
+04:20 These worms are
+replicating themselves
+04:23 at the speed of your network.
+04:24 So an infection
+with a worm tends
+04:26 to occur very quickly if there's
+no other type of limiting
+04:30 factor.
+04:30 And since there's no
+user intervention,
+04:32 these worms are able to attack
+your systems at any time
+04:36 and move freely
+about your network.
+04:38 Network-based firewalls
+and personal firewalls,
+04:41 along with intrusion
+prevention systems,
+04:43 can make a big difference
+in identifying and stopping
+04:46 a worm from propagating itself
+throughout your network.
+04:49 Obviously, these
+technologies would
+04:51 need to be aware of
+this type of worm
+04:53 and have signatures
+and a process in place
+04:55 to be able to stop that traffic
+from going from one machine
+04:58 to another.
+04:59 Fortunately, worms are a
+relatively rare occurrence.
+05:02 But let's look at
+an example of a worm
+05:04 called the WannaCry worm.
+05:06 Not only was this worm able to
+propagate itself automatically,
+05:09 it also installed ransomware so
+that it would encrypt and make
+05:13 unavailable all of the user
+files on these systems.
+05:16 This started with a
+computer that is infected.
+05:19 That computer then
+looked across the network
+05:21 to try to find another
+system that was vulnerable.
+05:24 Once the system is
+infected, EternalBlue
+05:26 will install a backdoor, pull
+down the ransomware code,
+05:30 and infect the machine with
+that ransomware software.
+05:33 At this point,
+the worm continues
+05:35 to propagate itself and find all
+of the vulnerable systems that
+05:38 may exist on this network
+and infect those also
+05:42 with the same ransomware.

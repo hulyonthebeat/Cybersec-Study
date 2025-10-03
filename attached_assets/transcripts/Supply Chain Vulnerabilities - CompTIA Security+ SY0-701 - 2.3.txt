@@ -1,0 +1,381 @@
+00:02 The supply chain
+involves the process
+00:04 of getting a product from the
+very beginning raw materials
+00:07 all the way through to
+the process of providing
+00:10 that product to a consumer.
+00:11 From a security
+perspective, we're
+00:13 concerned with every step along
+the way of the supply chain.
+00:17 This includes the processing of
+the raw materials, suppliers,
+00:21 manufacturers, distributors,
+customers, and consumers.
+00:25 We know that, anywhere
+along this path,
+00:28 an attacker may be able
+to inject malicious code
+00:31 or find some way to gain
+access to this supply chain.
+00:35 This is something
+we often don't even
+00:36 consider when we are having
+new equipment delivered.
+00:39 We generally trust the
+suppliers of our equipment
+00:42 and, therefore,
+trust the equipment
+00:44 that we're plugging in.
+00:45 But we know that
+any exploit that's
+00:47 put into any step
+along this supply chain
+00:50 could be a concern.
+00:51 And if an attacker is
+able to take advantage
+00:54 of any of these steps
+of the supply chain,
+00:56 it could put you and
+your data at risk.
+00:59 When you're managing
+all of your own systems,
+01:01 you know exactly what
+software is being updated
+01:04 and what the security posture
+of these systems might be.
+01:07 But what if you're outsourcing
+that process to a third party
+01:10 service provider?
+01:11 In that particular example,
+the service provider
+01:14 would be responsible for
+all of the security concerns
+01:17 for those systems.
+01:18 This can be especially important
+if the service provider
+01:21 has access to systems that
+may contain sensitive data.
+01:24 If there is an attacker that
+gains access to the service
+01:27 provider, they would,
+therefore, now have access
+01:30 to our sensitive data.
+01:31 And of course, we may be
+working with numerous service
+01:34 providers.
+01:35 We may have third
+parties helping us
+01:36 with our network, utilities,
+office cleaning, our payroll
+01:40 and accounting services, our
+cloud-based infrastructure,
+01:43 and so much more.
+01:44 This is why it's relatively
+common for organizations
+01:48 to have an ongoing security
+audit with their service
+01:50 providers.
+01:51 This is usually something
+that's built into the contract
+01:54 with the service provider
+that guarantees that you'll
+01:57 have access to be able to
+audit and find out more
+01:59 information about the
+security processes for any
+02:03 of your service providers.
+02:05 One of the most significant
+credit card breaches in history
+02:08 occurred with the Target
+Corporation in November of 2013
+02:12 where over 40 million
+credit cards were stolen.
+02:15 This entire process began with a
+breach from a service provider.
+02:19 Specifically, it was an air
+conditioning and heating firm
+02:23 in Pennsylvania
+that was infected
+02:25 with an email that was sent and
+malware attached to that email.
+02:29 Someone at the
+heating, ventilation,
+02:31 and air conditioning
+firm clicked
+02:33 on that malicious software,
+and the attackers now
+02:36 had access to the
+heating and AC firm.
+02:38 As it turns out,
+this HVAC vendor
+02:41 was a supplier of the
+Target Corporation.
+02:44 And they had access
+to the HVAC systems
+02:46 that were on the Target network.
+02:48 Unfortunately, the Target HVAC
+network and the Target cash
+02:53 register network were on
+exactly the same network
+02:57 with no way to prevent
+access from one to the other.
+02:60 So when the attackers gained
+access to the HVAC systems
+03:03 at Target, they also
+effectively gained access
+03:07 to every cash register
+at every Target store.
+03:10 From there, of course, they
+were able to put malware
+03:13 on every single cash register
+and begin collecting credit
+03:16 cards, until months later, they
+were discovered and removed
+03:20 from the network.
+03:21 But at that point, 40
+million credit card numbers
+03:23 had been stolen.
+03:24 We often think of
+service providers
+03:26 as being only IT individuals,
+but it's certainly possible
+03:30 that other service providers
+in your organization
+03:32 may provide unintended
+access to your network.
+03:37 Another concern with the supply
+chain is the hardware itself.
+03:40 What if you bought a new
+firewall or a new switch
+03:42 or router?
+03:43 You simply pull that
+device out of the box.
+03:45 You plug it into your network,
+perform some configurations,
+03:48 and now it's running on
+your production systems.
+03:51 The real question, of course,
+is should we trust that system,
+03:54 and how can we
+verify that system
+03:57 is running legitimate software?
+03:59 One way to do this is to have a
+relationship with your vendors
+04:02 that you can trust.
+04:03 And you might use a
+small listing of vendors
+04:06 rather than simply
+purchasing from anyone
+04:08 who happens to be
+available on the internet.
+04:10 There should also be
+policies and procedures
+04:12 for the acquisition
+of this hardware
+04:14 and the implementation
+for this hardware.
+04:16 You need to make sure that
+all of your best practices
+04:19 for security are
+in place, and you
+04:21 can treat this new hardware
+as if it is untrusted out
+04:24 of the box.
+04:25 Although we tend to
+trust our vendors
+04:27 and we tend to trust
+the manufacturers
+04:28 of this equipment, we still
+need to treat these devices
+04:32 as if they could
+potentially have
+04:34 some type of security concern.
+04:35 So we need to make
+sure that we're
+04:37 following all of the
+proper security procedures
+04:39 when we're putting any type of
+new hardware onto our network.
+04:43 If we looked at our
+networking infrastructure,
+04:45 we can see that every bit
+of data of our organization
+04:49 is passing through either a
+router or a switch that's part
+04:52 of our network infrastructure.
+04:54 This is obviously a perfect
+place for an attacker
+04:57 to find a way into
+the network and begin
+04:59 gathering information.
+05:01 This concern became very
+public in July of 2022
+05:05 when the Department
+of Homeland Security
+05:07 arrested a reseller
+of Cisco products.
+05:10 This company had sold more
+than a billion dollars
+05:13 of Cisco products except they
+weren't really Cisco products.
+05:17 They were actually a
+counterfeit product
+05:20 with a Cisco logo on the front.
+05:22 The CEO who was arrested
+had also created
+05:24 about 30 different
+companies to be
+05:26 able to sell these counterfeit
+products under different names,
+05:29 and he had been selling
+these products since 2013.
+05:33 So over that time frame,
+hundreds or even thousands
+05:36 of switches and routers had
+been sent to people's networks.
+05:39 And each one of those
+could potentially
+05:42 be a security concern.
+05:43 The Department of
+Homeland Security
+05:45 found that most of these
+devices were being manufactured
+05:47 in China, and then they were
+being distributed to companies
+05:50 all over the world.
+05:51 These seem to look and act as
+if they were Cisco products.
+05:55 But very quickly,
+people found that they
+05:57 started breaking and, in some
+cases, began catching on fire.
+06:01 This is certainly not
+the only documented case
+06:03 where counterfeit hardware was
+installed in someone's network,
+06:06 so make sure you check
+all of your hardware
+06:08 before implementing it into
+your production systems.
+06:12 Whenever you're
+installing new software
+06:14 or you're updating
+existing software,
+06:17 you should be
+thinking to yourself,
+06:18 do I really trust this
+update or this installation?
+06:22 Trust is a foundation of
+anything we do in security.
+06:25 And it's important
+that when we're
+06:26 installing new software
+that we really do trust
+06:29 the source of that software.
+06:31 One way to help
+with that trust is
+06:33 to look at the digital
+signature associated
+06:35 with the installation.
+06:36 Most operating systems will
+validate a digital signature
+06:39 that exists in an update
+or installation file.
+06:42 And if it doesn't validate,
+it will inform you
+06:44 of that during the
+installation process.
+06:47 Another challenge we might
+have with trusting the software
+06:50 is when software updates
+itself automatically.
+06:53 We're not even involved
+in the process.
+06:55 This means that we really
+need to trust the software
+06:58 that we're installing because
+anything could be installed
+07:01 during this automated process.
+07:03 And many people will
+say, if you really
+07:04 want to trust your software, you
+should look at the source code.
+07:07 But even open source software
+has challenges with security.
+07:10 When someone has
+access to the code,
+07:12 they also have the ability
+to make changes to that code.
+07:15 Some of those changes
+could be malicious.
+07:18 A good example of problems
+with a software supply chain
+07:21 is the issue that occurred
+with SolarWinds Orion.
+07:24 This is software that was
+used by 18,000 customers,
+07:29 and many of them are Fortune
+500 and US federal government.
+07:33 Attackers were able to gain
+access to the systems being
+07:36 used by SolarWinds.
+07:38 And they were able to put their
+own code into the SolarWinds
+07:41 software within the
+SolarWinds infrastructure.
+07:45 Whenever this software
+was bundled together
+07:47 with all of the
+other updates, it
+07:49 was digitally signed and sent
+out to all of their users
+07:52 in March and June of 2020.
+07:54 These updates were
+deployed as upgrades
+07:56 to existing installations.
+07:58 And in most cases, I'm
+sure that the folks running
+08:00 SolarWinds Orion in
+their infrastructure
+08:03 didn't even consider the
+software to be something
+08:05 that they wouldn't trust.
+08:07 What's also interesting
+about this particular attack
+08:09 is the compromise was made
+in March and June of 2020,
+08:13 but it wasn't detected
+until December of 2020.
+08:17 This delay in identifying
+a breach of this sort
+08:20 is not unusual,
+and it just speaks
+08:22 to how important
+it is to make sure
+08:24 that you trust every step
+of the supply chain process.
+08:27 Once this malicious code was
+distributed automatically
+08:31 as part of this
+update, the attackers
+08:33 were able to gain their way
+into many different companies
+08:35 and organizations,
+including the names
+08:38 that you see here on the screen.
+08:39 Obviously, these are very large
+organizations like Microsoft,
+08:43 Cisco, Intel, and
+state organizations
+08:45 such as the Pentagon, Homeland
+Security, and the Department
+08:49 of the Treasury.
+08:50 These are very large networks
+with huge infrastructures
+08:53 and very sensitive data.
+08:55 And the attackers were able
+to very easily gain access
+08:58 by taking advantage of
+this supply chain exploit.

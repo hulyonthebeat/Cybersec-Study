@@ -1,0 +1,479 @@
+00:02 An injection attack
+is a very common way
+00:04 to attack an application
+because an attacker can easily
+00:08 add additional malicious
+code to input that is going
+00:11 to a server or a client device.
+00:13 Normally, this
+injection attack would
+00:15 be stopped by the application.
+00:17 But occasionally, you'll
+find an application
+00:19 that does not provide the
+proper checks of any input going
+00:22 into the application.
+00:23 And this is a perfect
+place for an attacker
+00:26 to put their own malicious code.
+00:28 A very common type of injection
+attack is a SQL injection,
+00:31 but there are other types that
+can include HTML, XML, LDAP,
+00:36 and other data types.
+00:38 A similar application attack is
+one called a buffer overflow.
+00:42 With a buffer overflow,
+you're adding information
+00:45 into a particular area of
+memory reserved for a variable,
+00:48 but you're putting
+more information
+00:50 than that variable can hold.
+00:52 And the extra data overflows
+into the buffer of memory
+00:55 that is next to this variable.
+00:57 This is another
+attack that is enabled
+00:60 because the application itself
+is not doing any type of checks
+01:03 for input into the app.
+01:05 This means the attacker can
+add much more information
+01:08 to the input and the
+application will improperly
+01:11 allow that information to
+be written into memory.
+01:13 Fortunately, this is a
+relatively difficult exploit
+01:17 for an attacker to discover.
+01:18 There are many
+different variables.
+01:20 Memory works in
+different ways depending
+01:22 on the application and use.
+01:23 And very often, this simply
+crashes the application
+01:26 instead of providing
+any functional
+01:28 use for the attacker.
+01:29 But if the attacker does
+find a buffer overflow
+01:32 that they can repeatedly use
+and has consistent results,
+01:36 then they may have a
+very powerful attack
+01:39 against this application.
+01:41 Some applications
+will allow an attacker
+01:43 to gather information
+from the network directly
+01:46 or from a victim's
+computer and replay that
+01:48 information to the server
+to gain additional access
+01:52 to the application.
+01:53 This is referred to
+as a replay attack.
+01:56 With a replay attack,
+the biggest challenge
+01:58 for the attacker is
+finding the information
+01:60 that they can use to
+replay back to the server.
+02:02 Sometimes this can
+be captured directly
+02:04 from the network using a
+network tap or ARP poisoning,
+02:08 or simply putting malware
+on the victim's computer.
+02:11 Once the attacker has a
+username and password hash
+02:14 or they have a session ID,
+they can use that to replay
+02:18 against the server
+to gain access.
+02:20 In some situations, this is
+two different attack types
+02:23 that are being used together.
+02:25 You might use an on- path
+attack to gather information
+02:28 from the network, and then
+use the replay attack to send
+02:31 that information to the server.
+02:33 When a user logs
+into an application,
+02:35 they are often provided
+permissions that
+02:37 are appropriate for their role.
+02:39 A user would not commonly be
+granted administrator rights
+02:42 or higher level permissions
+by simply logging
+02:45 into the application.
+02:47 But of course, an
+attacker is looking
+02:49 for these elevated
+rights and permissions.
+02:51 And if there is a
+known vulnerability
+02:53 in this application or a bug
+that they can take advantage
+02:56 of, they may be able to
+get privilege escalation.
+02:60 We obviously want to limit
+the individuals that would
+03:03 have this level of access.
+03:04 So this is something
+we would commonly
+03:06 see from a system
+administrator, but we certainly
+03:09 don't want to have an attacker
+with this elevated level
+03:12 of access.
+03:13 This is a relatively
+common attack type.
+03:15 And obviously, you would
+want to quickly patch
+03:18 any vulnerabilities that
+would allow an attacker
+03:20 to perform a
+privilege escalation,
+03:23 although the best case from
+an attacker's perspective
+03:26 for a privilege escalation is
+to get administrator access.
+03:29 But it's possible
+that the attacker
+03:31 could perform a horizontal
+privilege escalation.
+03:35 With this type of
+privilege escalation,
+03:37 the attacker isn't moving
+to an administrator access,
+03:41 but instead is moving
+from user A access
+03:44 to access that user B
+would normally have.
+03:47 To block a privilege
+escalation, your first step
+03:50 is to close any vulnerabilities
+that might be on the system
+03:53 by patching the application.
+03:55 Then you might want to
+update your antivirus
+03:57 or anti-malware, especially
+with the signatures
+04:00 so that they can look
+for known attacks that
+04:03 might focus on this type
+of privilege escalation.
+04:06 Some operating systems are
+equipped with data execution
+04:09 prevention, which
+limits what areas
+04:11 of memory a particular
+executable can run.
+04:14 This might also be able
+to block certain exploits
+04:17 because those exploits
+are not running
+04:19 in an area of memory
+specifically allocated
+04:22 for the application.
+04:23 And along those same lines,
+many operating systems
+04:26 can randomize where data may
+be stored within memory when
+04:29 the application is running.
+04:31 This means that each time
+the application runs,
+04:34 data may be located in a
+different location, which
+04:37 makes it more difficult
+for an attacker
+04:38 to find a vulnerability.
+04:41 Here's an example of a privilege
+escalation vulnerability.
+04:44 This is CVE 2023-29336.
+04:47 This is a Win32k Elevation
+of Privilege Vulnerability
+04:52 and it was announced
+in May of 2023.
+04:55 This vulnerability affected
+the win32k Kernel driver
+04:59 in server 2008, 2008 R2,
+2012, 2012 R2, and 2016,
+05:05 and it also affected Windows 10.
+05:08 If an attacker was
+able to take advantage
+05:10 of this vulnerability,
+they would
+05:12 be granted system privileges in
+the Windows operating system,
+05:16 and system privileges are the
+highest level of privilege
+05:19 you can have in the
+Windows operating system.
+05:22 Another application attack is
+the cross-site request attack.
+05:27 Cross-site requests are
+things that occur normally
+05:29 when you visit a website.
+05:31 For example, if you visit
+professormesser.com,
+05:34 your browser is going to
+load a page, and on that page
+05:36 is text that comes from the
+professormesser.com web server.
+05:40 Your browser might
+also load a video that
+05:43 is loaded from YouTube,
+and it might also
+05:45 have pictures and
+other information that
+05:47 might come from Instagram.
+05:49 All of this loads
+into a single screen,
+05:51 and from the user's
+perspective, it
+05:53 looks like all of
+this information
+05:54 is coming from one server
+when in reality, all
+05:57 of this information
+on the screen
+05:58 is being loaded from
+different servers.
+06:01 This is a normal
+process that occurs when
+06:03 you visit almost any website.
+06:05 You'll also notice that this
+information on the screen
+06:08 is being loaded from all
+of these different servers,
+06:10 but there's no
+authentication requirement.
+06:12 So when this page is loaded
+on the professormesser.com
+06:15 website, even though it
+includes YouTube and Instagram
+06:18 information, you don't have to
+include your YouTube username
+06:21 and password or your
+Instagram credentials.
+06:24 If we were to look into the code
+of what's really running when
+06:27 you visit a website,
+you'll see that it's
+06:30 separated into two
+different types of code.
+06:32 Some code will run on
+the web server itself,
+06:35 and some code will run
+on the client side.
+06:38 The client side code that
+runs inside of your browser
+06:41 is commonly HTML or JavaScript.
+06:44 This is rendering all of
+the information inside
+06:46 of your browser in a way that
+the website administrator
+06:49 originally authored.
+06:51 There are also
+processes occurring
+06:52 on the server side or
+the web server side
+06:55 itself that the
+browser doesn't see.
+06:57 This may be the web
+server accepting a request
+06:59 from the user and processing
+that request with HTML and PHP.
+07:03 It could be transferring funds
+from one account to the other
+07:06 behind the scenes or posting
+information onto YouTube.
+07:10 This is something the
+server does only on its side
+07:13 and your browser is not involved
+with any part of that process.
+07:16 The attackers, of course, know
+that some of these processes
+07:19 are happening on the client
+and some of these processes
+07:22 are happening on the server.
+07:23 And they can create
+attacks that take advantage
+07:26 of this difference between
+the client side and the server
+07:28 side.
+07:29 Many of these attack types
+consist of cross-site request
+07:33 forgeries.
+07:34 This is sometimes referred to
+as a one-click attack or session
+07:37 writing.
+07:38 This is abbreviated
+as XZF or CSRF.
+07:42 We often refer to
+this as sea surf.
+07:45 This attack exists because
+you've logged into a website
+07:48 and now that website
+trusts your browser.
+07:51 The attacker also knows
+that your browser is trusted
+07:54 and they're hoping to
+have your browser make
+07:56 requests on their behalf to a
+server that is already trusted.
+08:01 For example, if you're
+already logged into Facebook,
+08:03 the attacker may
+be able to create
+08:05 code that would
+cause your browser
+08:07 to begin posting status
+information on your Facebook
+08:10 account.
+08:11 Many web-based applications
+recognize the danger
+08:14 of this type of forgery
+and they've already
+08:16 built anti-forgery techniques
+into the application itself.
+08:20 One way to provide this
+type of anti forgery
+08:23 is to use a
+cryptographic token that
+08:25 is used whenever a request
+is made by the client.
+08:28 This way the web server
+knows that not only have you
+08:30 authenticated
+properly, but you're
+08:32 presenting the
+correct token to use
+08:34 for this particular transaction.
+08:36 Here's the way that
+an attacker might
+08:38 take advantage of a
+cross-site request forgery.
+08:41 We have, in this example an
+attacker, a website visitor,
+08:45 and this website visitor
+has already authenticated
+08:47 to the bank's web server.
+08:49 The first step is
+the attacker is
+08:51 going to create a
+funds transfer request,
+08:53 but it needs to get that request
+into the hands of the bank site
+08:57 visitor so they might
+send a hyperlink to a user
+09:00 to have them click on it.
+09:01 Perhaps it's included
+with an email
+09:03 or it's included
+as a message that's
+09:05 sent separately to the user.
+09:07 If the victim is
+logged into the bank
+09:09 and they click one of
+those malicious links,
+09:11 there may be information
+sent to the web server that
+09:14 causes that victim's account to
+transfer information and money
+09:19 to the attacker's account.
+09:21 This all happens
+behind the scenes
+09:23 and it's very common
+for the victim
+09:25 to not even realize that
+this transfer has taken place
+09:28 because they happen to click on
+one of those malicious links.
+09:32 A directory traversal
+is not necessarily
+09:35 an application
+vulnerability, but it
+09:37 is a vulnerability
+associated with a web server
+09:40 configuration.
+09:41 This misconfiguration allows an
+attacker to read or write files
+09:45 to a web server
+that are normally
+09:47 outside the scope of
+the website's directory.
+09:50 For example, if you looked at
+all of the different folders
+09:53 that were installed
+on a Windows computer,
+09:55 you would see
+folders for Windows
+09:57 that included program files,
+the Windows directory, the users
+10:01 directory, and others.
+10:02 Everything that's in
+gray are directories
+10:04 that normally would not
+be accessible by the web
+10:07 server running on
+this Windows machine.
+10:09 A user visiting the
+website should only
+10:11 be able to see
+and write to files
+10:14 that may be located in
+the dub dub dub root
+10:16 directory of that server.
+10:18 But if this web server is
+not configured properly,
+10:21 it's possible for an
+attacker to gain access
+10:23 to other parts of this system.
+10:25 Sometimes the web server
+is configured properly,
+10:28 but it's a software
+vulnerability within the web
+10:30 server software that
+allows an attacker
+10:33 to use a specially crafted
+attack to gain access
+10:36 to these other directories.
+10:38 And of course, there
+might be an application
+10:40 running on this web server
+that could allow an attacker
+10:43 to write to other parts of
+this file system that are not
+10:46 part of the web server itself.
+10:49 Here's an example of a line
+that is in a web server log that
+10:53 shows a user performing a GET
+request for a specific web
+10:57 page on that server.
+10:58 And you can see that the
+URL says it's looking
+11:00 for ....example.com/show.asp.
+11:04 And you can see there are
+additional parameters in this
+11:07 URL that include
+../../windows/system.ini.
+11:15 The ../ is very indicative
+of a directory traversal
+11:20 because that is the command that
+allows you to move backwards
+11:23 one directory in that
+particular file system.
+11:26 So if you happen to see someone
+trying to use ../ whenever
+11:30 they're accessing
+files on a web server,
+11:32 they're probably checking to see
+if this server is susceptible
+11:35 to a directory traversal.

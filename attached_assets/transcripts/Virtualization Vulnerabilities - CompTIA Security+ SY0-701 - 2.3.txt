@@ -1,0 +1,225 @@
+00:02 With today's cloud-based
+infrastructures,
+00:04 we can build virtual machines
+at a moment's notice,
+00:07 and we can build many virtual
+machines simultaneously.
+00:11 If you've ever managed a laptop
+computer or a desktop computer,
+00:14 you know what the
+security concerns might
+00:16 be for a device like this.
+00:18 But if you're
+managing a cloud, you
+00:19 may have situations where
+virtual machines are constantly
+00:22 created and torn down
+during a normal workday.
+00:26 This makes it more challenging
+to manage the security posture
+00:29 of these virtual devices.
+00:31 Consider also that these
+virtual machines may all
+00:34 be built with different
+configurations.
+00:36 These virtual machines might
+all have a different number
+00:39 of CPUs operational,
+and those CPUs
+00:41 may have different capabilities.
+00:43 They might have a
+different amount of memory
+00:45 or different amount of storage.
+00:46 And each one of these
+systems may be slightly
+00:49 different in how it operates.
+00:51 And of course, these
+virtual machines
+00:52 do have aspects of
+the VMs that are
+00:55 very similar to OSes
+you may be running
+00:57 with other physical devices.
+00:59 So the VM does run a
+version of an operating
+01:02 system, such as
+Windows or Linux,
+01:04 and you should be applying
+the same type of security
+01:07 best practices to
+your virtual machine
+01:09 as you have to your
+physical devices.
+01:11 But there are some
+security vulnerabilities
+01:13 that are specific to
+the virtual world.
+01:16 Vulnerabilities such as a local
+privilege escalation, command
+01:19 injection, information
+disclosure, and others
+01:22 can still be found in
+these virtual environments.
+01:26 If you've ever
+used a VM, you know
+01:28 that that VM is its own
+self-contained system
+01:31 with its own CPU, memory,
+storage, and other resources.
+01:35 And it's not possible
+to somehow move
+01:37 from inside one virtual
+machine on a hypervisor
+01:40 to things that may be on a
+different virtual machine
+01:43 on that same hypervisor.
+01:45 However, there
+have been instances
+01:47 where researchers have found
+ways to jump between these VMs.
+01:51 This is called a VM escape,
+and it allows the attacker
+01:54 to get access to
+one virtual machine
+01:57 and then somehow find
+their way to connect
+01:59 to other virtual machines
+on that same hypervisor.
+02:03 Some hypervisors may
+manage tens or even
+02:06 hundreds of different
+virtual machines, which
+02:08 means if you can escape from
+one VM and move to another VM
+02:12 on that same hypervisor, you
+would have a great deal of data
+02:16 that you would be
+able to access.
+02:18 This would obviously be
+an enormous exploit that
+02:20 would allow an attacker to
+gain access to many systems
+02:24 simultaneously and all
+of the data contained
+02:26 within those systems.
+02:28 A practical example of a VM
+escape occurred in March 2017
+02:33 at the Pwn2Own competition.
+02:35 This is a hacking contest where
+if you can pwn the device, then
+02:39 you would be able to
+physically own it.
+02:41 You get to take that
+laptop or that computer
+02:43 with you at the
+end of the contest.
+02:45 In this competition,
+attackers were
+02:47 able to use a bug in the
+JavaScript engine of Microsoft
+02:50 Edge to gain access
+to a sandbox that's
+02:53 built into the Edge browser.
+02:55 From that sandbox,
+they were then
+02:57 able to exploit a vulnerability
+within the Windows 10 kernel.
+03:01 This allowed them to gain full
+access to that guest operating
+03:05 system.
+03:05 From there, they were able to
+take advantage of a hardware
+03:08 simulation bug within VMware and
+hop from one VM to another VM
+03:13 within that same hypervisor.
+03:15 Fortunately, this
+vulnerability was only
+03:18 demonstrated for the first time
+during this competition, which
+03:21 allowed VMware to have some
+time to create a patch,
+03:23 roll out that
+patch, and make sure
+03:25 that no one else could take
+advantage of this VM escape.
+03:29 Another security concern
+for virtual machines
+03:31 is a resource reuse.
+03:33 Let's consider what
+a hypervisor is
+03:35 doing for all of the
+virtual machines connected
+03:37 to a particular
+piece of hardware.
+03:39 The hypervisor is
+managing this relationship
+03:42 between the physical world
+and the virtual world.
+03:44 So the hypervisor is allocating
+a certain amount of memory
+03:47 to one VM, a certain
+amount of storage,
+03:49 and a certain amount of
+network and CPU access.
+03:52 Although the hypervisor
+is allocating
+03:55 this amount of
+resource use for VM
+03:57 doesn't mean that VM
+has exclusive access
+04:00 to that particular resource.
+04:02 For example, a
+hypervisor host may
+04:04 have a total of 4
+physical gigabytes of RAM
+04:07 on that particular device.
+04:08 But that hypervisor
+is managing three
+04:11 separate virtual machines,
+and each of the VMs
+04:14 is allocated 2
+gigabytes of RAM each.
+04:16 Obviously, the VMs are
+allocated 6 gigabytes,
+04:20 and we only have 4
+physical gigabytes
+04:22 available for the hypervisor.
+04:23 We're relying on that
+hypervisor to only allocate
+04:27 memory where it's
+needed, which would allow
+04:29 us to use effectively
+6 gig of storage space
+04:32 on a machine that is only
+equipped with 4 gigabytes.
+04:35 This means at certain
+times that there
+04:37 may be certain
+memory areas that are
+04:39 shared between different
+virtual machines.
+04:41 And it's the sharing
+of information where
+04:44 we could run into a problem.
+04:45 If the hypervisor has a
+bug that doesn't properly
+04:48 allow for the
+sharing of resources,
+04:50 it is possible that one VM
+could write to a memory area
+04:53 and that memory area could
+be read by a different VM.
+04:57 Normally, the
+hypervisor would be
+04:59 the component
+restricting that sharing
+05:01 of information between VMs.
+05:02 In this example, we can
+see that the hypervisor
+05:05 does have some type of
+memory management issue.
+05:08 Once that code is updated,
+that particular sharing
+05:10 would no longer take
+place, and we can avoid
+05:12 any type of resource reuse.

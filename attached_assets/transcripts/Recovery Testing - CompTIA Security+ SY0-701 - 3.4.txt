@@ -1,0 +1,217 @@
+00:02 If an organization has created
+a disaster recovery plan,
+00:05 then they also need to
+test to be sure that they
+00:08 can execute on that plan.
+00:10 Recovery testing is
+usually something
+00:12 that's done on a regular basis
+so that everyone understands
+00:15 the process and
+procedures that take place
+00:18 if an actual disaster is called.
+00:20 This recovery testing generally
+has a very specific scope,
+00:23 and we want to be sure
+that anything we do
+00:26 will not be affecting the
+actual production systems.
+00:29 Usually there is a
+specific scenario
+00:31 that we would need to
+run through to recover,
+00:33 and we would have a time
+frame already set aside
+00:36 to be able to
+perform the testing.
+00:38 And once the test
+is done, we'll need
+00:40 to evaluate how we perform
+for this particular kind
+00:43 of scenario and then make
+any changes to our recovery
+00:46 plan for the next test.
+00:48 The problem with
+recovery testing
+00:50 is that it can be relatively
+involved and expensive to move
+00:53 everyone to a
+particular recovery site
+00:56 and build out a complete
+infrastructure only for a test.
+00:60 One way that you can
+minimize these costs
+01:02 is to go through the steps as
+if you were actually doing them.
+01:06 This is referred to
+as a tabletop exercise
+01:09 and allows us to go
+through the steps
+01:11 that we've already
+outlined for recovery
+01:13 system in a group of other
+people around a tabletop.
+01:17 This way, we can
+work through all
+01:18 of the steps of our
+disaster recovery
+01:21 and work with other
+people in the organization
+01:23 to be assured that what
+we're doing works perfectly
+01:26 with their recovery
+plans as well.
+01:28 And while this is not
+an actual recovery,
+01:31 it does allow you to
+look at the logistics
+01:33 that you've set aside for
+any real recovery exercises.
+01:37 And if there are any
+shortcomings or anything
+01:39 that you've missed in your
+existing recovery plans,
+01:41 you can often identify those
+during the tabletop exercise.
+01:46 Another good recovery
+test is a failover test.
+01:49 We would use this test to see
+if our redundant configurations
+01:52 are able to switch over if
+there happens to be a failure.
+01:56 In an ideal failover
+test, the failover
+01:58 would happen
+automatically, users
+02:00 would be redirected
+behind the scenes
+02:02 to the appropriate
+resources, and they
+02:05 would have no idea
+that they were now
+02:06 running on the backup systems.
+02:09 For this to work properly, we
+would need redundant systems
+02:12 to be able to
+perform the failover.
+02:14 These could be multiple
+switches, firewalls, routers,
+02:17 and anything else that might
+fail in your infrastructure.
+02:21 Many devices are already
+configured with the ability
+02:23 to failover.
+02:24 There are routers,
+firewalls, and switches
+02:27 that have failover
+functionality built
+02:29 into the software
+of those devices.
+02:31 We might also be able to use
+protocols or processes that
+02:34 can also provide for
+some level of failover.
+02:38 Here's a diagram that
+describes how failover could be
+02:41 designed in an infrastructure.
+02:42 We might have multiple
+internet connections
+02:45 from different providers.
+02:47 Those are connected
+to different routers
+02:49 inside of our organization,
+which of course connects
+02:51 to redundant firewalls.
+02:53 We would also have multiple
+switches, and on the back end
+02:56 we might have multiple links
+from the individual servers.
+02:59 If we do have a break in the
+link for our primary connection
+03:03 because a switch, a firewall,
+or a router was to fail,
+03:07 we've always got
+a secondary link
+03:09 that we could use to gain
+access out to the internet.
+03:12 We could even extend this
+engineering of a failover
+03:15 by adding load balancers with
+multiple servers for each
+03:18 of these individual connections.
+03:21 We might also want to test
+our security with simulations.
+03:24 This might be a simulation
+of a phishing attack, maybe
+03:28 a password reset
+process, or maybe we
+03:30 try removing data
+from the network
+03:32 to see if it's identified
+by our automated systems.
+03:36 A simulation that many
+users are accustomed to
+03:39 are phishing simulations.
+03:41 We spend a lot of time training
+our users not to click links
+03:44 inside of email messages.
+03:46 But there's only one
+way to tell if they
+03:48 would click a link if it
+was presented to them,
+03:50 and that's by performing
+a phishing simulation.
+03:53 We would create a phishing
+email attack that's probably
+03:56 something that would be
+interesting for our users,
+03:59 and we would send that message
+to everyone in the company.
+04:02 Then we would sit back,
+watch our monitoring systems,
+04:05 and see if we can find
+someone clicking those links
+04:07 inside of the email message.
+04:09 The first test of
+this is to see if
+04:11 our internal automated
+systems can even detect
+04:14 that that's a phishing email.
+04:15 And if that email does
+make it to the users,
+04:18 we can see who
+clicked on the email,
+04:20 and perhaps we'll need to
+assign additional training
+04:22 to those users.
+04:24 Another way to provide
+additional recovery options
+04:26 is by using parallel processing.
+04:28 This allows us to have
+multiple CPUs or processes that
+04:32 can be used simultaneously
+to process transactions.
+04:35 This could be a single device
+that has multiple cores inside
+04:38 of it, or we may be
+using an infrastructure
+04:40 with multiple
+computers to provide
+04:42 this parallel processing.
+04:44 So instead of having
+a single CPU that's
+04:46 handling a large number
+of complex transactions,
+04:49 we can spread those transactions
+across multiple CPUs.
+04:52 And that would allow us to
+complete those transactions
+04:55 much more efficiently.
+04:57 This also provides a
+level of resiliency.
+04:59 If one of those processors
+happens to become unavailable,
+05:02 we can still spread the load
+across the remaining processors
+05:05 in our parallel
+processing infrastructure.

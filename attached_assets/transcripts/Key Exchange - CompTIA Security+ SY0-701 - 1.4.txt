@@ -1,0 +1,151 @@
+00:02 As we've been discussing
+in our previous videos,
+00:05 we've talked about
+how important it
+00:06 is to have an encryption
+key that is only
+00:09 known by the person
+encrypting the data
+00:11 and the person
+decrypting the data.
+00:13 Well, this brings up a
+logistical challenge,
+00:15 especially when we need to
+encrypt a large amount of data
+00:18 across the internet,
+is, how do you
+00:20 share that encryption key
+between those two people
+00:23 without physically
+transferring that encryption
+00:26 key across an insecure
+medium like the internet?
+00:29 One way to do this is by
+exchanging the key out
+00:32 of band, which means we're
+not going to use the network.
+00:35 That means we would need to find
+some other method to transfer
+00:38 that key from one
+place to the other.
+00:40 You can think back to the
+person with the suitcase that
+00:43 is handcuffed.
+00:44 And they hop on the train.
+00:46 And they go across the country.
+00:47 And they hand that suitcase
+off to someone else.
+00:50 And now both sides
+of the conversation
+00:52 will have the same key.
+00:53 You could of course
+accomplish the same thing
+00:55 by using a courier or calling
+someone on the telephone
+00:59 or simply exchanging
+the key in person.
+01:02 But on the internet, we don't
+have the luxury of time.
+01:04 We need to be able to encrypt
+a single communication
+01:07 immediately in our browser.
+01:09 So we would need to use some
+type of in-band key exchange,
+01:13 which means some
+type of information
+01:15 is going to be sent
+across the network.
+01:17 Sometimes, you can do this by
+using additional encryption
+01:20 mechanisms.
+01:20 For example, you could
+use asymmetric encryption
+01:23 to encrypt a symmetric key, send
+that asymmetrically encrypted
+01:28 key to a third party,
+and they can decrypt
+01:30 it to obtain the symmetric key.
+01:33 This allows us to securely
+transfer these encryption keys
+01:36 across the network.
+01:37 And it all occurs
+relatively quickly.
+01:39 This is something
+that's commonly
+01:40 done with keys that
+may be only used
+01:42 for a short period of time.
+01:44 For example, things
+like session keys
+01:46 are used for temporary basis.
+01:48 We then remove
+those session keys
+01:50 and use a new session
+key for the next session.
+01:53 For example, a client could
+encrypt a random or symmetric
+01:57 key that could be
+used for a session
+01:58 and encrypt it with a
+server's public key.
+02:01 The client would then send
+that encrypted information
+02:04 to the server.
+02:04 And the server would
+use its private key
+02:07 to decrypt that session key.
+02:09 Since session keys tend to
+be ephemeral or temporary,
+02:13 we can use that session key,
+discard it, and then perform
+02:16 this process again to
+transfer a new session
+02:19 key between systems.
+02:21 There's also another
+way to create
+02:23 a symmetric key
+between two devices
+02:25 by using public
+key cryptography.
+02:28 This is something
+that will allow
+02:30 us to create the
+same symmetric key
+02:32 on both sides of
+the conversation
+02:34 without sending the symmetric
+key across the network.
+02:37 Here's how this works.
+02:39 We would start with Bob's side.
+02:40 Bob obviously has a private
+key that no one has but Bob.
+02:44 Alice also has a private key.
+02:46 Her private key is
+only known to herself.
+02:49 We would then combine
+Bob's private key
+02:52 with Alice's public key.
+02:54 Alice's public key is
+obviously known to everyone.
+02:57 So Bob would easily have
+access to that information.
+03:00 Conversely, Alice can
+combine her private key
+03:03 with Bob's public key.
+03:05 And since both Bob
+and Alice are using
+03:08 keys that are
+mathematically related,
+03:10 they create the same symmetric
+key from that algorithm.
+03:14 We refer to these as
+key exchange algorithms.
+03:17 We're not performing any type
+of encryption or hashing.
+03:20 We're instead building
+the same symmetric key
+03:23 on both sides of
+the conversation,
+03:25 even though we didn't
+send that symmetric key
+03:28 across the network.

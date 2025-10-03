@@ -1,0 +1,645 @@
+00:02 If you ask an IT professional
+where the safest place to store
+00:05 data might be,
+some might tell you
+00:07 that your on-premises
+infrastructure is the safest.
+00:11 Others might tell you a
+more secure environment
+00:13 is in the cloud.
+00:14 Both of these, of course,
+have their advantages
+00:17 and disadvantages when
+it comes to security.
+00:19 But of course, there are
+many other considerations
+00:22 to take into account.
+00:23 If your security
+is in the cloud,
+00:25 then it's centralized with
+all of your other cloud-based
+00:27 services.
+00:28 There's no hardware that
+you have to support.
+00:31 There's no separate
+data center that
+00:32 needs to be cooled and staffed.
+00:34 And the third party providing
+the cloud based services also
+00:37 provides the security.
+00:39 If you have your
+own data center,
+00:40 then all of your
+security technologies
+00:42 are local and on-premises.
+00:44 But this also
+means that you have
+00:46 to support all of those
+systems, which, of course, has
+00:50 a cost associated with it.
+00:51 From the attacker's
+perspective, they
+00:53 don't care where the
+security happens to be.
+00:56 They're working to
+circumvent and get around
+00:58 the security regardless of
+whether it's in the cloud
+01:01 or on premises.
+01:03 If everything is
+in house, then you
+01:05 have complete control
+over the decisions made
+01:07 with the security, the options
+that are available to install,
+01:11 and you manage the
+entire process.
+01:13 In
+01:13 Most on-premises
+infrastructures,
+01:15 there is an IT team that handles
+the management and maintenance
+01:19 of all of these systems.
+01:20 The staff that's managing
+this on-premises security
+01:23 are well-trained,
+professional, and cost more
+01:26 than something that
+might be in the cloud.
+01:29 But of course, when you
+have your own data center,
+01:31 you have complete control
+of all of the data
+01:33 and all of the systems.
+01:35 If you want to make a
+change to an existing system
+01:37 or modify a security posture,
+you simply do that yourself.
+01:41 You don't have to
+call a third party
+01:42 or access your cloud
+provider to make that happen.
+01:45 However, if you'd like to
+bring additional equipment
+01:48 into the data center,
+there are obviously
+01:50 costs for purchasing
+the equipment,
+01:51 and it does take time
+to purchase, configure,
+01:54 and install this technology.
+01:56 In most organizations, the
+technology is decentralized.
+01:59 You might have
+multiple locations
+02:01 for your organization, you
+might be using multiple cloud
+02:04 providers, and of
+course, there's
+02:06 more than one
+operating system that's
+02:07 running on all of these
+systems in your environment.
+02:10 From a security
+perspective, this
+02:12 becomes challenging to manage.
+02:13 Having all of these
+different systems
+02:15 in so many different
+places create
+02:17 a challenge for IT professionals
+to maintain the security
+02:20 of their data and applications.
+02:22 To address these challenges,
+many security professionals
+02:25 will create a
+consolidated management
+02:27 view of all of their systems
+from one single console.
+02:31 This allows ongoing monitoring
+of every user, every device,
+02:35 every application,
+and anything else
+02:37 that's important to monitor
+from a security perspective.
+02:39 You might get
+consolidated alerts
+02:41 brought to a single console.
+02:43 There might be a consolidated
+log file analysis
+02:46 so you can easily search
+for information regardless
+02:49 of where it might be
+in the organization.
+02:51 And there might be
+a global process
+02:53 for maintaining systems and
+keeping everything up to date.
+02:57 Having this
+centralized point where
+02:59 you can view the
+entire organization
+03:01 does provide
+additional visibility,
+03:03 but it does create a
+single point of failure.
+03:05 If you lose the console,
+you've effectively
+03:08 lost your visibility to what's
+going on with your security.
+03:11 And as your organization
+grows larger and larger,
+03:14 that system begins
+working more and more.
+03:17 You may need additional
+storage space
+03:18 to handle the increasing
+number of logs,
+03:21 and you might need
+additional CPU power
+03:23 to be able to manage the
+additional alerts and alarms
+03:26 that might be received.
+03:28 Virtualization is also
+a significant technology
+03:31 that's running in practically
+anyone's data center.
+03:34 This allows us to run Windows,
+Linux, and other operating
+03:37 systems and be able to build
+these systems instantly
+03:40 and tear them down when needed.
+03:42 One challenge with a
+virtualized environment
+03:45 is that each individual
+virtual machine
+03:48 needs to have its
+own operating system.
+03:50 The architecture starts
+with the infrastructure,
+03:53 or the physical device that
+everything will run on,
+03:56 and then there's
+software that runs on top
+03:58 of that called the hypervisor.
+03:59 The hypervisor's
+job is to manage
+04:01 all of the resources between
+the separate virtual machines
+04:04 running on that system.
+04:06 Each virtual machine requires
+its own guest operating system.
+04:10 And on top of that
+guest operating system
+04:11 will be the applications
+that you need
+04:13 to run in your environment.
+04:15 Looking at this diagram,
+you can probably
+04:17 see where different
+inefficiencies might be.
+04:20 For example, let's say
+that every guest operating
+04:22 system on this hypervisor is
+all running exactly the same OS.
+04:26 Maybe this is the
+same Linux operating
+04:28 system or the same
+Windows operating system.
+04:31 Even though it's
+all the same OS,
+04:33 you still need to run
+three separate instances
+04:36 of that operating system
+even though they're all
+04:39 identical to each other.
+04:41 To address some of
+these inefficiencies,
+04:43 some organizations are moving
+from a virtualized environment
+04:46 to a containered environment.
+04:48 Containerization
+is a way to also
+04:51 have multiple applications
+running simultaneously,
+04:53 all on one single
+piece of hardware.
+04:56 The container in
+this containerization
+04:59 is the applications that sit on
+top of the container software.
+05:03 That container
+has everything you
+05:04 need to be able to
+run that application
+05:06 except for the operating system.
+05:09 The containerization software
+manages this relationship
+05:12 between the operating
+system on the device
+05:14 and the application that's
+running on top of it.
+05:16 This effectively allows you to
+swap applications in and out,
+05:20 especially when those
+applications are all sharing
+05:23 the same host operating system.
+05:25 And similar to virtualization,
+all of these containers
+05:28 are isolated from one another.
+05:30 Each application can
+only see the application
+05:33 that's running in that
+individual container, which
+05:36 makes it very efficient to
+be able to remove or turn off
+05:39 a container and
+replace and add others.
+05:42 You'll also notice that
+each of these containers
+05:45 is referencing a single
+host operating system that's
+05:47 running on this infrastructure.
+05:49 So generally, these
+apps have already
+05:51 been designed to run on that
+single host operating system.
+05:54 And that means that
+everything that's
+05:56 on that particular system might
+be running inside of Windows.
+05:59 You might have a
+separate containerization
+06:01 system that would support
+applications running in Linux.
+06:05 So to compare a
+virtualized environment
+06:07 versus a containerized
+environment,
+06:09 you can see they all start
+at the bottom with hardware
+06:12 that everything is running on.
+06:13 That is the
+infrastructure itself.
+06:15 This changes a bit as we
+move up through the stack.
+06:18 You can see that a
+hypervisor is what
+06:20 sits on top of
+the infrastructure
+06:22 in a virtualized
+environment, but
+06:24 for a containered
+environment, we've
+06:26 got a host operating
+system that is
+06:28 running on that infrastructure.
+06:29 On top of the host
+operating system
+06:31 is the containerization
+software.
+06:33 One of the most popular
+is called Docker.
+06:35 And that is the
+software that then
+06:37 manages all of these
+different apps that
+06:39 are running on the system.
+06:40 In a virtualized environment,
+our guest operating systems
+06:44 are running as separate entities
+on each virtual machine.
+06:47 There are, of course,
+advantages and disadvantages
+06:50 to both of these types
+of implementations,
+06:52 and you should find
+the one that works
+06:54 best for the types of
+applications and deployment
+06:57 model that you have.
+06:59 A relatively new categorization
+of infrastructure devices
+07:02 is called IoT, or
+Internet of Things.
+07:05 These are devices
+that are designed
+07:07 to be integrated
+into your network
+07:09 and support some of the
+features and services
+07:11 that you use on a
+day to day basis.
+07:13 For example, you might
+have sensors in your home
+07:16 or business that are
+monitoring the temperature
+07:18 and managing the
+heating and cooling,
+07:20 or your offices may have an
+automatic lighting system
+07:24 using internet of things.
+07:25 At home, internet
+of things might
+07:27 look like home automation
+tools, garage door openers,
+07:30 and video doorbells.
+07:31 You might be wearing an
+internet of things technology
+07:35 if you have a smartwatch or
+some type of health monitor.
+07:38 And at work, you may find that
+internet of things technologies
+07:41 are monitoring the
+air quality, they're
+07:43 setting the
+temperature, and they
+07:45 may be turning on and turning
+off the lights automatically
+07:48 in the workplace.
+07:49 IoT devices are very convenient.
+07:51 They provide automation
+and flexibility of things
+07:55 that, normally, we
+wouldn't have access to.
+07:57 But they also come
+at a cost, especially
+07:60 from a security perspective.
+08:02 These organizations that
+are designing and developing
+08:05 thermostats, lighting systems,
+video doorbells, and the like
+08:09 are very good at creating
+temperature and video
+08:12 doorbells, but they may not
+be security professionals.
+08:15 So we do have to
+think about how we
+08:17 would implement IoT devices
+in an environment that
+08:20 is highly secure.
+08:21 It only takes a
+single IoT device
+08:24 to be exploited for
+an attacker to have
+08:26 full access to the devices
+inside of your network.
+08:30 If you work in an
+environment where
+08:31 there are large
+pieces of machinery,
+08:33 then these are probably
+networked together using SCADA.
+08:37 SCADA is the Supervisory Control
+and Data Acquisition System.
+08:40 Sometimes, you'll hear this
+referred to as an Industrial
+08:43 Control System, or ICS.
+08:46 So if you work for a
+manufacturing company
+08:48 or in power
+generation, then you're
+08:50 probably very familiar
+with this type of equipment
+08:52 and connecting all of these
+devices together using SCADA.
+08:56 This allows the technicians to
+sit in a centralized control
+08:59 room, monitor the status of all
+of these pieces of equipment,
+09:02 and be able to make changes and
+modifications in the control
+09:06 room rather than having
+to physically visit
+09:08 every piece of equipment.
+09:10 One characteristic
+that tends to be
+09:12 very similar across many
+different organizations
+09:15 when it comes to SCADA
+is that all of these
+09:17 need to be completely
+segmented from the outside.
+09:20 You can imagine
+the security issues
+09:22 that could arise if
+someone was to gain access
+09:24 to power generation
+systems or oil refineries.
+09:28 This could have a
+dramatic impact not just
+09:30 on immediate power needs,
+but could affect it
+09:33 for a long period of time.
+09:35 This is why you'll find that
+many SCADA systems are some
+09:37 of the most secure that
+you'll find in the world,
+09:39 and for good reason.
+09:41 If you use Windows, Linux,
+or other operating systems
+09:45 on your desktop, your tablet,
+or your mobile devices,
+09:48 then you're using a
+non-deterministic operating
+09:51 system.
+09:51 That means that there's
+no single process that
+09:54 can suddenly grab all of
+the resources of the system
+09:57 and take priority.
+09:59 But there are some
+systems that need
+10:00 that kind of deterministic use.
+10:02 If you're driving an automobile,
+using military equipment,
+10:06 or setting up
+manufacturing equipment,
+10:08 then you're probably going to
+need a deterministic operating
+10:11 system.
+10:12 You may have already taken
+advantage of an RTOS,
+10:14 or a Real-Time Operating
+System, when you drive your car.
+10:17 If you're in a
+situation where you
+10:19 need to brake the
+vehicle very quickly,
+10:21 your entire system will suddenly
+focus on that breaking system
+10:24 and make sure that you're not
+able to skid out of control.
+10:27 The anti-lock brakes kick
+in immediately, understand
+10:30 the environment that you
+happen to be driving in,
+10:33 and can safely
+bring you to a stop.
+10:35 As you can imagine, we are
+very sensitive to any security
+10:38 issues that may be associated
+with our real-time operating
+10:40 systems.
+10:41 We don't have the luxury
+of these types of operating
+10:44 systems able to wait around
+while something else is
+10:47 occurring in the
+operating system itself.
+10:49 We're obviously not
+installing antivirus
+10:51 or anti-malware software
+into our automobiles,
+10:55 but the same type
+of security concern
+10:57 certainly applies regardless
+of what system it might be.
+11:01 This is why those systems tend
+to be very self-contained,
+11:03 and it's very difficult
+to find a way in
+11:06 to even access the operating
+system in that equipment.
+11:09 It might also be
+difficult to gain access
+11:12 to an operating system that's
+running on an embedded system.
+11:15 An embedded system is one
+where the hardware and software
+11:18 are all created as
+a self-contained and
+11:20 purpose-built device.
+11:22 Sometimes, we see
+these embedded systems
+11:24 working as single
+components that
+11:26 make up a much larger device.
+11:28 We also generally find that
+embedded systems are created
+11:31 for one sole purpose, and
+that's the only process
+11:34 that that embedded system does.
+11:36 This would not be a technology
+where different apps might
+11:39 be loaded or you might pull
+in different capabilities
+11:42 from a centralized app store.
+11:43 Instead, these are
+designed to do one thing
+11:46 and do that one thing
+very efficiently.
+11:48 For example, the
+traffic lights that you
+11:50 see when you're out
+driving in your car
+11:51 are all controlled through
+an embedded system.
+11:54 The digital watches
+that we use today
+11:56 are very good at providing us
+with information on weather
+11:59 and time, and you'll
+notice that there's
+12:01 no direct access
+into an operating
+12:03 system on that embedded system.
+12:05 And in a doctor's
+office or a hospital,
+12:08 you've probably seen monitoring
+equipment for medical use,
+12:11 and that is certainly
+a very advanced form
+12:13 of an embedded system.
+12:15 One concern that most
+security professionals have
+12:18 is maintaining the
+uptime and availability
+12:20 of their critical systems.
+12:21 One way to provide this
+uptime is through the use
+12:24 of high availability.
+12:26 This gives you a way to keep
+a system constantly running
+12:29 even if one part of
+the system was to fail.
+12:31 This would be one
+step up from something
+12:34 that might simply be redundant.
+12:36 Redundant means that we have
+multiple systems available so
+12:39 that one system can be
+used if another one fails.
+12:41 But it doesn't imply that
+this system would always
+12:44 be available.
+12:45 You may have to pull a redundant
+system out of the closet,
+12:48 put it into the rack,
+power it on, configure it,
+12:51 and finally, that
+system would provide
+12:53 some type of availability.
+12:55 We often refer to high
+availability as HA.
+12:58 So there may be an
+HA configuration
+12:60 for a pair of firewalls
+that you've installed.
+13:02 If one of those firewalls
+was to stop working,
+13:05 it would fail over to the other
+highly available firewall.
+13:08 Sometimes, this
+high availability
+13:10 can be configured with
+additional efficiencies.
+13:13 In our last example
+with the firewalls,
+13:15 we had a primary firewall
+and we failed over
+13:18 to a backup that was simply
+waiting for that primary
+13:21 to fail.
+13:22 But some firewalls
+can be configured
+13:24 so that both of those systems
+are active all the time.
+13:27 And if one of those
+firewalls was to fail,
+13:29 the other would continue
+to work normally,
+13:31 and all of the traffic would
+continue to flow without anyone
+13:34 knowing there was a failure.
+13:36 When you start designing
+highly available systems,
+13:39 you also tend to
+spend more money.
+13:40 In our previous example
+with the firewalls,
+13:42 we needed two separate firewalls
+to provide that HA capability.
+13:46 But if we have two
+separate firewalls, maybe
+13:49 we also need two separate
+network infrastructures.
+13:52 And if we have that, perhaps
+we need two separate power
+13:55 systems.
+13:55 You can continue to
+add on these systems
+13:58 and build out and plan
+for additional HA.
+14:00 But as you do this, there
+will be more and more costs
+14:03 associated with that.
+14:04 And eventually,
+you'll get to a point
+14:06 where you'll need
+to make a business
+14:07 decision on whether you'll spend
+that additional money to be
+14:10 highly available
+or if you'll simply
+14:12 take the risk of that downtime.

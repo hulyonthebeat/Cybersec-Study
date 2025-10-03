@@ -1,0 +1,93 @@
+00:02 Blockchain technology
+is often described
+00:04 as a distributed ledger.
+00:06 This is a ledger that's
+available for anyone
+00:09 to be able to see.
+00:10 And its job is to keep track
+of individual transactions.
+00:14 One interesting characteristic
+of the blockchain
+00:16 is that everyone who's
+participating on the blockchain
+00:20 can maintain the
+ledger, and everyone
+00:22 has a copy of this ledger.
+00:24 Once changes are
+recorded in the ledger,
+00:26 those changes are
+distributed to everyone
+00:28 who also would like to
+maintain a copy of this ledger.
+00:31 This means we can use the
+blockchain for anything that
+00:34 would require us to keep
+track of transactions.
+00:37 This might be
+payment processing,
+00:39 digital identification,
+monitoring of the supply chain,
+00:42 or digital voting.
+00:44 First, we need some
+type of transaction.
+00:46 We might be transferring Bitcoin
+from one person to another.
+00:50 We might be creating
+a data backup,
+00:52 and we want to track the
+process of that backup transfer.
+00:55 Or maybe we're
+transferring a house title
+00:57 from one individual to another.
+00:59 Instead of sending the
+results of that transaction
+01:02 to one person, we send the
+transaction information
+01:05 to everyone who's participating
+as part of this blockchain.
+01:09 So every individual
+device in the blockchain
+01:11 that is keeping
+track of the ledger
+01:13 will also get a copy
+of this transaction.
+01:16 This transaction is then
+added into a larger block
+01:19 of transactions that
+will ultimately be
+01:22 processed into the blockchain.
+01:24 To complete the block, we
+add a hash to the block,
+01:27 and that provides integrity
+of all of the transactions
+01:30 that are part of this
+particular block.
+01:32 A copy of this block
+is now sent to everyone
+01:34 who has a copy of this
+particular blockchain's ledger.
+01:38 This hash is very useful
+because if somebody
+01:40 goes into the blockchain and
+modifies one of these existing
+01:44 transactions the hash is no
+longer going to be valid.
+01:47 And as other devices that are
+also maintaining the ledger
+01:51 see that a block has come
+through with an invalid hash,
+01:53 it throws out the block and
+confirms that this block
+01:56 has been modified.
+01:58 As you've probably seen with
+cryptocurrency and other
+02:00 applications that
+use the blockchain,
+02:03 this type of technology
+is one that we're
+02:05 able to use for many
+different purposes.
+02:07 And we'll certainly be seeing
+additional functionality
+02:10 from the blockchain
+in the future.

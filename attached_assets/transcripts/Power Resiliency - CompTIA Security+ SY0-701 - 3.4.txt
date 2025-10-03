@@ -1,0 +1,165 @@
+00:02 The one resource that connects
+all of our technologies
+00:05 together and is the
+foundation of everything we do
+00:08 is the power provided
+to our systems.
+00:11 We spend a great deal of time
+engineering our data centers
+00:14 to be able to support the power
+needs for all of our computing
+00:17 systems.
+00:18 And we also have
+to consider what's
+00:20 going to happen to this power
+if we happen to have an outage.
+00:23 Of course, most data centers
+don't make their own power.
+00:26 We have power provided to
+us by a local provider.
+00:29 And we can't control
+how available
+00:31 that power happens to be.
+00:33 If there's an outage
+to the power grid,
+00:35 then obviously we'll have an
+outage in our data center.
+00:38 For that reason, we
+design and develop systems
+00:40 for our data centers
+and other locations
+00:43 so that we always have some
+level of access to electricity.
+00:47 This might be an outage that
+occurs for minutes or hours,
+00:49 or it might be related
+to a natural disaster,
+00:52 and you may be without
+power for a number of days.
+00:55 If you're without power
+for a number of hours,
+00:57 you may be able to get through
+that outage with a UPS. A UPS
+01:01 is an Uninterruptible
+Power Supply,
+01:04 and it commonly has batteries
+or some other power source
+01:07 inside of it that
+allows us to keep up
+01:09 and running even when the main
+power is no longer operational.
+01:13 The UPS can get us
+through times when
+01:15 there are complete blackouts,
+where there's no power.
+01:18 Maybe there's a
+drop in voltage--
+01:19 we refer to that as a brownout--
+or an excessive amount
+01:23 of voltage.
+01:24 We refer to those as surges.
+01:26 There are different
+types of UPSes
+01:27 that you might use depending
+on your requirements
+01:30 and your budget.
+01:31 Lower-end UPSes tend to be
+offline or standby UPSes.
+01:36 This is a UPS that is constantly
+running on main power.
+01:39 But when that main
+power fails, there's
+01:41 an internal switch that
+moves from main power
+01:44 to battery backup.
+01:46 A line-interactive UPS
+is one that can slowly
+01:49 increase the amount of
+voltage if you happen to see
+01:51 a drop on your main power line.
+01:53 This can be especially
+helpful if you live in an area
+01:56 where there tend to be a
+large number of brownouts.
+01:59 And if you'd always like
+to run from battery backup
+02:02 and not have to worry
+about switching back
+02:04 and forth between main
+power and battery power,
+02:07 you might want to use an online
+UPS. You might also hear this
+02:10 referred to as a
+double-conversion UPS.
+02:14 The batteries inside of a
+UPS have a limited capacity.
+02:17 So you want to be sure that you
+get a UPS that is large enough
+02:21 to maintain the system
+for the amount of time
+02:23 that you'd like to cover
+during this power outage.
+02:26 There's also a number
+of different features
+02:28 that you can get with
+the UPS. For example,
+02:30 you can choose how much
+battery capacity might
+02:33 be in a particular UPS version.
+02:35 And if that battery tends
+to get lower and lower,
+02:38 you can have the UPS send
+signals to your systems
+02:41 to automatically shut them down
+gracefully before the battery
+02:44 power is completely depleted.
+02:46 You also have choices
+over the number of outlets
+02:48 that might be available
+in the back of the UPS.
+02:50 And some UPSes include
+additional suppression features
+02:53 to plug in an ethernet
+or telephone cable.
+02:57 If you need more
+than temporary power,
+02:59 then you might want to
+look into a generator.
+03:01 A generator provides
+long-term power backup.
+03:04 And as long as you have
+fuel, the generator
+03:06 will continue to
+provide you with power.
+03:09 Some generators are
+large enough to power
+03:11 an entire building or
+a section of outlets
+03:13 inside of the building.
+03:15 If this generator
+provides partial power,
+03:17 then you'll probably
+find outlets
+03:18 inside the building that are
+marked as generator power.
+03:22 Most organizations
+will take advantage
+03:24 of both types of power backups,
+both the UPS and the generator.
+03:29 This is because the power outage
+tends to cause the generator
+03:32 to turn on.
+03:33 But there's a ramp-up
+process while the generator
+03:36 is starting up.
+03:37 And during that
+time frame, you may
+03:39 be without power
+for about a minute.
+03:41 So you can use your UPS to
+cover that time frame when
+03:45 the generator is not running.
+03:46 And then, once the generator
+provides power to the building,
+03:49 everything can move
+over to generator power.

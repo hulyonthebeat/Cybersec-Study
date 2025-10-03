@@ -1,0 +1,197 @@
+00:02 A code injection attack is a
+very common application attack
+00:06 where the attacker will put
+their own code into information
+00:09 that is input into
+the application.
+00:11 This obviously is an
+attack that should not
+00:14 be allowed in the application,
+but the application developers
+00:17 have to put checks
+into their code
+00:19 to prevent any type of
+unnecessary or unwanted
+00:22 application data being injected
+during the normal input
+00:26 into the app.
+00:27 And you'll hear about
+many different kinds
+00:29 of code injections.
+00:30 There is HTML code injection,
+SQL injections, XML injections,
+00:35 and others.
+00:36 Let's look at one specific
+type of code injection.
+00:39 This is the SQL injection.
+00:41 SQL stands for Structured
+Query Language.
+00:44 It's probably the
+most popular way
+00:46 to have an application
+interact with a database.
+00:49 The way your application
+is supposed to work
+00:51 is that it will take
+information that you're
+00:53 inputting into the application
+and use that information
+00:56 as queries into the database.
+00:58 A SQL injection, or
+SQLi, allows an attacker
+01:02 to put their own requests
+into this query that's
+01:05 being made to the database.
+01:06 Obviously, the application
+should not be allowing this,
+01:09 but if an application doesn't
+have the proper checks,
+01:12 then you can send anything
+you'd like to the database.
+01:15 This is also often not a
+difficult vulnerability
+01:18 to exploit.
+01:18 You can do this within
+the browser that's
+01:20 being used as the front
+end to the application
+01:23 and simply inject your data
+into the input fields that are
+01:26 already in that application.
+01:29 If you were to look
+behind the scenes
+01:30 at the code that's communicating
+between your browser
+01:33 and the web server
+and database server,
+01:35 you would see
+something like this.
+01:37 This is website code that
+does a SELECT asterisk
+01:41 FROM users WHERE name equals,
+and then everything in red
+01:45 is added by the application.
+01:47 In this particular query,
+you're asking the database
+01:50 to select all information where
+a particular username equals
+01:54 a username that you're
+putting into the app.
+01:57 So if you're using an
+application where you're
+01:59 putting in a name to search,
+such as the name Professor,
+02:03 the code that's
+sent to the database
+02:04 says select
+everything from users
+02:07 where name equals Professor.
+02:09 Now, normally, that would be
+the end of the transaction.
+02:13 But if this application is
+vulnerable to code injection,
+02:16 we can add our own SQL
+code into this query.
+02:20 So instead of just
+asking for a username,
+02:23 we would SELECT asterisk
+from users WHERE name equals
+02:26 Professor or 1 equals 1.
+02:30 This is a common form to be
+able to ask for everything
+02:35 that may be in the database
+because, obviously, 1
+02:38 does equal 1.
+02:39 And if you ever see any code
+being sent to a database where
+02:43 the request is
+asking if 1 equals 1,
+02:46 it's very likely that you've
+run into a SQL injection.
+02:49 You can also see how easy it is
+to exploit this vulnerability.
+02:53 All you have to do is
+add additional code
+02:55 into the input line
+of the application.
+02:58 There's no additional software
+that has to be written.
+03:00 You don't have to
+somehow make a user click
+03:02 a piece of information.
+03:04 All you have to do is add
+additional code into the app.
+03:07 This type of exploit
+can also provide you
+03:10 with a great deal of control
+of the data in that database.
+03:13 Because you're circumventing
+the security of this database,
+03:16 you effectively now
+have complete control
+03:19 to the data inside.
+03:20 You can view everything
+that's in the database,
+03:22 or delete everything
+that's in the database,
+03:24 or simply make changes
+or bring the database
+03:27 down so that nobody
+can access the data.
+03:30 Let's look at an example
+of SQL injection.
+03:32 I'm using an application
+that has been specifically
+03:36 written to be vulnerable.
+03:37 It's part of a series of
+applications called webgoat.
+03:40 And you can find
+it at webgoat.org.
+03:43 In this case, we have
+two pieces of information
+03:46 we're going to add
+to the application,
+03:47 an employee name,
+which is Smith,
+03:49 and a transaction
+authentication number, which
+03:52 is something like a password.
+03:54 And we're going to add that
+into that field for 3SL99A.
+03:59 So if you were normally
+logging in with your name
+04:02 and your password, you
+can click Get Department,
+04:04 and it shows you the
+department information
+04:06 for that particular query.
+04:08 Notice that this query is
+limited to the name Smith
+04:11 and to this specific transaction
+authentication number.
+04:15 Now let's use SQL
+injection to view
+04:17 all of the information that's
+inside of the database.
+04:20 We'll use the same username
+and the same transaction
+04:24 authentication
+number, but I'm going
+04:26 to include additional
+injected code into this field.
+04:29 We'll put in apostrophe or
+apostrophe 1 apostrophe equals
+04:34 apostrophe 1.
+04:36 So we're adding in that
+additional code that says,
+04:39 look for everything where the
+transaction authentication
+04:42 number is 3SL99A or any place
+where 1 happens to equal 1.
+04:48 And since 1 does equal 1,
+when we Get Department,
+04:51 it provides us with everything
+that's in the database.
+04:55 And we effectively now
+have complete control
+04:57 of all of this data.

@@ -1,0 +1,240 @@
+00:02 You often hear myself and many
+other security professionals
+00:05 tell you to always keep your
+operating systems up to date,
+00:08 make sure all of your
+applications have been patched,
+00:11 and any time a new set
+of updates comes through,
+00:14 you should make sure that
+you patch your system
+00:16 as soon as possible.
+00:17 This will make sure that
+you're able to avoid
+00:19 any type of vulnerabilities or
+security problems associated
+00:23 with this older code.
+00:24 But of course, when you're
+installing an application
+00:27 to a device, there's
+always a concern
+00:29 that the application itself
+might have malicious software
+00:32 inside of it.
+00:33 And the same thing
+applies to these updates.
+00:35 We're effectively
+installing a new application
+00:38 each time we install
+these updates,
+00:40 and it may be possible
+for an attacker
+00:42 to find some way to get
+their malicious code embedded
+00:45 within the update itself.
+00:48 And although we're telling
+you to update your system as
+00:50 quickly as possible when you
+find one of these security
+00:53 patches, there are a
+number of best practices
+00:56 that are associated with
+this update process.
+00:58 First, before you make
+any changes to any system,
+01:01 you should have a backup.
+01:03 This ensures that if something
+does go wrong during the update
+01:06 process, you can revert back
+to the previous configuration,
+01:09 and you'll be back
+up and running again.
+01:11 You should also make sure that
+the sources that you're using
+01:14 for this update are trusted.
+01:16 This means the
+software that you're
+01:18 using during this update
+is coming from a source
+01:20 that you commonly would use or
+one that is commonly associated
+01:24 with this update process.
+01:26 And it's always worth
+mentioning again
+01:28 that your backup can solve
+a lot of problems for you
+01:31 if something does go wrong
+during the update process.
+01:34 Here's an example of a message
+that you might commonly
+01:36 see when an application
+needs to be updated.
+01:39 This is for the Chrome
+browser, and it says, "You
+01:41 are using an older version.
+01:43 Update now to keep your
+Chrome browser running
+01:45 smoothly and securely.
+01:46 Your download will
+begin automatically.
+01:48 If not, click here" where
+it says Update Chrome.
+01:51 If this is a message that
+appears when you first
+01:53 start your browser before you
+visited any other websites,
+01:57 then there is a
+reasonable amount of trust
+01:59 you can associate with
+this update message.
+02:01 But what if this
+is a message that
+02:02 appears once you visit
+one of the links that's
+02:05 provided from a Google search?
+02:07 There might be a question as to
+whether this particular update
+02:10 is legitimate.
+02:11 And it may be something
+you want to perform
+02:13 a bit of extra checks before
+clicking that Update Chrome
+02:17 button.
+02:17 We're very often
+installing these updates
+02:20 from a file that
+has been downloaded
+02:21 from a third-party website.
+02:23 So we need to look
+at where we're
+02:25 downloading this file from.
+02:27 And we need to understand
+more about what might happen
+02:29 if we perform this update.
+02:31 We should make sure
+that the source
+02:32 is one that is indeed
+trusted, that we're
+02:35 going to a site that commonly
+hosts these types of patches.
+02:39 If we're getting some
+random pop-up message
+02:41 during our normal web-browsing
+session that tells us
+02:44 that we need to
+click here to update,
+02:46 this might not be a
+legitimate update message.
+02:49 And if you want to have a
+relatively high amount of trust
+02:52 regarding this
+particular patch, you
+02:53 should download
+the update directly
+02:55 from the application
+developer site.
+02:57 And many operating
+systems will only
+02:60 install applications if
+they've been digitally signed.
+03:03 That means that we'll get
+a message during the update
+03:05 process that tells us that this
+application is from Microsoft,
+03:09 or Adobe, or Google, and we
+can see the digital signature
+03:13 associated with that update.
+03:15 Because the digital signature
+is put there by the application
+03:18 developer and our
+operating system validates
+03:20 that digital signature, we
+can have a high level of trust
+03:23 that this particular
+update is legitimate.
+03:26 Sometimes, an application will
+have its own update process
+03:30 built into the app itself.
+03:32 This usually does have security
+checks and digital signatures
+03:35 built into this process.
+03:36 And although you might not
+see the digital signature,
+03:39 the update process
+of the application
+03:41 is automatically performing
+that verification.
+03:43 This process has a
+high amount of trust
+03:46 because it's the
+application itself
+03:48 that is performing the update.
+03:50 You don't have to download
+any files yourself.
+03:52 And the update is being verified
+as coming from the manufacturer
+03:56 of the software.
+03:57 However, this process
+is not a 100% guarantee
+04:02 that the code that you're
+updating is indeed legitimate.
+04:05 In December of 2020,
+the company SolarWinds
+04:08 reported that their application
+Orion was performing updates
+04:12 for users, but the update itself
+contained malicious software.
+04:16 These updates followed the
+internal update process
+04:19 for the Orion application.
+04:21 The update itself was digitally
+signed by the company.
+04:24 And to anyone who's ever
+performed an update,
+04:26 this looked like a normal update
+from a legitimate application
+04:30 developer.
+04:31 Unfortunately, months
+earlier, attackers
+04:33 had gained access to
+the development system
+04:36 in SolarWinds itself
+and put their own code
+04:39 into the SolarWinds software.
+04:42 Their malicious
+code was rolled up
+04:43 into the normal
+updates that were
+04:45 provided by other application
+developers within the company.
+04:48 And the entire package
+was digitally signed
+04:51 and automatically
+distributed to their users.
+04:54 This Orion software is
+high-end management software,
+04:58 and some of the largest
+organizations in the world
+05:01 were running this software.
+05:02 This allowed attackers
+to gain access
+05:04 to hundreds of large
+governmental agencies
+05:07 and companies, and it
+allowed them to effectively
+05:10 have full rein to the
+entire system that was
+05:13 running this Orion software.
+05:15 And from there, they were able
+to jump from the Orion system
+05:18 to other unsecured systems
+within those organizations.
+05:22 This type of attack
+is relatively rare,
+05:24 but it does show that an
+attacker could use a trusted
+05:27 process to be able to
+automatically distribute
+05:30 their malicious code to
+hundreds or thousands of systems
+05:33 automatically.

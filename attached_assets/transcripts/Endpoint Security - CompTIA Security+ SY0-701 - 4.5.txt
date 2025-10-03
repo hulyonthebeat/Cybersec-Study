@@ -1,0 +1,404 @@
+00:02 The endpoint is the
+device used by the user.
+00:05 This might be a
+desktop, a laptop,
+00:07 or any type of mobile device.
+00:09 Applications running
+on this device
+00:11 can be exploited by an
+attacker to gain access
+00:13 to the user's data or other
+sensitive information.
+00:17 To be able to identify any
+of this malicious software,
+00:20 we need to not only monitor
+information that is inbound
+00:23 but also information that
+may be going outbound.
+00:26 There are many different
+platforms to monitor.
+00:28 We have systems on our desk.
+00:30 We have mobile phones that
+we're carrying around,
+00:32 tablets that we use
+throughout the day,
+00:34 and all of these devices may
+be susceptible to an attack.
+00:38 For that reason, we need more
+than just one single type
+00:41 of protection.
+00:42 We need to have a
+layered approach.
+00:44 And defense in depth
+means that we're
+00:46 going to have different
+types of security solutions
+00:49 on all of these
+different platforms.
+00:52 The first place to look at
+security in most organizations
+00:55 is at the edge.
+00:57 The edge is the part
+of the network where
+00:59 the inside of the network meets
+the outside or internet side
+01:02 of the network.
+01:03 And usually, we protect
+the edge through the use
+01:06 of a firewall that will
+monitor all traffic going
+01:08 from the inside to the
+outside and vice versa.
+01:12 This is usually managed through
+a number of security rules
+01:15 that are on the firewall
+itself, and those rules
+01:17 tend to be very static.
+01:19 Access control
+describes the ability
+01:21 to limit a device's access
+to a certain type of data.
+01:25 This might be a user who's
+on the outside trying
+01:27 to get access to inside
+data or vice versa.
+01:31 We can usually create
+access control rules
+01:33 that list a number of
+different parameters.
+01:35 For example, we can
+limit access based
+01:38 on the user name or the group
+that the user may belong to.
+01:41 We can also create
+rules based on where
+01:43 this user happens to be or where
+the data happens to reside.
+01:47 And we can also control
+which applications may
+01:50 be used to access that data.
+01:53 Access control lists can
+be modified or even removed
+01:55 at any time.
+01:56 This means the
+security administrator
+01:58 can modify what type
+of access is available,
+02:01 depending on the current
+security posture.
+02:04 When you have employees
+that are using
+02:06 so many different
+devices, there could
+02:08 be different configurations
+on every single one
+02:11 of these systems.
+02:12 For that reason, we need
+to constantly perform
+02:14 checks to make sure that
+that system is up to date
+02:17 with the latest
+security technologies.
+02:19 We refer to this check
+as a posture assessment.
+02:22 This is a process that's
+usually done on all devices--
+02:25 desktops, laptops, mobile
+devices, and anything else.
+02:29 We're looking for any
+part of the device that
+02:32 may not be up to the latest
+standards of security.
+02:34 We need to make
+sure that antivirus
+02:36 is installed and running.
+02:38 We need to make sure that the
+applications that are in use
+02:41 have been updated to
+their latest versions.
+02:43 But if these devices
+are not up to date
+02:45 with the latest security
+technologies, then
+02:47 we need to limit their access
+to our production network.
+02:51 A good time to perform
+a posture assessment
+02:53 is when a device first
+connects to the network
+02:55 or logs into the
+network remotely.
+02:58 From there, we should
+check different parameters
+03:00 on that device.
+03:01 For example, is the
+device a trusted device?
+03:04 Many organizations will
+put a company certificate
+03:07 on that device, and that
+identifies the device
+03:10 as being one that's trusted
+by the organization.
+03:12 We then can look at security
+utilities like antivirus.
+03:15 Is antivirus installed,
+and is it running,
+03:17 and is it updated with the
+latest set of signatures?
+03:20 Does this device have all of
+the corporate applications
+03:23 installed, and are all of
+those applications up to date
+03:25 with the latest versions?
+03:27 And we may want to look at
+the storage on this device
+03:29 to ensure that, if this
+is a remote device,
+03:32 we want to be sure that it's
+providing full disk encryption.
+03:35 And this type of check is
+not specific to one operating
+03:38 system or a specific
+application.
+03:40 This applies to
+any device running
+03:43 any operating system that
+might connect to our network.
+03:46 We can run these
+posture assessments
+03:48 in a number of different ways.
+03:49 We might have an agent that
+we have installed permanently
+03:52 onto these devices.
+03:53 We refer to these as
+persistent agents.
+03:56 This agent can run at any
+time, not just during the login
+03:59 process, and it can monitor
+any file and any application
+04:03 running on that system.
+04:04 Since this is software
+that's running
+04:06 on that particular
+platform, we always
+04:08 have to make sure that it's
+updated to the latest versions
+04:11 and that we're providing
+the latest signatures.
+04:13 Another type of agent is
+called a dissolvable agent.
+04:16 That means there's no
+formal installation required
+04:19 to get this software to
+run, and it's usually
+04:22 something that executes during
+a login process or a connection
+04:25 process.
+04:26 Once this agent
+performs its checks,
+04:28 it terminates itself and
+removes itself completely
+04:31 from that system.
+04:32 Another type of security control
+is an agentless Network Access
+04:36 Control, or NAC.
+04:37 This type of agent is
+integrated with Active Directory
+04:40 and only runs when you log in or
+log out of the Active Directory
+04:44 database.
+04:44 Since this is integrated
+with the database,
+04:47 it doesn't have a
+local agent, so there's
+04:49 nothing that can be scheduled.
+04:50 Since there's no agent
+installed onto a device,
+04:53 this can only
+operate when there's
+04:55 access to that Active
+Directory database
+04:57 such as during the login
+and logoff process.
+05:01 As a security
+administrator, you will
+05:03 be the one to determine what
+happens if a device does not
+05:06 pass the posture assessment.
+05:08 You have a lot of different
+options when that occurs.
+05:10 You might decide to
+quarantine the system,
+05:13 put it on its own
+VLAN, and provide them
+05:15 with instructions on how they
+can bring this system back
+05:18 into compliance.
+05:19 Once the user makes
+those changes,
+05:21 they can then perform the
+posture assessment again.
+05:24 And if everything
+passes, they can continue
+05:26 with the login process.
+05:28 It's estimated that there are
+over a million different virus
+05:32 variants being
+created every day.
+05:34 This means that our antivirus
+software has to constantly
+05:36 be updated, and
+we have to be sure
+05:38 that it's able to
+scale with these very
+05:40 large numbers of viruses.
+05:42 Given this large number
+of virus variants
+05:44 and the different
+ways that attackers
+05:46 are using to get
+into our systems,
+05:48 we need a more modern way
+to monitor these endpoints.
+05:51 One of those ways
+is through EDR.
+05:54 This is an Endpoint
+Detection and Response.
+05:57 EDR is designed to take
+the idea of signatures
+05:60 and extend its visibility into
+things like behavioral analysis
+06:04 or machine learning, be able
+to monitor processes running
+06:07 on the system, and correlate
+all of these together
+06:10 to determine if a
+threat might exist.
+06:12 This usually runs
+as an agent that's
+06:14 running on the
+endpoint very similar
+06:16 to an antivirus or
+anti-malware agent.
+06:19 EDR takes this one step further
+than antivirus or anti-malware
+06:23 by providing
+root-cause analysis.
+06:26 We are able to determine why
+that virus got onto that system
+06:30 and then work backward to
+find a way to remove the virus
+06:33 and then prevent it from
+infecting any other systems.
+06:36 The response to anything that
+may be found as suspicious
+06:39 can be completely automated.
+06:41 So if a virus or
+malware is suddenly
+06:43 discovered on a system, it
+can be automatically isolated.
+06:47 That particular malware
+can be quarantined.
+06:49 And we can have the
+entire system rolled back
+06:52 to a known-good configuration.
+06:54 All of this happens
+automatically.
+06:56 There's no user
+intervention required.
+06:57 And that system can
+be back up and running
+06:60 and that user working
+relatively quickly.
+07:03 We can also build a
+more intelligent EDR
+07:06 by creating an Extended
+Detection and Response.
+07:09 We refer to this as XDR.
+07:12 XDR provides
+additional intelligence
+07:14 and provides a larger
+scope of data input
+07:17 to discover any
+malicious software.
+07:19 This means that we can
+catch detections that might
+07:22 have previously been missed.
+07:23 And anything that may have
+come up as a false positive
+07:26 might now be
+properly categorized.
+07:28 And the long investigation
+times that would previously
+07:31 exist with different
+systems are now sped up
+07:34 through automation using XDR.
+07:36 Whenever there's
+a virus infection
+07:39 or an attack on a
+network, it often
+07:41 involves more than one system.
+07:42 So instead of having
+a single agent that
+07:45 only knows what's happening
+on a single device,
+07:48 XDR can interpret data
+from many different systems
+07:51 simultaneously.
+07:52 Add another data source relating
+to the type of network traffic
+07:56 running over the
+network, and you're now
+07:58 able to correlate information
+across multiple systems
+08:01 and very diverse data types.
+08:03 This provides a much
+more efficient process
+08:06 for identifying,
+investigating, and removing
+08:08 the malicious code.
+08:10 The key to XDR is being able to
+monitor a large amount of data
+08:14 and be able to correlate
+that data together.
+08:17 One data source
+that's used for XDR
+08:19 are user-behavior analytics.
+08:21 This interprets user
+activity to build a baseline.
+08:24 XDR knows what
+users would commonly
+08:27 be on this network, what devices
+these users would connect to,
+08:30 the type of network traffic that
+would commonly be transferred,
+08:33 and the data repositories that
+are accessed by these users.
+08:37 If we look at all
+of these data points
+08:39 and have an understanding of
+what normal activity might be,
+08:42 we can easily find when
+abnormal events occur.
+08:45 This definition of unusual, of
+course, can change over time.
+08:49 But it usually is
+referencing a set
+08:51 of rules that are configured
+in the XDR software.
+08:54 Maybe it's performing some
+type of pattern-matching
+08:57 to a known vulnerability,
+or maybe it's
+08:59 based on statistical
+analysis and making
+09:01 a best guess as to
+what type of traffic
+09:04 there might be on the network.
+09:05 The goal is to
+simplify the process
+09:08 of finding the
+malicious code and then
+09:10 stopping it in
+real time before it
+09:13 becomes a much larger problem.

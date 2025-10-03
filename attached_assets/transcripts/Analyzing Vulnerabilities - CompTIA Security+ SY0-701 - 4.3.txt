@@ -1,0 +1,430 @@
+00:02 One of the challenges when
+looking through log files
+00:05 or receiving reports
+of vulnerability scans
+00:08 is that you'll often have
+to sift through information
+00:11 that is simply not correct.
+00:12 We refer to this
+false information
+00:14 as a false positive.
+00:16 We've been given
+information that
+00:17 this particular vulnerability
+exists in this operating
+00:20 system.
+00:21 But after looking into it, you
+see that vulnerability really
+00:24 does not exist in that OS.
+00:26 In that scenario, you've
+been given a positive,
+00:29 but that positive is false.
+00:31 When you look at a report of
+all of the vulnerabilities that
+00:34 may exist on a system, they're
+usually in order of severity.
+00:38 So there may be high severity
+or critical vulnerabilities,
+00:42 and there may be some that
+are low or informational.
+00:45 Sometimes these
+vulnerabilities marked
+00:47 as low or informational
+are referred
+00:50 to as a false positive.
+00:52 Although these vulnerabilities
+are marked at a lower priority,
+00:54 they're still valid
+vulnerabilities,
+00:56 and they should not be
+referenced as a false positive.
+00:59 The reverse scenario
+to a false positive
+01:02 would be a false negative.
+01:03 And in many ways,
+a false negative
+01:05 is much worse than
+a false positive.
+01:08 A false negative means
+that the vulnerability does
+01:11 exist on that operating
+system, but you're scanning
+01:14 software did not detect it.
+01:16 That means, in your report
+of known vulnerabilities,
+01:19 you won't see that
+vulnerability listed anywhere.
+01:22 And if an attacker does
+come across that system,
+01:25 they may be able to exploit
+that vulnerability that you
+01:28 had no idea even existed.
+01:31 If you're planning to
+perform a vulnerability scan,
+01:33 it's always a good idea
+to update your signatures.
+01:36 That way, you'll minimize the
+number of false positives.
+01:39 And hopefully, you won't
+run into a situation
+01:41 where there's a false negative.
+01:43 And if you have questions about
+whether something is legitimate
+01:46 or not legitimate
+in the final output,
+01:48 you can always work with
+the scanning manufacturer
+01:51 directly to see if
+they can give you
+01:52 an updated set of signatures.
+01:55 This categorization of
+severity is an important one
+01:59 because the critical
+vulnerabilities will probably
+02:01 need to be addressed first,
+and the low and informational
+02:05 vulnerabilities may be
+the last thing to address.
+02:08 Without any type
+of context, it may
+02:10 be difficult to take
+a single vulnerability
+02:13 and determine what
+priority needs to be set.
+02:15 Fortunately, there are a
+number of publicly available
+02:18 vulnerability lists that have
+already set these priorities.
+02:21 This would allow you to take
+the list of vulnerabilities
+02:23 that you found and put
+them in order from most
+02:26 critical to least critical.
+02:28 If you'd like to see one
+of these scoring systems,
+02:31 they are available in the
+National Vulnerability Database
+02:34 that you can find
+at nvd.nist.gov.
+02:37 This list of vulnerabilities is
+synchronized with the main CVE
+02:41 list.
+02:42 And you can search through
+to find exactly what you're
+02:44 looking for.
+02:45 Each vulnerability in this
+list is assigned a score.
+02:48 We refer to this as the Common
+Vulnerability Scoring System,
+02:51 or CVSS.
+02:53 Each vulnerability has a
+score between 0 and 10,
+02:57 where 10 would be
+the most critical.
+02:59 These scoring systems have
+changed a bit over time.
+03:02 So often, there will
+be multiple scores
+03:04 available with the version
+number of the scoring system.
+03:07 For example, you might
+see a vulnerability that
+03:10 has different scores
+associated with it,
+03:13 and one of those scores
+might be the CVSS 2.0 score.
+03:16 The other might be
+a CVSS 3.x score.
+03:19 The industry wants to make these
+vulnerability lists valuable,
+03:22 and having a separate score
+allows you to prioritize them
+03:26 based on your specific needs.
+03:28 You'll often be referencing
+these vulnerability lists,
+03:32 especially when you see
+something unknown pop up
+03:34 in your vulnerability scanner.
+03:36 Fortunately, all of these
+lists are available online,
+03:38 and most vulnerability
+scanners will
+03:40 specify what CVE is associated
+with that vulnerability.
+03:45 You can cross-reference
+this against the National
+03:47 Vulnerability Database
+at nvd.nist.gov.
+03:50 You can also look at the Common
+Vulnerabilities and Exposures
+03:53 database, or the CVE,
+at cvve.mitre.org/cve.
+03:59 If the vulnerability is
+specific to Microsoft,
+04:01 you might even check
+the Microsoft website.
+04:03 And the URL is listed here
+for the Microsoft security
+04:07 bulletins.
+04:07 Most manufacturers
+will have a database
+04:09 of their own vulnerabilities.
+04:11 So once you've referenced
+the CVE database,
+04:13 you may want to go directly
+to the manufacturer
+04:16 to see what other
+information they can provide.
+04:18 Some vulnerability
+scanners are very
+04:20 good at identifying
+specific vulnerabilities
+04:23 and their related CVE.
+04:24 But some vulnerabilities
+may be very generic,
+04:27 or it may not have a
+CVE associated with it.
+04:30 So you may either want to verify
+that that vulnerability really
+04:33 exists or do additional research
+against the CVE database
+04:37 to see if you can identify it.
+04:39 Your vulnerability
+scanner is going
+04:41 to identify any
+vulnerabilities that it finds
+04:43 and then provide you with
+additional context of how
+04:46 that vulnerability is
+associated with a severity.
+04:50 The key to the
+vulnerability scanner
+04:52 is the database
+of vulnerabilities
+04:54 that it knows about.
+04:55 So before you begin any
+type of vulnerability scan,
+04:58 you want to make sure
+you're always using
+04:60 the latest set of signatures.
+05:02 Vulnerability scans
+are also able to search
+05:04 for many different types
+of vulnerabilities.
+05:06 For example, they can
+perform application scans
+05:09 to look for vulnerabilities
+inside of desktop applications
+05:12 or mobile apps.
+05:13 For example, CVE 2020-1889
+was a vulnerability
+05:17 that allowed a bypass
+in the WhatsApp desktop.
+05:21 Vulnerability scanners can
+also scan web applications
+05:24 located on a web server.
+05:26 CVE 2020-24981 is specific to
+an incorrect access control
+05:32 vulnerability in UCMS
+version 1.4.8 which
+05:36 is a web-based application.
+05:38 And your vulnerability
+scanner may
+05:40 be able to identify
+vulnerabilities
+05:42 inside of firewalls, switches,
+routers, and other network
+05:45 devices.
+05:46 CVE 2020-2579 found an issue
+inside of D-Link software
+05:53 and provided an option for
+fixing that particular issue.
+05:57 Once we've identified a
+vulnerability in our network,
+05:60 we want to understand
+how risky it
+06:02 might be to have
+that vulnerability
+06:04 existing on those systems.
+06:06 One of the ways that
+you can quantify that
+06:09 is with an exposure factor.
+06:11 An exposure factor is usually
+represented as a percentage.
+06:15 For example, if
+this vulnerability
+06:17 might cause this particular
+service to become unavailable
+06:20 half the time, we can specify
+that that is a 50% exposure
+06:24 factor.
+06:25 Or we know that this particular
+vulnerability doesn't
+06:28 have any patches, it's available
+on our public web servers,
+06:31 and, if somebody does
+exploit that vulnerability,
+06:34 they may be able to
+completely disable a service.
+06:36 In that situation, we
+might want to consider
+06:39 that a 100% exposure factor.
+06:42 The CVSS scores and your
+own exposure factor numbers
+06:45 can help you understand
+where to prioritize
+06:48 the fixes for these
+particular vulnerabilities,
+06:50 especially if you have
+limited resources.
+06:54 Another consideration
+when planning for patching
+06:56 is understanding
+the environment.
+06:58 This vulnerability might
+exist on a public cloud,
+07:01 or it might be in
+a test lab, and we
+07:03 would handle the patching for
+those in very different ways.
+07:06 We would obviously
+want to patch both
+07:08 of those different environments.
+07:10 But something that is
+on a public cloud that's
+07:12 accessible to everyone
+on the internet
+07:14 would obviously have
+a much higher priority
+07:17 than a single system
+located in a lab which
+07:20 has no other connectivity
+to the rest of the network.
+07:23 Every organization has a
+different set of metrics when
+07:26 it comes to determining what's
+important and what isn't.
+07:29 But usually, you would look at
+the number and type of users
+07:32 that would be
+accessing that system
+07:34 and whether the system is one
+that's only internally facing
+07:37 or whether it's one that
+may be available to others
+07:39 outside the organization.
+07:41 We might also want to consider
+if this application is
+07:43 a key or critical
+application for the company
+07:46 and if this application happens
+to be revenue-generating.
+07:49 And of course, if this is a
+relatively easy vulnerability
+07:53 to exploit, it may be
+at the highest priority
+07:56 for fixing as
+quickly as possible.
+07:59 The impact can also
+be very different
+08:01 depending on the type of
+organization it might be.
+08:04 Some organizations are much more
+sensitive to any type of outage
+08:07 than others.
+08:08 For example, Tallahassee
+Memorial Health
+08:10 in February of 2023 was
+hit with ransomware,
+08:14 and they were closed
+for two weeks.
+08:16 During that time frame, they had
+to divert all emergency cases
+08:19 to different
+hospitals, and anything
+08:21 that was scheduled for
+surgery during that time frame
+08:24 had to be canceled.
+08:25 There's a different
+set of considerations
+08:27 if your organization is one
+that is a power generator.
+08:30 For example, in March of
+2019 in Salt Lake City, Utah
+08:34 and LA County, California
+there were distributed
+08:37 denial-of-service attacks
+that brought systems down
+08:39 for both of those organizations.
+08:41 All of these attacks obviously
+had a dramatic impact
+08:45 on all of these organizations.
+08:46 But depending on the type
+of organization you are,
+08:49 the same exploit could have
+a very different effect
+08:52 across different organizations.
+08:55 One of the challenges of
+managing security patches
+08:58 is that you can't patch all
+devices all at the same time.
+09:01 You have to set some
+type of priority
+09:03 over which patch is
+installed first, which
+09:05 is installed second, and so on.
+09:07 The process of
+determining which device
+09:10 may be more important
+than another may depend
+09:12 on how risky it is to
+have that vulnerability
+09:15 exist on that device.
+09:16 We refer to this prioritization
+as a risk tolerance.
+09:20 This describes how much
+risk an organization is
+09:22 willing to accept by having that
+particular vulnerability still
+09:26 unpatched.
+09:27 It would be great
+if we could take
+09:29 a patch from a manufacturer
+and immediately install it
+09:32 the moment it's available.
+09:33 But of course, we
+can't deploy the patch
+09:35 until we know the patch
+is going to work properly
+09:38 in our environment.
+09:39 And that requires us to perform
+a great deal of testing.
+09:42 While we're going through
+this testing process,
+09:44 we're obviously
+still vulnerable.
+09:46 And so the organization
+needs to decide
+09:48 how much or little testing
+needs to take place
+09:51 so that we can close
+that particular hole
+09:53 and minimize the amount of risk.
+09:55 In most organizations,
+there's a middle ground.
+09:58 We want to be able to perform
+as much testing as we can.
+10:01 But we also want to be sure
+that our organization is secure.
+10:04 And if this particular
+vulnerability
+10:06 is one that affects
+many of our systems,
+10:08 and it's a relatively easy
+vulnerability to exploit,
+10:11 we may have a very
+low tolerance.
+10:13 And we may want to rush
+through that testing process
+10:16 so we can patch those systems
+as quickly as possible.

@@ -1,0 +1,580 @@
+00:02 We store a massive amount of
+security related information
+00:06 in log files contained
+in servers, devices,
+00:09 and other components
+on our network.
+00:11 Those log files contain
+information such as the traffic
+00:14 flows that were
+blocked and the traffic
+00:16 flows that were allowed.
+00:17 We can get a list
+of exploit attempts,
+00:20 especially from intrusion
+prevention devices.
+00:23 We might want to see
+what categories of URLs
+00:25 may be blocked on a
+particular user's workstation.
+00:28 And we can see DNS
+sinkhole traffic,
+00:31 which could point to some type
+of malicious process occurring
+00:34 within our own network.
+00:36 This allows us to document
+every traffic flow
+00:38 on the network, where we
+can provide information
+00:41 on what attacks
+may be occurring,
+00:43 and we can correlate
+that information
+00:45 with other logs contained
+in other devices.
+00:48 One of those devices that
+contains an amazing amount
+00:51 of detail about the
+traffic on our network
+00:54 is the firewall log.
+00:56 Our firewalls are often
+monitoring all traffic
+00:59 that goes from the inside to the
+outside of our network and vice
+01:02 versa.
+01:02 And from there, we
+can get information
+01:04 about the source and destination
+IP addresses associated
+01:07 with those traffic flows.
+01:09 We can see what port
+numbers are being used.
+01:11 And we can see what the firewall
+does with those traffic flows.
+01:15 Does the firewall allow the
+traffic flow to proceed?
+01:17 Or is that traffic flow
+blocked on the firewall?
+01:21 If you're using a Next
+Generation Firewall, or NGFW,
+01:25 you can also get information
+about the applications
+01:27 that are in use.
+01:28 These next generation
+firewalls are also
+01:30 very good at providing
+feedback on URLs
+01:33 or URL categories
+that are being used.
+01:36 And they may also
+be able to point us
+01:38 to suspicious data
+or any anomalies
+01:40 with the information
+within these traffic flows.
+01:43 Here's a view of firewall
+logs from a next generation
+01:45 firewall.
+01:46 Each one of these lines
+is a separate flow
+01:49 of traffic traversing
+the network.
+01:51 Each one of these traffic flows
+contains the time and date
+01:54 of the traffic flow,
+the source IP address,
+01:56 and in the case
+of this firewall,
+01:58 the MAC address that
+received that data.
+02:00 You can also see
+the destination IP
+02:02 address and the application that
+is used for this traffic flow.
+02:06 And then you finally get to
+see the disposition, or result
+02:09 of this traffic
+flow whether it was
+02:11 accepted through the firewall
+or whether it was blocked.
+02:15 The applications
+that we use can also
+02:17 create log files that
+may be very useful when
+02:20 analyzing security events.
+02:21 This might include information
+from the Windows Event Viewer
+02:25 log, specifically
+the application log
+02:28 section of the Event Viewer.
+02:29 If you're using Linux or Mac
+OS, you can look in the /var/log
+02:34 directory.
+02:34 And all of this
+information would probably
+02:37 be rolled up into one single
+security information and event
+02:41 manager, or SIEM.
+02:42 And all of this
+information can then
+02:44 be filtered out or viewed
+in different ways inside
+02:48 of the SIEM itself.
+02:50 You may not realize it,
+but the endpoint devices
+02:52 you're using also contain
+a great deal of log detail.
+02:55 If you're using a laptop, a
+desktop, a phone, a tablet,
+02:59 or any other endpoint
+device, there
+03:01 is an extensive amount of
+log information available.
+03:04 For example, you may be able
+to view information on log
+03:07 in and log off events.
+03:08 Maybe there's information on
+system events or processes
+03:11 running on that endpoint.
+03:13 And there might be details about
+the management of the device,
+03:16 such as password
+changes or lock outs.
+03:19 And you can also
+view information
+03:20 on any directory services.
+03:22 All of these endpoint logs can
+also be rolled up to a SIEM
+03:25 so that you can then
+parse out that data
+03:28 and view different
+correlations between what's
+03:30 happening on the
+endpoint, what's happening
+03:32 on the network, and any
+other devices that you
+03:35 may be monitoring.
+03:36 Once you have all
+of this endpoint log
+03:37 information in the
+SIEM, you can now
+03:39 start comparing and correlating
+that data against log
+03:43 file information
+from other devices.
+03:45 So you can track
+each step of the way
+03:48 for a particular traffic flow
+or a potential security event
+03:51 inside of the SIEM, all
+by consolidating these log
+03:55 files together into
+one single source.
+03:58 There's also an extensive amount
+of security information stored
+04:01 in the operating
+systems themselves.
+04:03 Many operating
+systems keep a log
+04:05 file associated with
+security events.
+04:08 So you can monitor
+individual applications.
+04:10 You can see if there are brute
+force attacks or any changes
+04:13 to critical system
+files, and anything
+04:15 relating to authentication
+is usually also stored
+04:19 in these security log files.
+04:20 This log file information
+inside the operating system
+04:23 may be able to provide
+you with a heads up
+04:26 of any type of security events.
+04:28 For example, this log file might
+show that a particular service
+04:31 was disabled.
+04:32 And that service is not one
+that would normally be manually
+04:35 disabled by the administrator.
+04:37 That single log file event
+may cause a security alert
+04:41 to be generated, and you may be
+able to stop a particular event
+04:44 from occurring just by
+monitoring this log data.
+04:48 As you can imagine, we are
+collecting a very large amount
+04:51 of data across all
+of our systems.
+04:53 And so we may not want to send
+all of our log information
+04:57 into a SIEM, but instead,
+only send the information
+05:00 that's important for us to
+be able to make security
+05:02 decisions.
+05:04 Another great place
+to gather information
+05:06 is from IPS or IDS events.
+05:09 This would be associated with
+intrusion prevention systems
+05:12 or intrusion detection systems.
+05:14 These days, we don't tend to use
+standalone IPS or IDS systems.
+05:18 Instead, that
+functionality is often
+05:20 built into a next
+generation firewall.
+05:23 An IPS log is going
+to provide information
+05:25 about known vulnerabilities
+or known types of attacks.
+05:29 So it might look
+something like the log
+05:31 file I've taken from an open
+source IPS called Snort.
+05:35 In this IPS, we
+have a timestamp.
+05:37 It shows us the
+class of the alert,
+05:40 and it tells us that
+it's a possible denial
+05:42 of service attack, specifically
+a SYN flood attack.
+05:46 It has a priority
+inside the IPS of two.
+05:49 It gives us a source IP
+address, a source port number,
+05:52 and a destination IP address
+and destination port number.
+05:56 We can now take all of
+these individual events
+05:58 and also roll those
+up into our SIEM
+06:01 so that we can now start
+extracting and correlating
+06:04 this data with all of the
+other devices on our network.
+06:08 There's also a great
+deal of log information
+06:10 we can gather from our network
+infrastructure devices.
+06:14 This might include our
+switches, our routers,
+06:16 our wireless access points,
+or even VPN concentrators.
+06:19 These log files can
+identify any changes
+06:22 that might occur to any
+of our routing tables.
+06:24 We might be able to identify
+authentication errors that
+06:28 are occurring to someone trying
+to gain access to a switch
+06:31 or to a router.
+06:32 And we might also
+be able to identify
+06:34 other types of attacks that
+are occurring on the network.
+06:37 For example, in
+this log, we can see
+06:39 there is an
+informational entry that
+06:41 shows a TCP SYN attack was
+identified on port gigabit
+06:45 eight.
+06:46 And we can see that the
+TCP SYN traffic destined
+06:49 to the local system has
+been automatically blocked
+06:52 for 60 seconds.
+06:55 Sometimes, you can gather
+important information
+06:57 that is contained within
+the documents that were
+06:60 transferring over the network.
+07:01 Stored inside of the
+documents that we are often
+07:04 creating in our word processors,
+our spreadsheets, our graphics
+07:07 programs, and others
+is information that
+07:10 describes that particular file.
+07:12 For example, if you're reading
+an email in your email client,
+07:16 you don't often see the
+large amount of metadata
+07:18 that's stored within the
+header of that email.
+07:21 But if you ask your email client
+to show you the entire email
+07:24 document, you can
+often see information
+07:26 that's hidden within the
+email headers, things
+07:28 such as the servers that sent
+the email or the addresses that
+07:32 were specified as
+the destination.
+07:34 You can also see
+this if you look
+07:36 at the description of pictures
+taken with a mobile device.
+07:39 You may be able to tell
+what mobile device was used
+07:42 and even information
+about the GPS
+07:44 coordinates that were
+associated with this location
+07:47 of the picture.
+07:48 There's even metadata in the
+browsers that we're using,
+07:51 things like the operating
+system that we're using,
+07:53 the browser type, or the IP
+address that you're using.
+07:56 And if you look at the
+metadata that's inside
+07:58 of a word processing
+document or a spreadsheet,
+08:01 you may find information
+on the person that
+08:03 created that document, their
+address, their phone number,
+08:06 and perhaps their title.
+08:07 To give you an idea of
+what some of this metadata
+08:10 might look like, let's look at
+the header of an email message.
+08:13 You can see there is
+extensive information
+08:16 in this email header
+including the IP addresses
+08:18 that this message
+was received by.
+08:20 We can see SPF information,
+other details about signatures
+08:24 and information that can help
+you determine where this email
+08:28 message originated,
+and the process
+08:30 that it used to be
+transferred into your inbox.
+08:34 If you're performing
+vulnerability scans
+08:36 on your network, then you're
+creating an extensive amount
+08:38 of log information.
+08:40 This is going to
+give you details
+08:41 about what this vulnerability
+scam was able to identify.
+08:45 For example, it may
+identify devices
+08:47 on your network that don't
+have a firewall configured.
+08:50 There may be no antivirus on
+that device or anti-spyware.
+08:54 And we're able to
+identify that in the logs
+08:56 of our vulnerability scans.
+08:58 We might also be
+able to identify
+09:00 devices that are misconfigured.
+09:02 For example, there
+may be shares that
+09:03 are available that
+you can access
+09:05 without using any type
+of username or password.
+09:08 Or perhaps there's
+an operating system
+09:10 that has the guest
+access turned on when
+09:13 the best practice
+for your organization
+09:15 might be to completely
+disable all guest accounts.
+09:18 And of course, once you
+update the signatures inside
+09:22 of your vulnerability
+scanner, it
+09:23 can identify any operating
+systems or applications
+09:26 which may have known
+vulnerabilities
+09:28 that need to be patched.
+09:30 Here's a summary of the results
+from a vulnerability scan.
+09:33 This log information shows that
+there are certain operating
+09:36 systems that were running on
+our network that are currently
+09:38 unsupported.
+09:39 And there might
+even be NFS shares
+09:41 that are on our network
+that are readable by anyone
+09:44 in the world.
+09:46 As you've probably
+seen already, there
+09:48 is an extensive amount
+of log information
+09:50 that you would
+need to go through
+09:51 to be able to find details
+hidden within all of this data.
+09:56 Fortunately, most
+SIEMs have the ability
+09:58 to create a set of
+automated reports.
+10:00 This may be a feature that is
+built into the SIEM itself,
+10:04 or you may be able to
+use a third party report
+10:06 generator to simply access the
+information that is currently
+10:09 stored in the SIEM.
+10:11 Of course, these reports
+aren't very valuable
+10:13 unless someone
+actually reads them.
+10:15 And one stumbling block that
+many organizations will find
+10:18 is they will create
+these automated reports,
+10:21 but then simply ignore them
+when they arrive in their inbox.
+10:24 This might also take
+a bit of finesse
+10:27 to be able to find the right
+mix between the type of report
+10:30 that you need and
+the amount of time
+10:32 that it takes to
+create that report.
+10:34 When you have a SIEM that may
+contain terabytes and terabytes
+10:37 of data, it may take
+an extensive amount
+10:40 of processing power just
+to create a single report.
+10:43 So you may need to be very
+specific about the reports
+10:46 that you'd like to generate
+so that you can create them
+10:48 as efficiently as possible.
+10:51 Instead of waiting
+for a day or two
+10:53 to receive reports that
+are generated by the SIEM,
+10:56 it might be useful to have
+a summary of information
+10:59 that you could view at a glance.
+11:01 This is often available
+through a dashboard.
+11:04 Many SIEM and other
+security devices
+11:06 allow you to customize
+a screen, containing
+11:09 information that will
+be important to review
+11:11 at a glance.
+11:12 These dashboards
+may be customizable,
+11:14 or there might be
+predefined dashboards
+11:16 built into the SIEM itself.
+11:18 This is often the
+type of data that's
+11:20 useful to see at a glance
+or on the main screen
+11:23 of your security
+operations center.
+11:25 This commonly doesn't show
+long-term information primarily
+11:29 because it takes such
+a long amount of time
+11:31 to be able to compile all
+of that data together.
+11:34 The dashboard is designed
+to give you something
+11:36 that you can view instantly
+and get an understanding of how
+11:39 the current status might be.
+11:41 For example, you can see a
+breakdown of the system itself,
+11:44 any active firewall
+rules, you can
+11:46 see warnings that
+have come through,
+11:48 and information about
+users and devices
+11:50 that might be on the network.
+11:53 One of the best places to
+gather data on your network
+11:56 is from the network itself.
+11:58 Being able to analyze the
+packets going over the network
+12:01 can give you a great deal of
+insight into the operations
+12:05 of the networking equipment, the
+applications, and any security
+12:08 issues.
+12:09 This may require that
+you use a third party
+12:11 utility, such as the Wireshark
+utility that we see here.
+12:15 This may be able to provide
+you with the ability
+12:17 to capture data that's running
+across the wired network
+12:20 and the wireless network.
+12:21 And in some cases, devices like
+switches, routers, or firewalls
+12:26 may have the ability to
+capture packets inside
+12:29 of those devices themselves.
+12:31 These captures give us detailed
+information about traffic flows
+12:35 at the packet level.
+12:36 Everything going across
+the network is captured,
+12:39 and that allows us to analyze
+every bit and byte that's
+12:42 transferred over the network.
+12:43 The Wireshark summary
+view here in the top pane
+12:47 shows a packet by packet
+breakdown of everything that's
+12:50 being sent over the network.
+12:51 You can see the highlighted
+frame is one that's
+12:54 being sent as HTTP traffic.
+12:56 And you can see the GET command
+is written inside of the packet
+12:60 capture itself.
+13:01 You can then see all of
+the following packets that
+13:03 describe the transfer of
+this file that was requested
+13:07 with the GET command.
+13:08 The bottom half of the
+screen is the detail pane.
+13:11 This provides us
+with a breakdown
+13:13 of everything highlighted
+in that single frame
+13:15 at the top of the page.
+13:17 In this case, we can
+see the ethernet data.
+13:19 We can see what's involved
+in the IPv4 header.
+13:22 We have details
+about the TCP header.
+13:25 And then we have
+the HTTP data itself
+13:28 being shown all in
+that detail view.

@@ -1,0 +1,180 @@
+00:02 It's a good best practice
+to provide security training
+00:05 for your users, and
+ideally, you would
+00:07 want to give them
+the security training
+00:09 before they connect to your
+network for the first time.
+00:12 Usually, this type of training
+is relatively specialized.
+00:16 For example, there may be
+different security requirements
+00:18 for the accounting department
+than there is for the shipping
+00:22 and receiving department.
+00:23 We also have to think
+about third parties
+00:25 that might be connecting
+to our network
+00:27 and what type of training
+we would provide to them.
+00:30 This would apply to contractors,
+partners, suppliers, and anyone
+00:33 else from the outside
+who's connecting to devices
+00:36 and services on our network.
+00:38 It's also useful to keep track
+of exactly who's been trained
+00:42 and who has yet to be trained,
+so that we know that everyone
+00:45 has a base understanding of
+IT security on our network.
+00:50 It's important to document
+all of your security policies
+00:53 and have those policies in a
+place that can be referenced
+00:56 by every user in the company.
+00:58 You might want to have online
+access to the policies as part
+01:01 of your intranet, and
+it's important to also add
+01:04 these policies to every
+employee handbook.
+01:07 We also want our users to
+have situational awareness.
+01:10 This means they should always
+be looking for threats,
+01:13 no matter what they're
+doing on their job.
+01:15 For example, they
+should be looking
+01:17 for email links or attachments
+that might be associated
+01:20 with a phishing email.
+01:22 They should look
+for any unusual URLs
+01:24 that they're asked to
+visit, and there might even
+01:26 be text messages for
+a phishing attempt.
+01:29 We also want to have our users
+look for any physical attacks.
+01:32 If they receive an envelope
+that looks very official,
+01:35 and inside that
+envelope is a USB drive,
+01:38 they should think twice
+before plugging that USB drive
+01:41 into their computer.
+01:43 Our users can be very powerful
+protectors of our network,
+01:47 but sometimes, they can
+also be insider threats.
+01:50 Insider threats are very
+difficult to identify.
+01:53 So we need a
+multi-factored approach
+01:55 to be able to look for and
+stop an insider threat.
+01:59 We should make sure that we have
+multiple approvals in place,
+02:02 if anybody needs
+to update or change
+02:04 a critical process
+on our systems.
+02:06 We should perform
+active file monitoring,
+02:09 and if anything changes, we
+should be informed immediately
+02:12 of that change.
+02:13 And it should be
+very difficult to go
+02:15 through the processes
+required to get around
+02:18 any of those systems.
+02:20 We also have to think
+of password management
+02:22 for our users, and there are
+many different strategies
+02:25 for making a secure password.
+02:27 We may want to guide our
+users with some standard
+02:30 requirements, for example, a
+password of a certain length
+02:33 or a password that
+contains a certain number
+02:35 of complex characters.
+02:36 This is often something that we
+can implement administratively.
+02:40 For example, in a
+Windows environment,
+02:42 we can use group policy
+to force the users
+02:45 to use a certain length
+of password and complexity
+02:47 of password.
+02:49 Our user training can also
+include removable media
+02:52 and cables, because those can
+be sources of security concerns.
+02:56 Someone plugging in
+an unknown USB drive
+02:59 can infect a system
+with malware,
+03:01 and if our users are
+not in the office,
+03:03 and they're not at
+home, we want to be sure
+03:05 that they don't simply
+use any cable they
+03:07 can find to plug in an attempt
+to charge their mobile device.
+03:11 The attackers are also very
+good at using social engineering
+03:15 to try to get information
+from our user community.
+03:17 We want to make sure that our
+users are familiar with some
+03:20 of the most common social
+engineering techniques,
+03:23 and we want to be
+sure that they are
+03:24 able to identify, understand
+the social engineering that's
+03:28 occurring, and be able to
+report that social engineering
+03:31 to the IT security team.
+03:34 Ideally, we would
+like our users to have
+03:36 some level of operational
+security, where
+03:39 they're interpreting
+security from the attacker's
+03:41 perspective.
+03:42 Our user community often
+works with very large amounts
+03:45 of data, and we want them to
+understand what type of data
+03:49 may be sensitive and
+provide additional security
+03:52 for that sensitive data.
+03:53 Another challenge we
+have are users that
+03:56 work from home or remote site.
+03:58 This adds a number of
+different security concerns.
+04:00 We want to be sure that nobody
+is allowing their family
+04:03 or friends to access their
+systems that they use for work.
+04:06 We want to add perhaps
+additional endpoint security
+04:09 on those devices,
+especially since they're
+04:12 outside of the
+building, and we may
+04:14 want to have increased security
+for all of the VPN access
+04:17 they'll use when connecting
+from home or any other location.

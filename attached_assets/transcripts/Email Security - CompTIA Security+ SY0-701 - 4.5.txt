@@ -1,0 +1,274 @@
+00:02 If you check your
+spam folder right now,
+00:04 you'll probably find
+some messages in there
+00:06 that say they're from a
+friend or a family member,
+00:09 but obviously those
+messages did not
+00:11 originate from those people.
+00:13 That's because the protocols
+that we use to get emails
+00:16 from one server to
+another don't have
+00:19 a lot of security checks built
+into the protocols themselves.
+00:22 We've had to add on
+additional security features
+00:25 just to include some type
+of checks and balances
+00:28 with our emails.
+00:30 And it's remarkable how many of
+these emails in our spam folder
+00:33 are spoofed.
+00:34 This means that the name
+that is on the email
+00:37 is not the person who
+actually wrote this email.
+00:40 This is obviously a
+significant concern,
+00:43 not only for individuals
+but for corporations
+00:45 and other organizations.
+00:47 They want to be sure
+that if you receive
+00:49 a message that it really did
+originate with that person.
+00:52 For example, you may
+see an email from me
+00:54 that says it came from
+james@professormesser.com.
+00:57 But how do that message
+really originated from me?
+01:02 Fortunately, there are
+additional security checks
+01:04 that we can add
+to our DNS servers
+01:06 that will allow us to confirm
+if an email address was really
+01:10 sent from a legitimate server.
+01:13 First, we need some
+device that will
+01:15 be able to make the decision
+on whether this email is
+01:18 legitimate or if it should
+go into the spam folder.
+01:21 This decision is often
+made by the mail gateway.
+01:24 This is the gatekeeper of all of
+the mail for your organization.
+01:27 Sometimes there's
+a single server.
+01:29 There may be multiple mail
+gateways for your environment.
+01:32 This will take information
+coming from other mail
+01:35 servers on the internet, and
+it will grab those emails
+01:38 before putting them
+into your email inbox.
+01:41 It checks those emails
+to see if it was really
+01:43 sent from a valid source.
+01:45 And if it's valid, it
+gets put into your inbox.
+01:47 If it's not valid, it will
+probably be discarded or put
+01:50 into your spam folder.
+01:52 If you have a mail gateway
+that is on premises, then
+01:54 you're probably putting
+that into a screened subnet
+01:57 because it does need to
+communicate with other devices
+01:60 on the internet.
+02:01 But, of course, you can have
+that mail gateway function also
+02:04 stored in the cloud, and there
+are many third-party services
+02:07 that will provide that
+functionality for you.
+02:10 If you're in charge
+of email for a domain,
+02:12 then you need to add a Sender
+Policy Framework, or SPF,
+02:16 record to your DNS server.
+02:18 This SPF protocol defines which
+email servers are authorized
+02:23 to send mail on our behalf.
+02:25 These are added to your DNS
+as a text, or TXT, record.
+02:28 That means that
+anyone on the internet
+02:30 could query your DNS server
+to see the values that
+02:34 are saved in that text record.
+02:36 So when an email that
+I sent to a third party
+02:39 is received by that third
+party's email gateway,
+02:42 it will check my
+DNS server and try
+02:44 to find all of the
+servers that are allowed
+02:47 to send mail on my behalf.
+02:49 In this TXT record, you can
+see for professormesser.com
+02:52 that mailgun.org is allowed
+to send mail on my behalf.
+02:57 And if the third party
+looks through the headers
+02:59 of that email and they see
+it originated at mailgun.org,
+03:03 they can feel comfortable that
+this email really did originate
+03:06 from an authorized server.
+03:08 If you have a web-based
+front end to your DNS,
+03:10 you can add this
+information very easily.
+03:12 This is a text record
+that I'm adding.
+03:14 This is the content of
+the text record that says,
+03:17 for professormesser.com,
+we're going
+03:20 to include mailgun.org as one
+of the authorized servers.
+03:25 An additional verification
+to my outgoing emails
+03:28 can be provided using
+digital signatures.
+03:31 I can configure my mail
+server to automatically
+03:34 digitally sign all of the email
+being sent to a third party.
+03:38 This is using a key that can
+be validated from a DKIM,
+03:42 or Domainkeys Identified Mail
+Record, that is in my DNS.
+03:47 This is not a digital signature
+that I'm adding to my message.
+03:50 This is a digital signature
+added to the transport
+03:53 process between mail servers.
+03:55 This is not something
+that's commonly
+03:57 seen in your email
+you would have
+03:58 to look at the
+headers of the email,
+04:00 and you should find a DKIM
+signature in those headers.
+04:04 The receiving email server
+can then query my DNS server
+04:07 and find the text record
+containing the DKIM public key.
+04:11 That public key can
+then be used to validate
+04:13 the digital signature and
+confirm that that really
+04:16 was sent from my server.
+04:18 Because the DKIM
+information is also
+04:21 added to a DNS text record,
+it's the same process
+04:24 as adding an SPF record.
+04:26 You can see that we're putting
+in hostname information.
+04:29 There is the content, which is
+the public key for this record.
+04:32 And then we can save the
+changes into our DNS.
+04:36 When I send an email
+to a third party,
+04:38 they're able to validate
+the SPF and DKIM information
+04:41 and feel comfortable
+that that email really
+04:44 did originate from me.
+04:45 But what if the SPF and DKIM
+information did not properly
+04:49 validate?
+04:50 What process should the
+receiving email server
+04:53 take with that particular email?
+04:55 We can specify
+what we would like
+04:57 people to do with those
+emails by adding a DMARC
+05:00 record to our DNS.
+05:02 DMARC stands for Domain-based
+Message Authentication,
+05:05 Reporting, and Conformance.
+05:07 This is an extension
+of the Sender Policy
+05:10 Framework and the Domainkeys
+Identified Mail Function.
+05:13 As you probably guessed,
+there is a DNS text record
+05:16 that we would add defining what
+to do with these messages that
+05:20 don't validate.
+05:21 And we can specify
+different actions
+05:23 depending on what we would like
+to have happen to these emails.
+05:27 For example, your
+options for DMARC
+05:29 are to accept all messages,
+send those messages to a spam
+05:33 folder, or simply
+reject those emails.
+05:35 So now, when that third-party
+mail server is not
+05:38 able to validate the email, they
+can check with my DNS server
+05:41 to see what I would like to
+have happen to those messages.
+05:45 Another nice feature
+of DMARC is you
+05:47 can specify a destination
+for compliance reports.
+05:51 This means that the receiver
+of email messages that
+05:54 say they're from me can
+validate those and create
+05:56 a report showing
+how many of those
+05:58 messages validated properly
+and how many of those
+06:01 messages did not
+validate properly.
+06:03 All of these metrics can be
+sent to 1 centimeter reporting
+06:06 engine.
+06:07 This allows the domain owner
+to create reports showing
+06:10 how many messages are being
+sent and validated properly
+06:13 on the internet and how many
+messages may be sent that are
+06:16 spoofing my email domain.
+06:19 Here's a DMARC record, and
+it is added to the DNS server
+06:22 as a TXT or a text record.
+06:24 You can see that it's
+designated as DMARC1.
+06:27 I've set my emails to be put
+into quarantine if they're not
+06:31 properly validated, and all
+of the statistics surrounding
+06:34 the receiving of
+these email messages
+06:36 is sent to one central
+DMARC reporting engine.
+06:40 Now, I, as the domain owner,
+can go to this reporting engine
+06:43 and get an idea of how many
+emails are being received
+06:46 properly by the end users and
+how many emails may be spoofed
+06:50 by a third party and what the
+disposition of those emails
+06:53 might be.

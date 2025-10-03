@@ -1,0 +1,116 @@
+00:02 When recovering
+from an outage, one
+00:04 of the statistics that
+managers want most of all
+00:06 is how long is it going to
+be before we get back up
+00:09 and running.
+00:10 The technical term for this is
+the recovery time objective,
+00:14 or RTO.
+00:15 The RTO is a time
+frame that defines
+00:17 how long it is before we
+can get up and running.
+00:20 For example, your organization
+may not consider you up
+00:23 and running until both the
+database server and the web
+00:25 server are operational.
+00:27 The time frame it takes to get
+both of those systems running
+00:30 would be the recovery
+time objective.
+00:33 Another useful measurement
+would be the recovery point
+00:36 objective, or RPO.
+00:38 Recovery point objective
+is a point in time
+00:41 where we can say that we
+are now up and running.
+00:44 For example, we may only
+consider ourselves operational
+00:48 if we have at least the
+last 12 months of data
+00:50 available for our
+customers to reference.
+00:52 And if we have to reload
+data from our backups,
+00:55 we know that we have to get
+at least 12 months of data
+00:58 in the database
+before we can say
+01:00 that we are now up and running.
+01:02 That 12 months of data is
+referred to as our recovery
+01:05 point objective.
+01:07 When planning for
+outages, we need
+01:09 to understand how long
+it will take to fix
+01:12 a problem that has occurred.
+01:13 This describes the
+average amount of time
+01:15 it takes to resolve a problem
+that may have occurred.
+01:18 And that includes both
+time to diagnose, time
+01:21 to get replacement equipment,
+time to install the replacement
+01:24 equipment, and then get
+that equipment configured.
+01:27 This is often a
+value that we can
+01:29 change based on what resources
+we might have available.
+01:32 For example, you might have
+a contract with a third party
+01:35 where they provide a replacement
+equipment within two hours
+01:39 if there's an outage.
+01:40 Or you might purchase additional
+equipment to have on site,
+01:43 so if an outage occurs, you can
+simply pull that new equipment
+01:47 out of inventory.
+01:48 This means that you may be
+able to spend a little bit
+01:50 more money now to decrease
+the total mean time to repair.
+01:55 If you're purchasing new
+equipment for your network,
+01:57 you may notice that
+that equipment also
+01:59 includes a value for MTBF, or
+mean time between failures.
+02:04 This is the estimated
+time that the system will
+02:07 run before there
+is another outage,
+02:09 and it's commonly used
+for planning purposes
+02:12 to know how risky it might be
+to use that particular piece
+02:15 of equipment.
+02:16 This might be provided
+by the manufacturer
+02:18 as a prediction based
+on the type of equipment
+02:21 that you're using
+or it may be based
+02:23 on the historical performance
+of that equipment over time.
+02:27 You can perform a
+rough calculation
+02:29 of mean time between
+failures by taking
+02:31 the total uptime
+for that equipment
+02:33 and dividing it by the
+total number of breakdowns.
+02:36 This allows you to manage
+the risk of that downtime
+02:39 and predict when
+there may be issues
+02:42 associated with that
+particular piece of equipment.

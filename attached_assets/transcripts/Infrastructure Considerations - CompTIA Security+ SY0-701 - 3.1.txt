@@ -1,0 +1,588 @@
+00:02 When we connect to a website
+or start an application,
+00:05 we want to login,
+run transactions,
+00:08 or use the capabilities
+of that website.
+00:11 We expect that those resources
+will be up and running,
+00:14 and we refer to that
+as "availability."
+00:16 In the world of
+security, there's
+00:18 a bit of a nuance
+with availability.
+00:20 We want to make sure that
+our systems and resources are
+00:23 available, but we only
+want to be sure they're
+00:26 available to the right people.
+00:27 Information technology is
+very focused on availability.
+00:31 We spend a lot of money on
+purchasing redundant systems.
+00:34 We install very large and
+complex monitoring systems
+00:38 just so we can get information
+on how available our systems
+00:42 and resources might be.
+00:44 This is such an important
+metric that our success is often
+00:47 described as how much
+availability we've had.
+00:50 You'll often hear the
+summary of uptime described
+00:53 as a percentage, for
+example, our network
+00:56 has been available for 99.999%
+of the time over the last 12
+01:01 months.
+01:02 Even with this emphasis
+on providing availability,
+01:05 there will still be times
+when a device or resource is
+01:09 no longer available.
+01:10 When that occurs, we want
+to know how quickly we're
+01:14 able to recover.
+01:15 This is probably one of
+the most common questions
+01:17 you'll get whenever you run
+into an outage or you experience
+01:21 downtime.
+01:22 The problem is it's difficult to
+determine just how quickly it's
+01:25 going to take to get
+everything back up and running.
+01:28 We have to first determine what
+the root cause of the outage
+01:31 happened to be.
+01:32 If hardware is our issue, we may
+need to replace that hardware.
+01:35 There's a process
+for that to occur.
+01:37 If the issue is
+with software, we
+01:40 would need to provide a patch
+or a fix for that software.
+01:43 And if there are
+redundant systems,
+01:45 we may need to
+install or replace
+01:47 those redundant components.
+01:49 One good measurement
+of resilience
+01:51 is MTTR, or mean time to repair.
+01:55 This describes
+the length of time
+01:56 that it would take
+to replace something
+01:58 that is no longer available with
+components that are available.
+02:03 Although the cost of a
+component or software
+02:06 to install on your
+infrastructure
+02:08 is not the only basis
+for making a decision,
+02:11 it's still a very
+important consideration.
+02:14 Whenever we're putting
+together a plan
+02:15 to install a
+particular technology,
+02:18 one of the very first
+questions we ask
+02:20 is, how much is
+this going to cost?
+02:22 It can be difficult to calculate
+this cost value because it's
+02:26 not any one thing.
+02:27 For example, we may have an
+initial installation cost,
+02:30 and that installation
+cost may be different
+02:33 depending on the platform
+that we're installing it on.
+02:35 Of course, once it's installed,
+it will need to be maintained
+02:39 and there are certainly costs
+associated with maintaining
+02:41 that software or that resource.
+02:43 Those costs for
+maintaining may go directly
+02:45 to the manufacturer
+of the technology,
+02:48 or these may be internal
+costs that we have to cover.
+02:51 And of course, if
+something breaks or it
+02:52 needs to be replaced, there's
+a cost for doing that as well.
+02:56 And if you ask the accounting
+team how much this costs,
+02:58 the answer becomes
+much more complex.
+03:00 We have to consider
+depreciation,
+03:02 this is a capital expense.
+03:04 We have to think about the
+operational costs associated
+03:07 with this, and there most
+likely will be tax implications
+03:10 for all of those.
+03:12 Another important
+infrastructure consideration
+03:14 is responsiveness.
+03:16 When we send a
+request to a service,
+03:18 we're expecting a response
+back as quickly as possible.
+03:22 And as humans, we tend to be
+very sensitive, If there's
+03:25 a delay in a response.
+03:26 This is a common
+metric associated
+03:28 with interactive
+applications, where
+03:30 we're asking a
+request of a service
+03:33 and then we're waiting
+to receive the response.
+03:35 Responsiveness can also
+be challenging to quantify
+03:38 in some cases, because there
+may be multiple steps that
+03:41 occur for a single transaction.
+03:44 That means that the
+responsiveness may vary widely
+03:46 depending on what is
+happening with that particular
+03:49 application.
+03:50 When we calculate
+responsiveness we
+03:52 tend to look at the overall
+functions of an application.
+03:55 Some of those functions may
+be occurring very quickly
+03:58 and are very responsive,
+whereas others
+04:00 may require
+additional work and it
+04:02 might take more time to receive
+a response from that app.
+04:06 Many of the
+applications we use may
+04:07 be subject to a
+different amount of usage
+04:10 depending on what time
+of the day it might be
+04:12 or whether it's the
+end of the quarter.
+04:15 If an application
+is highly used,
+04:17 we might want to increase
+the capacity of that app
+04:19 so that everybody can use
+that particular application
+04:22 without running into delays.
+04:24 We often refer to
+this as "elasticity"
+04:27 to describe how
+quickly we may be
+04:29 able to expand and contract the
+footprint of that application.
+04:33 You might naturally
+think, why wouldn't you
+04:35 build out the application
+to be the largest that it
+04:38 could possibly be?
+04:40 And the quick answer
+is that it costs money
+04:42 to have that type
+of scalability.
+04:44 One way that many
+organizations deal with that
+04:47 is to build out an
+application instance that
+04:49 matches the current load
+for that application
+04:52 and then, as more people
+need to use that app,
+04:55 we might extend or scale this
+application to be much larger.
+04:59 Sometimes this can be done
+automatically behind the scenes
+05:02 and the end user has
+no idea that you're
+05:04 increasing scalability
+as the load increases.
+05:07 From a security
+perspective, we need
+05:09 to make sure that
+we're monitoring
+05:11 the entire
+application regardless
+05:13 of how it might scale.
+05:14 So, we might have
+security tools that
+05:16 are able to monitor
+the base configuration,
+05:18 but we also need to
+extend those tools
+05:20 if we happen to
+increase the scalability
+05:23 and add more resources to
+that application instance.
+05:27 We often refer to
+applications as
+05:29 if they are one single thing.
+05:30 But in reality, there are
+many moving parts that make up
+05:33 a single application instance.
+05:35 For example, we might
+need a web server.
+05:38 That web server communicates
+with a database server.
+05:41 You're able to
+increase performance
+05:42 by adding a caching server,
+and to protect all of this,
+05:45 you might need a firewall.
+05:47 And those might be just the base
+components of any application
+05:51 instance.
+05:51 This may be a relatively
+complex implementation,
+05:54 with tens of
+different components
+05:57 all working together.
+05:58 When deploying
+these applications,
+05:60 you not only need to consider
+the technical infrastructure,
+06:03 but you've also got resources on
+the hardware that's available.
+06:06 You might have certain
+budgets for building these out
+06:09 in the cloud, and of
+course, you always
+06:11 need to consider the
+process of change control.
+06:14 For many cloud
+based deployments,
+06:15 this might be a
+relatively easy process.
+06:18 This may be completely
+automated through orchestration,
+06:22 which is a description
+of building out
+06:24 a cloud based infrastructure
+automatically on demand.
+06:28 This is one of the significant
+advantages of a cloud
+06:30 based infrastructure,
+is that you
+06:32 can very easily and
+programmatically build out
+06:35 an entire application
+instance in a moment's notice.
+06:39 This is why project management
+and project planning
+06:42 is so important during
+the deployment phase.
+06:44 You have to consider where
+this particular application
+06:47 instance will be deployed,
+who will be deploying it,
+06:49 and any additional
+resources you might need.
+06:52 If any one of those
+happens to be missed,
+06:55 it's possible that
+this could delay
+06:56 the entire implementation.
+06:59 With the complexities
+and risk associated
+07:01 with today's
+technologies, it would not
+07:03 be unusual for an organization
+to want to transfer
+07:07 that risk to a third party.
+07:09 One common way to do this
+in the world of Information
+07:11 Technology, is to take out
+cybersecurity insurance.
+07:14 One common use of
+cybersecurity insurance,
+07:17 is to protect
+against ransomware.
+07:19 This obviously doesn't stop
+ransomware from occurring,
+07:22 but if your organization does
+have a financial loss based
+07:25 on a ransomware
+attack, you may be
+07:28 able to recoup some
+of that loss through
+07:30 cybersecurity insurance.
+07:32 This insurance might
+cover any outages
+07:34 that occurred during that
+particular security event.
+07:37 And if you do have some business
+downtime and financial losses,
+07:40 this might be able to
+provide some recovery
+07:43 of that financial loss.
+07:45 This might also
+help an organization
+07:47 to minimize the risk
+associated with what
+07:49 happens after a security event.
+07:51 It's not unusual
+for a downtime that
+07:54 causes financial
+loss to the customers
+07:56 to result in some type
+of legal proceeding
+07:58 the cybersecurity
+insurance may be
+08:00 able to assist with costs
+associated with hiring a lawyer
+08:04 and dealing with
+that legal process.
+08:07 It's certainly true
+that the longer it
+08:09 takes to perform a particular
+task, the more money that's
+08:12 costing an
+organization, and that's
+08:14 why if you're trying to recover
+from some type of outage
+08:17 you should already plan to have
+that outage recovery process be
+08:21 as efficient as possible.
+08:22 For example, let's
+take the situation
+08:25 of a malware infection.
+08:27 We know that this system
+has malware on it.
+08:29 We know that the
+best practice is
+08:31 to delete everything on that
+system and start over again.
+08:35 One way that you could do this
+is by reloading the operating
+08:38 system from the original
+installation media,
+08:40 and that might take as
+long as an hour or perhaps
+08:44 you've already made
+images of your systems
+08:47 and you can easily recover
+from an image backup
+08:50 in approximately 10 minutes.
+08:51 Although both of these
+recovery processes
+08:54 result in the same working
+system, one of them
+08:57 is much easier to process and
+indeed much less expensive.
+09:01 If you're planning on
+implementing a new application
+09:04 or a new service in
+your organization,
+09:06 you might also
+think about what it
+09:08 will take to get
+this system back up
+09:10 and running if it
+runs into a problem
+09:12 and find the easiest
+way to recover
+09:14 from that particular situation.
+09:17 They say that the only
+constant is change,
+09:20 and that certainly applies
+to the process of patch
+09:23 availability.
+09:24 We spend a great
+deal of time going
+09:26 through the patching
+process to fix bugs, provide
+09:29 security updates, or make
+our systems more available.
+09:32 Usually once we install
+an operating system
+09:35 or an application, one of
+the very first things we do,
+09:38 is check to see if there are any
+updates before deploying this
+09:41 into production
+and very often we
+09:43 will need to install
+additional patches that
+09:46 were released after this
+installation media was created.
+09:49 In most organizations, this is
+a normal part of the IT process.
+09:53 We know that we will get
+monthly patches from Microsoft,
+09:56 and patches will arrive
+from other organizations
+09:59 throughout the month.
+10:00 Our organization
+of course will need
+10:02 to test all of these
+patches, make sure
+10:04 that it's not going to break
+something that's currently
+10:06 working in our
+production environment,
+10:08 and then we will need to
+deploy those to production
+10:11 as quickly as possible.
+10:13 If you're working for
+an organization that
+10:15 doesn't seem to have an emphasis
+in the patching process,
+10:18 then you might want to
+reconsider your security
+10:21 posture as it's associated
+with those systems.
+10:24 If you're not going to patch
+a system or an application,
+10:26 you leave it open
+and more susceptible
+10:28 for some type of exploit.
+10:30 And from a security
+perspective, we
+10:32 want to be sure to limit any
+instances of a security risk.
+10:37 But in some cases,
+you might find
+10:38 that an organization
+doesn't release patches
+10:41 and there's no process
+in place to patch
+10:44 that particular system.
+10:45 We see this often with
+embedded systems like HVAC
+10:49 controls for your
+heating, ventilation,
+10:51 and air conditioning, or
+it may be time clocks.
+10:54 These are purpose-built systems.
+10:55 There's no internet
+access or other type
+10:58 of connectivity to this device.
+10:60 So there's no way to
+easily patch what's
+11:02 inside of that embedded system.
+11:04 This is relatively short-sighted
+these days because attackers
+11:07 will find any technology
+and find a way
+11:10 to exploit that technology.
+11:12 There may certainly be
+security issues associated
+11:15 with the software that's
+running on these systems,
+11:17 but until you find a patch,
+it will remain vulnerable.
+11:21 It might be a good idea to
+provide additional security
+11:24 around this particular device.
+11:26 For example, if these devices
+are connected to the network,
+11:30 you might want to have a
+firewall between this device
+11:32 and the rest of the world.
+11:34 If only to provide
+another layer of security.
+11:38 One thing that today's
+technology can simply not
+11:41 do without is power.
+11:43 We must have electricity
+to be able to run
+11:46 all of these systems,
+whether it's something that
+11:48 is on premises or in the cloud.
+11:50 Unfortunately, we often
+don't think about our power
+11:54 infrastructure as
+being something
+11:56 that we might want to monitor.
+11:57 But in fact, it is one of
+the most important components
+12:00 of everything that
+we do in technology.
+12:03 It's often a good idea to bring
+in a licensed electrician who
+12:06 can look at your
+current power usage
+12:08 and give you plans for extending
+this power in the future,
+12:12 and those requirements
+may be quite different
+12:14 depending on what you're doing.
+12:15 For example, if you
+have a data center,
+12:17 your requirements for
+power will probably
+12:20 be very different than the
+power requirements for an office
+12:23 building.
+12:23 For most organizations, there is
+a single primary power provider
+12:27 for your particular
+geography, but if you're
+12:30 living in a very
+populous area, you
+12:32 might have multiple
+options for bringing power
+12:34 into your facility.
+12:36 But there may be times when
+primary power is simply not
+12:39 available and you may
+need some type of backup.
+12:42 In those cases, you
+might want to look
+12:43 at a UPS, which is an
+uninterruptible power supply
+12:47 or something like
+a generator that
+12:49 can provide some or all of
+your organization's power
+12:52 requirements.
+12:54 In today's cloud
+based environments,
+12:55 we tend to take the resources
+we need for an application
+12:58 instance and break them into
+their smallest components.
+13:02 One of the components
+that's going
+13:03 to provide the heavy
+lifting and processing
+13:06 is the compute component.
+13:08 This is something that's
+more than a single CPU
+13:11 and in the cloud it's probably
+called a Compute Engine.
+13:14 This is the part of
+the entire process
+13:16 that does the actual thinking
+and processing of the data.
+13:20 It might be a single processor
+running in a server that's
+13:24 in our data center or it may
+be multiple processors that
+13:27 are located on multiple
+cloud based technologies,
+13:30 and we're able to scale
+those systems to be whatever
+13:33 size we might need for
+the computing requirements
+13:36 of our applications.

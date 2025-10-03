@@ -1,0 +1,110 @@
+00:02 The term "audit" often has
+a negative connotation,
+00:05 but there can be very good
+reasons for running an audit,
+00:08 especially in the
+context of IT security.
+00:11 A cybersecurity audit allows
+us to examine many aspects
+00:15 of our computing environment.
+00:17 For example, we can examine the
+IT infrastructure, the software
+00:20 that we're using, and
+all of the devices
+00:22 that are used to communicate
+over our network.
+00:25 We might also want to look
+through our existing policies
+00:27 and procedures and make sure
+that we are properly protected
+00:30 against today's modern threats.
+00:32 An audit can also sometimes find
+vulnerabilities in our network
+00:36 before the hackers find
+them, effectively making
+00:39 us much safer.
+00:40 And this can always be
+something that we could perform
+00:43 internally, but
+we might even want
+00:45 to bring in a third party
+for a thorough overview.
+00:48 You'll often hear the terms
+"audit" and "attestation" used
+00:52 in conjunction with each other.
+00:53 The attestation is
+an opinion of truth
+00:56 that is associated with
+the results of an audit.
+00:59 We'll commonly perform
+an audit, and then we
+01:02 will attest to the
+results of that audit.
+01:05 You don't necessarily need
+to bring in a third party
+01:08 to perform an audit.
+01:09 Audits can be done internally
+within your own organization.
+01:13 Your internal audit
+might answer questions
+01:15 that you have about compliance
+and making sure that all
+01:18 of the compliance tasks
+in your organization
+01:21 are followed properly.
+01:22 Your organization might also
+have an audit committee.
+01:25 This is commonly a group that is
+responsible for all of the risk
+01:29 management associated
+with an organization,
+01:31 and an audit
+committee is the one
+01:33 that is both starting and
+stopping any internal audits.
+01:36 These audits often start
+with a self-assessment.
+01:39 This allows an
+organization to look
+01:40 at their internal
+processes and procedures
+01:43 and see how well they
+match the requirements
+01:45 for the organization.
+01:47 The audit committee
+can then compile
+01:49 all of these
+self-assessments together
+01:51 to get an idea of where
+the organization might
+01:53 be as it relates to compliance.
+01:56 Some compliance regulations
+require that a third party
+01:59 perform the audit.
+02:01 In that case, we'll bring
+in an external group
+02:03 to be able to perform
+all of the functions
+02:06 of that particular oversight.
+02:07 The details about the type
+of audit that takes place
+02:10 and how often the
+audit takes place
+02:13 is usually based on the
+requirements of the regulation.
+02:16 This usually involves finding
+desks for a third-party auditor
+02:19 to come into your
+organization and begin
+02:22 looking through your records.
+02:23 They might then
+compile information
+02:25 and gather additional details
+about the specifics associated
+02:29 with this audit.
+02:30 The results of this
+audit would commonly
+02:32 show where the company is
+today with their compliance
+02:35 and where there may be room
+for improvement in the future.

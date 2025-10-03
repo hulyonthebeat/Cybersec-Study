@@ -1,0 +1,315 @@
+00:02 Compliance is the process of
+meeting a series of standards.
+00:05 These standards may be created
+by regulations or laws,
+00:09 or they might be an
+agreement that you
+00:11 make with a third party.
+00:12 There may be extensive
+amounts of compliance
+00:15 that are required by your
+organization, and many of these
+00:18 may be based upon your
+type of business or laws
+00:21 associated with your
+area of the country.
+00:23 One of the most
+important considerations,
+00:25 though, when dealing
+with compliance is
+00:27 there are often penalties if
+you are not in compliance.
+00:31 These penalties could be fines.
+00:33 They could be loss of employment
+for yourself or others,
+00:36 and in worst cases, it
+may involve incarceration.
+00:40 There may be compliance
+based on the laws
+00:43 of your particular
+country, or this compliance
+00:45 may be international.
+00:47 Many organizations will perform
+their own internal compliance
+00:51 checks.
+00:52 Often, this is associated
+with a Central Compliance
+00:55 Officer, or CCO.
+00:57 This is an individual
+responsible for making sure
+00:60 that the entire organization
+is complying with state, local,
+01:04 federal, and any
+other requirements.
+01:06 This is also the office that
+is responsible for informing
+01:10 others of the compliance
+status of the organization.
+01:13 You might also have external
+compliance requirements,
+01:17 especially when working with
+a third party that has set
+01:20 requirements for your company.
+01:21 This may also require
+ongoing reporting,
+01:24 so you may have to create a
+compliance report every year
+01:27 or in an interval determined
+by the compliance itself.
+01:31 If the reporting is
+incorrect, or you
+01:33 miss one of those
+reporting periods,
+01:35 there could be
+penalties or sanctions
+01:37 associated with that mistake.
+01:40 A good example of
+regulatory compliance
+01:43 would be the
+Sarbanes-Oxley Act, or SOX.
+01:46 This is formally known as
+the Public Company Accounting
+01:49 Reform and Investor
+Protection Act of 2002.
+01:53 If you're in the
+health care field,
+01:54 you're probably familiar with
+the compliance associated
+01:57 with HIPAA.
+01:58 This is the Health
+Insurance Portability
+01:60 and Accountability Act.
+02:02 This compliance ensures that
+everyone's medical information
+02:05 in the United States
+remains private.
+02:07 And another
+regulatory compliance
+02:10 would be the Gramm-Leach-Bliley
+Act of 1999, or GLBA.
+02:15 If you're in the United
+States, you'll occasionally
+02:17 get a note from your
+financial institution that
+02:20 describes their
+privacy information,
+02:22 and that is due to the
+Gramm-Leach-Bliley Act.
+02:26 We mentioned earlier that there
+can be significant penalties
+02:29 for being out of compliance.
+02:31 A good example of this are
+the HIPAA noncompliance fines
+02:35 and sanctions.
+02:36 It's important to understand
+what the results might
+02:38 be for not being in compliance.
+02:41 It could be a fine of up to
+$50,000 US dollars or up to one
+02:45 year in prison or both
+of those, because that
+02:48 would be a Class 6 Felony.
+02:50 If this compliance is done
+under false pretenses,
+02:53 the fine goes up to $100,000,
+up to five years in prison,
+02:57 or both, and that would
+be a Class 5 Felony.
+02:60 If there is an intent to
+sell, transfer, or use
+03:03 individually-identifiable
+health information
+03:05 for commercial
+advantage, personal gain,
+03:08 or malicious harm,
+the fine goes up
+03:10 to $250,000 or up to
+10 years in prison.
+03:15 And for other civil
+fines, the maximum
+03:17 would be $100 for
+each violation,
+03:20 with the total
+amount not to exceed
+03:21 $25,000 for all violations
+of an identical requirement.
+03:27 This is a good example of why
+we spend so much time and money
+03:31 making sure that our
+organizations are
+03:33 in compliance with everything
+that's expected of us.
+03:37 There's also reputational
+damage that might occur,
+03:40 if you fall out of compliance.
+03:42 For example, many states have
+requirements for disclosure,
+03:45 if an organization is
+hacked or breached,
+03:48 and the reputational damage
+of disclosing that hack
+03:51 could cause stock prices to
+drop, at least in a short term,
+03:54 with that organization.
+03:56 A good example of how
+reputational damage
+03:59 could harm a company
+started in October of 2016.
+04:03 The company Uber was breached,
+and 25.6 million names,
+04:07 email addresses,
+and phone numbers
+04:10 were exfiltrated
+from their systems.
+04:12 However, Uber didn't
+announce this breach
+04:15 until November of 2017,
+over a year later,
+04:19 and in the meantime,
+they allegedly
+04:22 paid the hackers
+$100,000 to have
+04:25 them keep quiet by using a
+non-disclosure agreement.
+04:28 This caught up to
+the company in 2018,
+04:31 and Uber had to pay
+$148 million in fines.
+04:36 The hackers owned up to this and
+pled guilty in October of 2019.
+04:40 In May, 2023, Uber's former
+chief security officer
+04:44 was sentenced and got
+three years probation
+04:47 and a $50,000 fine.
+04:49 The company would have
+been in compliance
+04:51 if they announced the
+breach originally,
+04:53 instead of trying to
+keep the breach quiet
+04:56 and have it go away.
+04:57 This ultimately
+affected the company
+04:59 financially and reputationally.
+05:03 These aren't the only
+things that could happen
+05:05 if you're not in compliance.
+05:06 You could lose a
+particular license
+05:08 that is associated
+with that compliance.
+05:10 This could be a significant
+economic hit to the company,
+05:13 especially if that
+license is required
+05:16 to sell the company's product.
+05:17 Other organizations
+may also be limited
+05:20 from purchasing from any other
+company that is sanctioned,
+05:23 and it might be very
+expensive to regain
+05:25 that license in the future.
+05:27 Some compliance is done at a
+contractual level, where there
+05:31 is an agreement between
+two organizations
+05:33 to stay in compliance,
+and if a company
+05:35 doesn't maintain
+that compliance,
+05:37 the contract is then breached.
+05:40 Since this is between two
+private organizations,
+05:43 it is possible to resolve
+this out-of-compliance issue
+05:46 between the two organizations
+without any type
+05:49 of legal proceeding.
+05:52 You can see how being
+out of compliance
+05:54 might affect an
+organization negatively,
+05:56 and that's why a
+lot of organizations
+05:58 will have individuals that
+are specifically tasked
+06:01 with compliance monitoring.
+06:03 You might often hear the
+terms "Due diligence"
+06:05 and "Due care" associated
+with compliance monitoring.
+06:09 This is a way to describe
+how the companies are acting
+06:12 in good faith and honestly about
+the terms of the compliance.
+06:16 Normally, the activities
+that you're doing internally
+06:19 are referred to as due
+care, and any activities
+06:22 that you perform
+with a third party
+06:24 would be based on due diligence.
+06:27 It's very common to
+have the executive who's
+06:29 in charge of this
+compliance process
+06:31 to be the one who signs off
+stating that the compliance is
+06:36 indeed in good standing.
+06:37 We refer to this
+as "Attestation"
+06:40 and "Acknowledgment"
+and ultimately, it's
+06:42 the executive who is
+responsible for making sure
+06:45 that all of that information
+is done in good faith.
+06:49 As you can imagine,
+a large company
+06:52 with many types of products
+may have a significant amount
+06:55 of compliance
+requirements, and that's
+06:57 why it's important to
+provide ongoing monitoring
+06:60 of the compliance.
+07:01 Normally, you would use internal
+tools in the organization
+07:04 to keep track of
+where the status is
+07:07 of all of the compliance tasks.
+07:09 This may be something that
+is completely internal,
+07:11 or you may have to
+interact with third parties
+07:14 to gather more
+information to determine
+07:16 if you're truly in compliance.
+07:18 That's why many
+organizations will
+07:19 find ways to automate this
+process as much as possible.
+07:23 The compliance
+requirements are quite
+07:25 different between different
+types of companies,
+07:27 and this automation
+will vary a great deal
+07:30 from one company to another.
+07:32 Fortunately, there is a large
+market of automated compliance
+07:35 monitoring systems
+that collect data
+07:37 from people, from third
+parties, and from other parts
+07:40 of the organization.
+07:42 A company can use these
+automated processes
+07:44 to collect as much compliance
+information as possible,
+07:47 compile reports, and make sure
+that they are always up to date
+07:51 with all of their
+compliance details.

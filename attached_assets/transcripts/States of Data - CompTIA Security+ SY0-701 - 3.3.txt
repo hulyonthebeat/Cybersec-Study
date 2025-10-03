@@ -1,0 +1,248 @@
+00:02 The first state of
+data that we'll look at
+00:04 is data that is stored
+on a storage device.
+00:07 This would be a hard drive,
+an SSD, a flash drive,
+00:10 or anything else that you
+have that stores data.
+00:13 We refer to this
+as data at rest.
+00:16 Any data that is saved on
+one of these storage devices
+00:20 is referred to as data at rest.
+00:22 Even if the data
+is not encrypted,
+00:24 it is still considered
+data at rest.
+00:26 Of course, if you
+are saving data
+00:28 on one of these
+storage devices, you
+00:30 may want to include some
+level of encryption.
+00:32 This could be full
+disk encryption
+00:34 where everything on the
+storage device is encrypted.
+00:37 Maybe you're only encrypting
+certain bits of data
+00:39 that you're storing
+in a database.
+00:41 And of course, your
+operating system
+00:43 can also provide a way to
+encrypt individual files
+00:46 or entire folders.
+00:47 Now that this data at rest
+is stored on these devices,
+00:51 we can then apply different
+rights and permissions
+00:54 to limit who might have
+access to that data at rest.
+00:57 In your operating
+systems, you can usually
+00:59 assign individual rights
+or group level rights
+01:02 and then assign permissions
+on what type of access
+01:05 a person might have to
+any of this data at rest.
+01:09 If you're transferring
+information across the network,
+01:11 we refer to that data
+as data in transit.
+01:15 Sometimes, you'll hear this
+referred to as data in motion.
+01:18 If the data is not encrypted
+as it's traversing the network,
+01:22 then there's relatively
+little to protect it
+01:24 from somebody tapping
+into that network link
+01:26 and being able to
+see your data inside.
+01:29 So as it goes through
+switches, routers, firewalls,
+01:31 and other devices,
+you want to be sure
+01:33 that you're either providing
+the proper level of encryption
+01:36 or using other
+types of security.
+01:39 One way to protect this
+data in transit that's
+01:41 going across your network is to
+use a firewall or an intrusion
+01:45 prevention system.
+01:46 This allows you to
+set policies that
+01:48 would allow all good
+traffic to pass through
+01:51 but prevents
+anything that may be
+01:53 unknown or unusual from
+traversing the network.
+01:56 If you'd like to add
+additional security
+01:58 to this data in
+transit, then you
+02:01 can take advantage of some
+encryption technologies.
+02:03 One of these might
+be TLS that we
+02:06 use to encrypt
+information that's going
+02:08 back and forth to a web server.
+02:10 And if you'd like to encrypt
+all traffic that you're
+02:12 sending across the
+network, you might
+02:14 want to use a VPN like a
+site-to-site VPN taking
+02:17 advantage of IPsec, or the
+Internet Protocol Security.
+02:22 To be able to work with data
+inside of our computers,
+02:25 we have to pull that
+data from some storage
+02:27 device such as a
+hard drive or an SSD,
+02:30 bring that data into
+memory, and then manipulate
+02:33 that data using our CPU.
+02:35 When that data is in the
+memory of your system
+02:38 or it's being actively
+processed inside of your CPU,
+02:41 we refer to that as data in use.
+02:44 If you were to look
+at data that's inside
+02:46 of your RAM or
+inside of your CPU,
+02:48 it is almost always decrypted
+or in a non-encrypted form.
+02:52 That's because we
+need to be able to see
+02:54 the data to be able to perform
+operations on that data.
+02:58 That's why attackers like
+to go after data in use
+03:01 because they know,
+if it's in RAM,
+03:03 it's probably in a format
+that's easily readable.
+03:06 An example of an attack
+against data in use
+03:09 occurred in November of 2013
+with the Target Corporation.
+03:13 The attackers put code on
+every point-of-sale terminal
+03:16 in the Target network
+and were able to retrieve
+03:19 110 million credit cards from
+the memory of those terminals.
+03:24 Target, of course,
+was using encryption
+03:26 for all data in transit, and
+they were encrypting also
+03:30 all the data at rest.
+03:31 But since the attackers were
+focusing on the data in use,
+03:35 they were able to gain access
+to these credit card numbers
+03:38 without any type of
+encryption being used.
+03:41 If your organization stores
+data anywhere in the world,
+03:44 then you've probably run across
+the issue of data sovereignty.
+03:48 Data sovereignty
+refers to information
+03:50 that you're storing
+inside of a country
+03:52 and, therefore, all of the
+laws and rules in that country
+03:56 would apply to that data.
+03:58 This is especially important
+if there are particular rules
+04:01 or regulations within
+that country that need
+04:03 to be followed for that data.
+04:04 And if there are any legal
+proceedings or any type
+04:07 of court orders, they
+will follow the laws
+04:09 of that particular country.
+04:11 You also have to
+consider any laws that
+04:14 may dictate where the data
+itself should be stored.
+04:17 For example, the General Data
+Protection Regulation, or GDPR,
+04:21 is a European Union regulation.
+04:24 And it dictates that
+any data that you're
+04:26 collecting on EU citizens
+must also be stored in the EU.
+04:30 There are also many other
+important legal considerations
+04:33 that are part of the GDPR.
+04:35 And if you're in the EU,
+it's an important regulation
+04:38 to become familiar with.
+04:40 So if you work for an
+organization that's
+04:42 in one of these
+geographies or you
+04:44 have offices around
+the world, you
+04:46 may want to consider what the
+individual rules are regarding
+04:49 this data sovereignty for
+that particular geography.
+04:53 Another useful
+piece of information
+04:55 when managing states of data is
+where that data happens to be
+04:59 and where the user
+happens to be.
+05:01 And one way that you can
+tell this information
+05:03 is by using geolocation.
+05:05 Geolocation involves a number
+of different technologies
+05:08 to determine where
+someone may be located.
+05:11 For example, it could
+use GPS, but it can also
+05:14 take advantage of 802.11
+information and details
+05:17 that might come from
+a mobile provider.
+05:20 Once a particular user's
+location has been identified,
+05:23 you can use that information to
+determine what type of access
+05:27 a user might have to data.
+05:29 For example, you may have seen
+this type of access associated
+05:31 with streaming media.
+05:33 If you try to watch a television
+channel from another country,
+05:36 you may get a
+message that you're
+05:37 prohibited because
+you're not currently
+05:39 located in that country.
+05:41 We can even provide different
+levels of control of this data
+05:45 depending on
+someone's geolocation.
+05:47 For example, if we can
+determine that they're inside
+05:49 of a corporate building,
+we may allow them
+05:52 additional access to data than
+what they might have if they're
+05:55 outside the building.

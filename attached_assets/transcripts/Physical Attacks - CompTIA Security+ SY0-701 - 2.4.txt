@@ -1,0 +1,169 @@
+00:02 In this course, we've talked
+a lot about technology
+00:04 and how attackers can
+circumvent different aspects
+00:07 of our operating systems
+and digital technologies.
+00:10 But of course, there is a
+type of security concern
+00:13 that has nothing to do with
+the technology that we use.
+00:16 And that would be
+a physical attack.
+00:18 With a physical
+attack, we're not
+00:19 interested in the version
+of operating system
+00:21 that we're running or concerned
+about a particular type
+00:24 of vulnerability.
+00:25 Instead, we're going
+to attack this problem
+00:28 at the physical level.
+00:29 Just as there are many ways
+to attack the digital security
+00:32 of a system, there
+are also many ways
+00:35 to attack the physical
+security of those same systems.
+00:38 Whenever we think about
+ways to protect a system,
+00:40 we always need to consider
+the physical aspect.
+00:43 This is because someone with
+physical access to a computer
+00:47 can also get full
+control to that system.
+00:50 If someone can physically
+touch that computer,
+00:52 then they can also circumvent
+the operating system that's
+00:55 running on that computer.
+00:57 It's often said
+that door locks only
+00:59 keep out the honest people.
+01:00 So we may have to
+include additional tools
+01:03 to be able to maintain
+the physical security
+01:06 of our devices.
+01:07 Brute force is a term
+that we often associate
+01:10 with password discovery.
+01:11 But brute force can also be a
+very useful physical attack.
+01:15 If there's a locked
+door or a locked window,
+01:17 we can use brute force to be
+able to force that door open
+01:21 or force access
+into that window.
+01:23 You might want to try evaluating
+this with your data center.
+01:26 How difficult would it be to
+use brute force to gain access
+01:30 through doors or windows
+that would ultimately
+01:33 provide an attacker with access
+to your entire infrastructure?
+01:36 Attackers will try anything
+to gain access to your data.
+01:40 And it wouldn't be
+unusual for an attacker
+01:42 to try to find a way
+through a locked door
+01:43 or locked window to gain access
+to those important resources.
+01:48 Another useful physical
+attack is RFID cloning.
+01:51 We use RFID very often
+for access through doors.
+01:55 So access badges and
+key fobs commonly
+01:57 have RFID as the
+underlying technology.
+02:01 If we were able to
+clone or duplicate
+02:03 someone's existing
+access badge, we
+02:05 would effectively have
+full control over exactly
+02:08 the same areas that they do.
+02:10 This is a lot easier
+than you might think.
+02:12 You can look on Amazon
+for RFID cloners.
+02:15 And the duplicators
+available can be
+02:17 purchased for less than $50 US.
+02:19 This is also a
+duplication process
+02:21 that happens very quickly.
+02:23 You can simply read one
+card and immediately
+02:25 copy it to another card in
+just a matter of seconds.
+02:28 And there have been
+documented cases
+02:30 where someone was able to use
+an RFID reader on something
+02:34 like a train on the way to
+work, brush up against someone
+02:37 with an access
+key, and you've now
+02:39 got a duplicate of
+their access card.
+02:42 This is another reason why
+multi-factor authentication
+02:44 is so useful.
+02:45 Even if someone has
+duplicated the card,
+02:48 they don't know your personal
+identification number.
+02:50 They don't have access
+to your biometrics,
+02:52 and therefore they would not
+gain access to those resources.
+02:56 If you can't attack
+the systems directly,
+02:59 perhaps you can attack the
+environment around the systems.
+03:02 And there are many ways
+to go about performing
+03:05 an environmental attack.
+03:07 One very common
+environmental attack
+03:08 is to simply turn off all of
+the power in a data center.
+03:11 An attacker may
+be able to do this
+03:13 from outside the
+building, which means
+03:15 they would not need any special
+access inside of the doors.
+03:18 Instead, they can take care
+of this particular attack
+03:21 from outside.
+03:23 We've also seen that
+HVAC systems tend
+03:26 to have a lower
+priority for security
+03:28 than other parts of
+your infrastructure.
+03:30 So if an attacker does gain
+access to an HVAC control
+03:33 system, they might decide
+to turn off the cooling,
+03:36 have all of the systems
+heat up, and then they
+03:38 would automatically
+shut down once they
+03:40 reached a certain temperature.
+03:42 And in some data centers,
+the fire suppression system
+03:45 sets off another
+series of events.
+03:47 And someone who gains access
+to the fire suppression system
+03:51 may also be able to cause
+a denial of service.

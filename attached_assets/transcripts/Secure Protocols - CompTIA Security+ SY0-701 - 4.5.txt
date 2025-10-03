@@ -1,0 +1,188 @@
+00:02 Whether you're sending
+traffic over a wired network
+00:05 or a wireless network,
+you still need
+00:07 to make sure that everything
+being sent over that medium
+00:10 is protected, and
+one of the best ways
+00:12 to protect network traffic is
+to encrypt all of your data.
+00:15 Encrypting data has not
+always been the best practice
+00:18 for network traffic.
+00:19 And indeed, there
+are protocols that we
+00:21 use every day that
+send traffic in
+00:24 the clear across the network.
+00:25 You may find, on your
+network, that you're using,
+00:28 Telnet, FTP, SMTP, or IMAP,
+and all of those protocols
+00:33 are sending information
+without any encryption.
+00:36 One of the best ways
+to get a perspective
+00:39 of how much traffic on
+your network is encrypted
+00:41 and how much is in the clear
+is to capture the packets
+00:44 themselves.
+00:44 Inside the packets, you should
+be able to see the headers,
+00:47 but everything else inside
+of the data of that packet
+00:51 should be encrypted.
+00:52 If you're able to see
+information that's
+00:54 contained within
+the packet itself,
+00:56 then you're probably
+using a protocol that
+00:58 does not encrypt this data.
+01:00 If you use one of these
+insecure protocols
+01:03 and you happen to attend
+the DEFCON conference,
+01:06 you may find yourself
+on the wall of sheep.
+01:09 This is a list of everyone
+at the conference who
+01:12 is using insecure protocols.
+01:13 And you can see their username.
+01:15 You can see a portion
+of their password.
+01:17 Thankfully, they blanked
+out the last section.
+01:19 You can see IP addresses and
+the protocols that were in use.
+01:23 For example, you
+could see that people
+01:25 were running IMAP, HTTP, POP3,
+and other insecure protocols.
+01:31 Your goal should always be
+to use a secure protocol that
+01:34 uses encryption to protect
+all of this data sent
+01:37 across the network.
+01:38 And if you're not able to use
+one of these secure protocols,
+01:41 you would be better off not
+using that application at all.
+01:45 For example, if you need
+to perform a remote console
+01:48 to the device, instead of
+using the insecure protocol
+01:51 of Telnet, you should be
+using Secure Shell, or SSH.
+01:55 For web browsing,
+instead of using HTTP,
+01:57 you should use the secure
+version, which is HTTPS.
+02:01 Your email client may
+be able to be configured
+02:04 with the insecure
+IMAP protocol, but it
+02:06 would be a much better idea to
+use the secure and encrypted
+02:10 protocol of IMAPS.
+02:12 And instead of transferring
+a file using FTP,
+02:15 you should use the
+secure version of SFTP.
+02:19 Sometimes you can
+tell if a protocol
+02:21 is secure or not secure
+based on the port number
+02:23 that it's using.
+02:24 Some protocols will
+use one port number
+02:26 as the insecure version
+and a different port
+02:29 number for the secure
+and encrypted version.
+02:32 For example, if you've
+captured some packets
+02:34 and you see traffic
+using port 80,
+02:36 that is most likely HTTP
+being sent in the clear.
+02:40 If you capture traffic
+and it's using port 443,
+02:43 then it's probably using
+HTTPS, the secure version,
+02:46 which automatically encrypts
+all of this traffic.
+02:50 However, just because a
+particular port number
+02:52 is in use does not
+guarantee that that traffic
+02:55 is using an encrypted
+version or a secure protocol.
+02:58 You'll want to check the
+server to see if those security
+03:01 settings are
+enabled, and you may
+03:03 want to perform a packet capture
+to confirm that everything
+03:06 being sent across
+the network is being
+03:07 sent in an encrypted form.
+03:09 For example, you might have
+captured website traffic.
+03:12 In this example, the destination
+port for this website traffic
+03:15 is port 80, which by
+default would be HTTP.
+03:19 And if we look at the
+packet capture itself,
+03:21 we can see that the
+hypertext transfer protocol
+03:24 itself is all in the clear and
+easily readable in the packet
+03:28 capture.
+03:29 With all of these differences
+in protocols and services,
+03:32 you may want to use a method
+of encrypting all traffic sent
+03:36 to the network, whether the
+application supports it or not.
+03:40 For example, if you're using
+an 802.11 wireless network
+03:43 and the access point is
+configured as an open access
+03:46 point, this means that
+none of the traffic
+03:48 will be encrypted as it goes
+across the wireless network.
+03:51 But if you configure WPA3
+or a similar encryption
+03:55 protocol on the access
+point, then all data
+03:57 sent over this wireless
+network will be encrypted.
+04:00 You can also perform
+network-level encryption
+04:03 by using a VPN, or a
+virtual private network.
+04:06 This will create an encrypted
+tunnel between your device
+04:09 and the VPN concentrator.
+04:10 So everything sent over that
+network will be all encrypted.
+04:14 The concentrator will
+decrypt that information
+04:16 and send the non-encrypted
+data into the network
+04:19 on the other side.
+04:21 Although this does provide
+an encrypted tunnel where
+04:23 all traffic sent over this
+link will be encrypted,
+04:26 it may require the installation
+of additional software
+04:29 on your device, and you may
+need to install your own VPN
+04:32 concentrator or purchase access
+to a third-party VPN service.

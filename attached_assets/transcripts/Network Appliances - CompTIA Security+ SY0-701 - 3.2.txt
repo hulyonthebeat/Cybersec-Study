@@ -1,0 +1,499 @@
+00:02 If you're on the inside of a
+private or internal network,
+00:05 it's relatively easy
+to connect and manage
+00:08 devices that may be also on
+the inside of that network.
+00:12 But what if you need
+to manage these devices
+00:14 and you're on the
+outside of the network?
+00:16 In that case, you
+may be able to take
+00:18 advantage of a jump server.
+00:20 A jump server is a device on
+the inside of your network
+00:23 that is accessible
+from the outside.
+00:25 It's usually hardened and it
+has security associated with it
+00:29 to limit access to only those
+individuals who are authorized.
+00:33 This means that usually
+it's a two-step process.
+00:35 The external client
+would connect first
+00:37 to the jump server, and
+from the jump server
+00:40 they might SSH to a web
+server to make changes
+00:43 to the configuration.
+00:44 From a security perspective,
+this jump server
+00:47 is an important
+device to be sure
+00:49 that it is properly hardened
+and properly secured.
+00:52 You would not want unauthorized
+access to the jump server
+00:55 from someone who is
+outside of your network
+00:57 because then they could
+potentially gain access
+00:60 to the devices on the inside.
+01:03 Another useful network
+appliance is a proxy server.
+01:06 A proxy is designed to sit in
+the middle of a conversation
+01:09 between two devices and
+make requests on behalf
+01:12 of one of those users.
+01:14 This is commonly
+seen with users that
+01:16 might be on the
+inside of the network
+01:17 and they want to communicate
+with the device that's
+01:19 on the internet.
+01:20 Instead of
+communicating directly
+01:22 to those devices
+on the internet,
+01:24 your internal
+devices communicate
+01:26 to a proxy server
+and the proxy server
+01:28 makes that request
+to the internet.
+01:30 The response is then sent back
+to the proxy server, which
+01:33 can then evaluate
+that response, confirm
+01:36 that the information in that
+response is not malicious,
+01:39 and then send a response down
+to the original requester.
+01:42 There are many different
+uses for a proxy
+01:44 and this could simply
+be for caching.
+01:46 So the first person who makes
+the request to the proxy server
+01:49 has all of that
+information cached inside,
+01:52 which means the second person
+making the same request
+01:55 can simply receive the same
+response as the first request.
+01:59 This saves a great deal
+of bandwidth and time
+02:01 because you're not sending
+those subsequent requests out
+02:04 to those devices
+on the internet.
+02:06 These proxies can also
+perform URL filtering
+02:09 so they will limit what
+websites you're able to visit.
+02:12 Many proxies will
+also provide content
+02:14 scanning so anything that's
+received by the proxy
+02:17 can be analyzed to
+see if there might
+02:19 be malicious traffic
+or some type of exploit
+02:22 and if it is, it can be
+blocked at the proxy.
+02:25 You'll generally see
+two different types
+02:27 of proxies in use.
+02:29 One is a proxy that needs to be
+configured in the application
+02:32 or operating system
+that you're using.
+02:34 This type of proxy is referred
+to as an explicit proxy
+02:38 because you are explicitly
+naming the IP address
+02:41 or name of the proxy that
+you're communicating with.
+02:44 Another type of proxy
+is a transparent proxy.
+02:47 From the end user's
+perspective, they
+02:49 have no idea the proxy
+is even in place.
+02:52 The proxy is able to sit in
+the middle of the conversation
+02:55 and automatically make
+requests on a user's behalf
+02:58 without configuring anything
+else in the operating system.
+03:02 Since the users have no
+idea the proxy is in place,
+03:05 we refer to that as
+a transparent proxy.
+03:08 There are many different types
+of proxies you might use.
+03:11 A proxy you might use every
+day is a very simple proxy
+03:14 called a network address
+translation, which
+03:16 will convert between internal
+and external IP addresses
+03:20 on internet facing routers.
+03:21 But the proxy type that
+many people think about
+03:24 is an application-level proxy.
+03:26 An application proxy
+understands the protocols
+03:29 used for specific application.
+03:31 For example, you might
+be using an HTTP proxy.
+03:34 Some proxies can work
+with multiple protocols
+03:37 so you might be able to
+proxy HTTP, HTTPS, FTP,
+03:42 and other protocols as well.
+03:45 If you're using a proxy
+inside of your network
+03:47 to control outbound
+traffic to the internet,
+03:50 then you're using
+a forward proxy.
+03:52 Sometimes you'll
+hear this referred to
+03:54 as an internal proxy.
+03:56 With a forward proxy,
+your users make requests
+03:59 to an internal proxy server
+that is inside of your network.
+04:03 That proxy makes
+the requests out
+04:04 to the internet to the website.
+04:06 The website replies
+back to the proxy, which
+04:09 then examines the traffic.
+04:10 And if everything
+looks legitimate,
+04:12 it will send the response
+down to the user.
+04:15 Reverse proxies provide a
+similar type of function,
+04:18 but for inbound traffic
+to a specific service.
+04:22 For example, there
+might be users
+04:23 on the internet that
+would like to communicate
+04:25 to a web server that's
+inside of your network.
+04:27 Instead of having the
+users communicate directly
+04:30 to the web server, they
+connect to a proxy server.
+04:33 The proxy server then makes
+requests on the user's behalf.
+04:36 Those responses are
+sent from the web server
+04:38 to the proxy server, which
+then sends that response
+04:41 to the user on the internet.
+04:43 This provides
+additional security
+04:45 in front of your web server.
+04:46 If there is any type of
+malicious traffic inbound,
+04:49 it can be dropped at
+the proxy rather than
+04:51 being sent to the web server.
+04:53 This proxy can also
+act as a caching
+04:56 server for identical requests
+coming from the internet.
+04:59 The first request
+from the internet
+05:00 would be handled by the proxy.
+05:02 It will be forwarded to the
+web server for its response.
+05:05 The response back to
+the proxy, though,
+05:07 is saved in a local cache.
+05:08 All subsequent identical
+requests from the internet
+05:11 are then sent, of course,
+to the proxy server.
+05:14 But instead of sending
+that request again
+05:16 to the web server, we
+simply pull from the cache
+05:19 and send the response
+directly from the proxy.
+05:21 This provides a much faster
+response time for the users
+05:24 and it limits the
+amount of load that's
+05:26 being sent to the web server.
+05:29 Another type of proxy you
+might find is an open proxy.
+05:32 From a security perspective,
+this is a significant concern
+05:36 because this is a
+proxy that is simply
+05:38 available for anyone on the
+internet to be able to use.
+05:41 These are commonly used to
+circumvent existing security
+05:44 controls.
+05:45 So instead of your
+device talking
+05:47 to a proxy or a firewall
+inside of your network,
+05:50 this information
+is sent directly
+05:51 to an external proxy, which
+then makes the request for you
+05:55 to another internet site.
+05:56 But there are significant
+security concerns
+05:59 when working with an open proxy.
+06:01 This proxy is managed
+by some third party,
+06:04 but we have no idea
+who that might be.
+06:06 And that third party could
+add additional information
+06:09 into these traffic flows that
+are going back and forth.
+06:12 The proxy owner could
+be adding advertisements
+06:14 into the messages being
+sent back and forth,
+06:16 or they might include malicious
+code that would infect
+06:19 the devices on your network.
+06:21 In many organizations,
+these open proxies
+06:24 are blocked to limit any type
+of security risk communicating
+06:28 through those unknown devices.
+06:31 Another useful network
+appliance is the load balancer.
+06:34 Load balancer does exactly
+what the name implies,
+06:37 it will take a load
+coming from one direction
+06:39 and distribute that load
+across multiple services.
+06:42 You often see load
+balancers used
+06:44 in large scale implementations.
+06:46 You might have a
+group of web servers
+06:48 or farm of database servers and
+having a load balancer in place
+06:51 maintains efficiency
+and keeps the load even
+06:54 across all of those devices.
+06:56 Another nice feature of a load
+balancer is fault tolerance.
+06:60 If a server connected to a
+load balancer was to fail,
+07:03 the load balancer
+would recognize
+07:05 that server was no
+longer communicating
+07:07 and would split the load
+among the remaining servers.
+07:10 This convergence
+happens very quickly
+07:12 and most users don't even
+realize that a change has
+07:15 been made to the load balancer.
+07:17 Many load balancers are running
+as an active active load
+07:20 balancer, which means all of the
+servers connected to the load
+07:24 balancer are active
+and are being
+07:26 used by the load balancer.
+07:28 This, of course, allows
+the single load balancer
+07:30 to manage the load across all
+of those individual servers.
+07:34 This load balancer can also
+provide TCP offloading,
+07:38 which means that it doesn't
+have to set up an individual TCP
+07:41 communication session for every
+user connecting to the servers.
+07:45 Instead, it will keep one
+single TCP connection open
+07:48 all the time and simply
+distribute the load
+07:51 without having to
+recreate separate TCP
+07:54 sessions each time.
+07:55 Some load balancers can also
+offload the SSL decryption
+07:59 process.
+07:60 Instead of having the
+servers manage the decryption
+08:03 individually, all
+the decryption can
+08:05 be done on the load
+balancer, which
+08:07 then sends in the clear
+or decrypted traffic down
+08:10 to the servers.
+08:11 On the way back,
+the load balancer
+08:12 will encrypt the response and
+send that back to the user.
+08:16 There's usually purpose built
+hardware inside of the load
+08:18 balancer to provide efficient
+encryption and decryption
+08:22 processes.
+08:23 Just like a proxy,
+a load balancer
+08:25 can also provide
+caching, especially
+08:27 if there are multiple
+identical requests being
+08:30 made to the web servers.
+08:31 And there may be prioritization
+built into this as well where
+08:35 certain applications
+or certain protocols
+08:37 may have a higher
+priority than others.
+08:40 And many load balancers can
+also provide content switching,
+08:43 which means they recognize the
+type of requests being made
+08:46 and can send certain requests
+to specific web servers that are
+08:50 connected to the load balancer.
+08:52 Some load balancers can
+work in an active passive
+08:55 configuration.
+08:56 This means that
+some of the servers
+08:58 are active and working when
+connected to the load balancer.
+09:02 But there are also other
+servers which are ready to work
+09:05 but are not currently being
+used by the load balancer.
+09:08 If any of the
+active servers fail,
+09:11 the load balancer
+recognizes that server
+09:13 is no longer
+communicating and will
+09:15 begin sending those requests
+to the standby or passive web
+09:19 servers that are ready to go.
+09:21 In our example here, we have
+server A, server B, server C,
+09:24 and server D. And you can
+see that server A and B have
+09:28 a green light so they are
+actively being used by the load
+09:30 balancer.
+09:31 And we have standby
+or passive web
+09:33 servers that are configured
+with these red notations.
+09:37 A user will make requests
+to the load balancer,
+09:39 and of course the load balancer
+will distribute that load
+09:42 to any of the servers that
+may currently be working.
+09:45 However if a server was
+to fail for any reason,
+09:48 the load balancer would
+recognize there was a failure,
+09:51 mark that device as being
+no longer available,
+09:54 and then use one of the
+passive or standby devices
+09:58 and turn that into
+an active device.
+10:00 Any subsequent requests
+to the load balancer
+10:03 would then be sent to
+the new active devices.
+10:07 Another useful series of
+network appliances commonly used
+10:10 for network management
+and monitoring
+10:12 are sensors and collectors.
+10:14 Some devices that you
+may already be using
+10:17 have sensors built into them.
+10:18 Things like switches, routers,
+firewalls and other devices
+10:22 may have the ability to compile
+statistics and make them
+10:25 available to these collectors.
+10:27 There's also a great
+deal of information
+10:28 that can be gathered from
+intrusion prevention systems,
+10:31 authentication logs,
+web server access logs,
+10:34 and anything else that might
+be connected to the network.
+10:37 You can also use sensors
+that are designed
+10:39 as separate devices
+whose sole purpose is
+10:41 to collect statistics
+from the traffic going
+10:44 across the network.
+10:45 All of the details being
+collected by these sensors
+10:48 is sent to one central
+database called a collector.
+10:52 Sometimes this is a
+proprietary console
+10:54 that's written
+specifically to work
+10:56 with certain types of
+devices, for example,
+10:59 an IPS or a firewall.
+11:01 Or you may be using
+something that
+11:02 is able to collect data
+from many different types
+11:04 of devices, such as a SIEM.
+11:06 This is a security
+information and event manager,
+11:10 and this not only provides a way
+to consolidate all of this data
+11:13 into a single
+database, but it also
+11:15 provides a powerful
+reporting tool
+11:18 to be able to consolidate,
+correlate, and compare
+11:21 different types
+of data across all
+11:23 of these very diverse devices.
+11:25 Here's an example of the console
+that you might find on a SIEM.
+11:29 This one is showing
+a report that
+11:31 describes different types
+of events that are occurring
+11:33 on the network, including failed
+authentications and port scans.
+11:37 You also see a log of
+security events at the top.
+11:40 And there are many options for
+other types of reports that you
+11:43 can find on the left sidebar.

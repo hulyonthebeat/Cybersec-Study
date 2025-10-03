@@ -1,0 +1,222 @@
+00:02 An on-path attack
+allows an attacker
+00:04 to sit between two devices
+and watch all of the traffic
+00:08 go back and forth
+between those systems.
+00:10 You might have also heard
+this attack referred
+00:12 to as a
+man-in-the-middle attack.
+00:14 The attacker in the
+middle of the conversation
+00:17 is responsible for
+transferring information
+00:19 from one device to the other.
+00:21 And as it's passing
+through, the attacker
+00:23 can look at the
+information that's
+00:24 being sent between
+devices and in some cases
+00:27 modify the information that's
+being sent in real time
+00:30 as it's traversing the network.
+00:32 What's perhaps even
+more concerning,
+00:34 especially for the
+parties involved,
+00:36 is they have no idea this
+attack is taking place.
+00:39 The on-path attack
+is effectively
+00:41 invisible for the
+victim devices.
+00:43 One type of an on-path
+attack is ARP poisoning.
+00:46 ARP poisoning occurs
+on a local IP subnet,
+00:49 so the attacker would need
+to be on the same subnet
+00:52 as the victim devices.
+00:53 Because ARP doesn't have any
+type of security or encryption
+00:56 associated with it, this
+is a relatively easy attack
+00:60 to implement.
+01:01 Let's see how an attacker
+might use ARP poisoning
+01:04 or ARP spoofing to
+be able to monitor
+01:06 traffic between two devices.
+01:08 The two devices the attacker
+would like to monitor
+01:11 is this laptop and this router.
+01:13 The laptop has an IP address of
+192.168.1.9 and a Mac address
+01:18 that ends in 38:d5.
+01:20 The router has an IP
+address of 192.168.1.1,
+01:24 and its Mac address ends
+in bravo bravo fox echo.
+01:28 When the laptop first
+connects to the network
+01:30 it doesn't know the hardware
+address of the router.
+01:33 All it has is the IP
+address of the router.
+01:35 But of course, our devices
+communicate by Mac address.
+01:39 It's the address
+resolution protocol
+01:41 or ARP that allows us to resolve
+the Mac address from an IP
+01:44 address, so the first
+thing the laptop will do
+01:47 is send a broadcast
+across the network asking
+01:50 if any device out there
+happens to be 192.168.1.1.
+01:55 And if you are this
+device, please send back
+01:57 your Mac address.
+01:58 The router will obviously
+see this broadcast
+02:00 and it will send back a response
+that says, I am 192.168.1.1
+02:05 and here is my
+entire Mac address.
+02:07 And you can see the
+Mac address here
+02:09 is the same as the Mac
+address already associated
+02:12 with this router.
+02:13 Once the laptop
+receives that ARP reply,
+02:16 it saves that reply into a
+cache on this local device.
+02:20 This allows the
+laptop to continue
+02:22 to communicate to the
+router without having
+02:24 to perform this ARP request
+over and over again.
+02:27 The ARP cache will
+normally time out
+02:29 after a number of
+minutes, at which time
+02:32 the ARP process
+will occur again.
+02:33 It will be cached again and
+it will be saved locally
+02:36 for the next interval.
+02:38 Now we have our attacker.
+02:40 Our attacker is an IP
+address of 192.168.1.14,
+02:44 and you can see that the
+Mac address of the attacker
+02:46 ends in echo echo fox fox.
+02:49 This laptop already
+has the Mac address
+02:51 of the router
+saved in the cache,
+02:53 and there's not been
+a subsequent request
+02:55 to update that ARP information.
+02:57 But the attacker sends
+an ARP response anyway
+03:00 that says that I am 192.168.1.1,
+and my Mac address ends
+03:06 with echo echo fox fox.
+03:08 You'll notice that is identical
+to the Mac address associated
+03:11 with the attacker.
+03:13 ARP doesn't have any type
+of authentication function
+03:16 or additional
+security, so when it
+03:17 receives this type of message
+it will update its cache
+03:21 with this new detail.
+03:23 So you can see the ARP cache
+has now been overwritten
+03:25 with the 192.168.1.1 and
+the new Mac address of echo
+03:30 echo fox fox.
+03:31 This same process will occur
+to the router, which means now
+03:35 that whenever the router
+wants to talk to the laptop
+03:38 and the laptop wants
+to talk to the router,
+03:40 it will send all
+of that information
+03:42 through the attacker's
+device, at which time
+03:45 the attacker can monitor
+traffic, modify information
+03:48 that's being sent between
+these two devices,
+03:50 or effectively turn off the
+connection between the laptop
+03:53 and the router.
+03:55 The previous ARP
+poisoning example
+03:57 involved a number
+of different devices
+03:59 all communicating
+over the same network.
+04:02 But what if the attacker could
+perform this on-path attack
+04:05 on the same device
+as the victim?
+04:07 This is referred to as an
+on-path browser attack.
+04:10 With an on-path browser attack,
+or what you may have heard
+04:14 as a man-in-the-browser attack,
+malware or Trojan on this
+04:18 device is configured as a
+proxy that is able to redirect
+04:21 traffic before and after
+it's sent to the network.
+04:25 This means that even if the
+network traffic was encrypted,
+04:28 this type of attack
+would still be
+04:30 able to see all of the
+information in the clear
+04:32 because it's running on the
+same device as the victim.
+04:35 And of course, because
+it's an on-path attack,
+04:38 everything looks normal
+to the victim device.
+04:41 Now the malware waits for
+you to log into something
+04:44 important like your bank
+account and captures
+04:46 all of the information
+that you sent to the bank,
+04:49 including your
+username, your password,
+04:51 and other credentials.
+04:53 Once you open up your browser
+and connect to your bank
+04:55 with the username and
+password, the attacker
+04:58 now has all of the information
+they need on your device
+05:01 to start other sessions
+behind the scenes
+05:03 that you as the victim
+would never see.
+05:06 These sessions may
+be transferring data
+05:08 from one account to
+another, spending your money
+05:11 at an online shopping site
+or any other location that
+05:14 requires a username and password
+that is now being captured
+05:18 by the on-path browser attack.

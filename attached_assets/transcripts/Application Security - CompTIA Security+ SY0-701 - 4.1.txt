@@ -1,0 +1,378 @@
+00:02 As IT professionals,
+we're often tasked
+00:04 with installing security
+patches for applications which
+00:07 have been found to have
+a buffer overflow, a SQL
+00:11 injection, or some other
+type of vulnerability.
+00:13 The process of creating an
+application from scratch
+00:17 is challenging,
+and usually there's
+00:18 a balance between
+how quickly it takes
+00:21 to get that application
+finished and the security
+00:24 of that application itself.
+00:25 Many of these problems
+with the application code
+00:28 are found in quality
+assurance, and there's usually
+00:30 a testing process
+where they'll not only
+00:33 test the functionality
+of the application,
+00:35 but they'll also run a series
+of security checks as well.
+00:38 And if those vulnerabilities
+aren't found during the QA
+00:41 process, then there's probably
+a researcher or an attacker
+00:44 who will certainly identify
+those vulnerabilities
+00:47 and, in some cases, find
+a way to exploit them.
+00:50 Application developers will
+often perform input validation
+00:54 when information is going
+into their application.
+00:57 This ensures that any
+unexpected data that's
+00:60 put into one of those
+inputs will not be
+01:02 interpreted by the application.
+01:04 As you can imagine, there
+are many different ways
+01:06 to input data into
+an application.
+01:08 There might be a form where
+you're typing information in,
+01:11 there might be
+fields on the screen,
+01:13 or you might be putting
+in freeform text.
+01:15 The application developer
+is responsible for analyzing
+01:19 all of that input and ensuring
+that it matches what's
+01:21 expected by the application.
+01:23 For example, if there is a
+field to input a zip code,
+01:26 it should only be a certain
+number of characters long.
+01:29 There might be a
+certain set of numbers.
+01:31 Or in different countries, there
+might be a different format.
+01:34 That standard input
+validation needs
+01:37 to occur for every field
+in the application that's
+01:40 using a zip code.
+01:41 And if anybody
+inputs something that
+01:43 doesn't follow that
+format, the application
+01:46 should recognize that and prompt
+the user to correct the input.
+01:49 There are automated
+processes for providing
+01:52 different types of input
+for these applications.
+01:55 We refer to this
+process as fuzzing.
+01:57 Fuzzers will put random types
+of data into the input fields
+02:01 to see what the
+application might do.
+02:03 And if the application
+performs unexpectedly,
+02:06 the application
+developer may need
+02:07 to go back and change
+the way that they're
+02:09 doing their input validation.
+02:11 If you've worked at all with
+troubleshooting browsers,
+02:14 then you're probably
+familiar with cookies.
+02:16 Cookies are small
+bits of information
+02:18 that are stored
+inside of your browser
+02:20 that help provide
+tracking information
+02:22 for sites that you visit.
+02:23 It might personalize
+the information
+02:25 that's shown on a web page.
+02:27 Or it's responsible for
+maintaining the session
+02:29 once you log in to a website.
+02:31 The cookies themselves
+are just a data file.
+02:33 They're not an executable.
+02:35 They don't contain
+any type of malware.
+02:37 But the information
+within the cookie
+02:39 could provide an attacker
+with valuable details.
+02:42 For that reason,
+many browsers will
+02:44 use secure cookies, which means
+there's a special attribute set
+02:47 in the cookie that
+requires it to only
+02:50 be transferred if
+you're using HTTPS
+02:53 or an encrypted connection.
+02:54 There's no special security
+built around cookies,
+02:57 and anything you
+put into a cookie
+02:59 can easily be read
+from the browser.
+03:01 For those reasons,
+application developers
+03:03 don't put sensitive
+information inside the cookie
+03:05 because that information
+could potentially
+03:07 be seen by a third party.
+03:09 One way that
+application developers
+03:11 use to test the security
+of their applications
+03:13 is to run it through a process
+of static code analysis.
+03:17 You may see this referred to
+as Static Application Security
+03:20 Testing, or SAST.
+03:23 The developers will put their
+code into the static analyzer,
+03:26 and that analyzer will
+look through the code
+03:28 to try to find
+vulnerabilities such as buffer
+03:31 overflows, database
+injections, and other types
+03:34 of vulnerabilities.
+03:35 This process of trying
+to find vulnerabilities
+03:38 by using a static
+analyzer isn't perfect.
+03:41 There are certain
+security concerns
+03:43 that can't be found by simply
+looking at the code that's
+03:46 in an application.
+03:47 For example, there may
+be cryptography that's
+03:49 included with an application.
+03:51 But the implementation
+of the cryptography
+03:53 is ultimately what
+creates the vulnerability,
+03:56 and that type of security
+issue is probably not
+03:59 going to be found by
+a static analyzer.
+04:01 And ultimately, the
+output from the analyzer
+04:03 may not be perfectly
+accurate either.
+04:05 A developer may have to
+go through the output
+04:08 of the analyzer to see if
+there are any false positives
+04:11 within the feedback.
+04:12 Here's a sample of some output
+from a static code analyzer.
+04:16 You can see there are
+a number of issues
+04:18 that need to be addressed within
+the code of the application.
+04:21 For example, in the first line
+of this static code analyzer
+04:24 output, you can see that
+filetest.c on line 32
+04:28 has a problem with
+the gets function
+04:30 because it doesn't check
+for a buffer overflow.
+04:33 This analyzer even gives
+recommendations to use fgets
+04:36 instead of using gets.
+04:38 The developer would then
+be responsible for going
+04:40 through this entire
+set of output
+04:42 to see if these
+recommendations are
+04:44 ones that apply
+to the code that's
+04:46 listed in the application.
+04:48 By using this static
+code analyzer output,
+04:50 the application developer can
+find some of those glaring
+04:53 problems and correct them before
+the application is distributed.
+04:57 Each time you install an
+application on your system,
+05:00 there is the
+potential that someone
+05:02 has embedded some malware
+within the application itself.
+05:05 And by installing
+the application,
+05:06 you're also infecting
+your computer.
+05:08 There are ways to check to
+see if the code that you're
+05:11 installing is the same
+code that was sent
+05:14 by the manufacturer or
+the application developer,
+05:17 and the way that we do that
+is through code signing.
+05:19 Code signing answers a
+number of questions for us.
+05:22 First, has the
+application been changed
+05:24 in any way since the time
+that it left the developer?
+05:27 And secondly, is
+this application
+05:29 that we're installing
+really originating
+05:32 from that developer?
+05:33 To answer these
+questions, the developer
+05:35 simply needs to digitally
+sign the code itself
+05:38 and send that digitally
+signed code to the end users
+05:41 to install.
+05:42 This is very similar to
+any other digital signature
+05:44 process.
+05:45 This uses asymmetric encryption
+where a certificate authority
+05:49 is responsible for signing off
+on that particular developer's
+05:52 key.
+05:53 Once the developer
+has that signed key,
+05:55 they can then use
+that to sign any code
+05:58 that they may be distributing.
+05:60 During the installation
+process, your operating system
+06:02 will analyze that code.
+06:04 It will check the signature.
+06:05 And if something isn't
+right with the validation
+06:08 of that digital signature,
+it'll put a prompt
+06:10 on the screen informing
+you that something has
+06:12 changed with that application.
+06:15 Another useful security
+technique for applications
+06:17 is the ability to
+sandbox the application.
+06:20 This means when the
+application begins executing,
+06:23 it only has access to the data
+necessary for that application
+06:26 to work.
+06:27 There's also another
+type of sandbox
+06:29 that is used during the
+development process itself.
+06:32 Developers will help
+create their code
+06:34 in a digital sandbox that
+is separated from anything
+06:37 else in the organization.
+06:38 So while they're working
+on creating a new app,
+06:41 they're not affecting the
+production network at all.
+06:43 Once the application arrives
+on your local computer,
+06:46 it's using sandboxing
+within the app
+06:49 to perform a similar function.
+06:50 For example, if you're
+using a virtual machine,
+06:53 that VM is separated from
+any other VM that might
+06:56 be running on that system.
+06:57 Your mobile devices
+have sandboxing
+06:60 built into the operating
+system of your mobile phone
+07:02 so that you can run
+applications that
+07:04 may be able to use
+data on your phone
+07:06 but protect that
+application from using
+07:09 other personal
+information that may also
+07:11 be stored on that phone.
+07:12 For example, we may be using
+a browser on a mobile phone,
+07:15 and that browser will show us
+all of our stored bookmarks.
+07:18 But the browser, by default,
+does not have access
+07:20 to your camera roll, so
+an attacker getting access
+07:23 to your device through a
+browser has limited scope
+07:26 on where they may be able to
+access data on that device.
+07:30 Many developers will
+build monitoring
+07:32 into the applications
+that they're creating.
+07:34 This allows them
+to monitor the use
+07:36 of the application and
+any security concerns
+07:38 that may arise.
+07:40 For example, they
+can see if anyone's
+07:41 trying to perform any
+type of SQL injection
+07:44 into the application
+or someone trying
+07:46 to take advantage of
+a vulnerability that
+07:48 may have previously existed.
+07:49 This creates extensive logs
+for this application use,
+07:52 and the developers can
+use tools to analyze
+07:55 those logs to try to find
+unknown vulnerabilities
+07:58 or attacks they may not have
+been thinking about inside
+08:01 of the application.
+08:02 And of course, if
+something unusual
+08:04 occurs with the
+application, it'll
+08:06 be reflected in the
+monitoring services.
+08:08 So if there's an unusual
+type of file transfer
+08:10 or an increase in the amount
+of access for a client,
+08:13 you'll be able to see this
+in the security monitoring.

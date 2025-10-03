@@ -1,0 +1,393 @@
+00:02 Cryptography is a technology
+we use many times a day.
+00:05 But we often don't
+even think about what's
+00:07 happening behind the scenes.
+00:09 If we encrypt data and we
+send it out to someone else,
+00:12 is that information
+really secure?
+00:14 And how would we know if
+that information is secure?
+00:17 We need to investigate
+how the cryptography works
+00:20 to be able to understand
+how secure it might be.
+00:23 With most
+cryptography, the piece
+00:25 of information that is the
+difference between something
+00:28 being secure and
+insecure is the key
+00:31 that's being used during
+the encryption process.
+00:33 But very often, the
+attackers don't have access
+00:36 to your encryption
+or decryption key,
+00:38 and they have to
+find other means
+00:40 to be able to gain
+access to that data.
+00:42 Instead of trying to
+find the key to the safe,
+00:45 they'll instead start
+attacking the safe itself.
+00:48 So we have to examine the
+cryptography that we're
+00:50 using to make sure
+that it is secure
+00:53 and can't be attacked
+in any other way.
+00:55 One interesting
+part of cryptography
+00:57 is we tend to make these
+protocols and algorithms
+00:60 public so that everyone
+can examine exactly the way
+01:03 this cryptography works.
+01:05 This also means
+that we should be
+01:06 able to find weaknesses
+or workarounds
+01:08 within the cryptography
+that would allow us access
+01:12 to the data without the key.
+01:14 Of course, if we do
+find a workaround,
+01:16 we immediately choose not to use
+that cryptography any longer.
+01:20 This means that the
+cryptography we use today
+01:22 has withstood the
+test of time, and we
+01:24 can continue to trust these
+algorithms to protect our data.
+01:27 Since we the
+algorithms are secure,
+01:30 the attackers now focus
+on the implementation
+01:33 of the cryptography.
+01:34 And very often, it's the
+incorrect implementation
+01:37 of the cryptography that
+ultimately provides the weakest
+01:41 link that allows the attacker
+to gain access to our data.
+01:44 Let's first look
+at attacks that we
+01:46 can do against the
+algorithms themselves.
+01:48 The first attack type we'll
+look at is a birthday attack.
+01:51 And here's the question.
+01:52 In a classroom of
+23 students, what
+01:55 is the chance of two
+students sharing a birthday?
+01:58 The answer is about 50%.
+02:01 That means, if you've got
+23 students in a room,
+02:04 you've got a 50/50
+chance of someone
+02:06 in that room sharing their
+birthday with someone else.
+02:09 Remember, we're not
+asking if one student
+02:12 is sharing their birthday
+with anyone in the room.
+02:14 We're trying to find
+out if any student is
+02:16 sharing their birthday
+with anyone else.
+02:19 That means, if you increase the
+number of students to about 30,
+02:22 the chance goes up to 70%.
+02:24 In the world of
+cryptography, the same thing
+02:26 applies except on a
+much larger scale.
+02:29 We refer to this birthday attack
+as being a hash collision where
+02:33 you have two
+different plaintexts,
+02:34 and they both result in
+exactly the same hash.
+02:38 This is usually found through
+a brute-force process, which
+02:41 means that you would have to
+try every possible plaintext
+02:44 and compare it to
+every resulting hash
+02:46 to see if you ever
+have any duplicates.
+02:49 One way to prevent the
+attacker from using
+02:51 this method of finding
+multiple identical hashes
+02:54 is to use a very large
+hash output size.
+02:57 The larger the hash,
+the more difficult
+02:60 it will be to duplicate
+that specific hash.
+03:03 Ideally, if we have two
+different plaintexts,
+03:05 we should have two
+different hashes.
+03:07 If we have a single hash that
+is exactly the same across two
+03:11 different plaintexts,
+then we have a collision.
+03:14 Unfortunately, this is
+exactly the situation
+03:16 we found with the MD5
+hashing algorithm.
+03:19 This is the Message
+Digest algorithm 5.
+03:22 This was first published
+in April of 1992,
+03:25 and researchers found
+collisions in 1996.
+03:29 This became much more
+important in December of 2008
+03:32 when researchers
+created a certificate
+03:34 from a CA that appeared
+legitimate when
+03:37 the MD5 hash was validated.
+03:39 This means they
+were able to create
+03:41 a certificate that was digitally
+signed by a Certificate
+03:44 Authority.
+03:45 But in reality, this had
+never been signed by the CA.
+03:49 So the industry very
+quickly realized
+03:51 that MD5 would not be a
+good hashing algorithm
+03:54 to use in the future.
+03:55 And we very quickly transitioned
+to using different types
+03:58 of hashing algorithms.
+03:59 Here's what a hash
+collision really looks like.
+04:02 I have two types of
+plaintext that I'm
+04:04 going to put into an
+MD5 hashing algorithm.
+04:07 And you can see
+that the plaintexts
+04:09 are almost identical.
+04:11 You can see they both start
+with delta-131-delta-delta.
+04:15 And everything that
+is the black letters
+04:17 are identical between
+both of those plaintexts.
+04:20 But there are minor differences
+between the plaintext.
+04:23 You can see that the
+letters that have a bold red
+04:26 are different between
+both of those plaintexts.
+04:29 Because these are different, we
+would expect the resulting hash
+04:32 to also be very different.
+04:34 But if you put both
+of these plaintexts
+04:36 into the MD5
+algorithm, you end up
+04:39 with exactly the
+same hash, which
+04:41 means we found a collision.
+04:44 In our previous example, it
+was the MD5 algorithm itself
+04:48 that had shortcomings that would
+create these hash collisions.
+04:51 But earlier, I also
+mentioned that it's
+04:53 the implementation of the
+cryptography that can often
+04:57 create these types of attacks.
+04:59 For example, the
+downgrade attack
+05:01 is an attack type that uses
+a perfectly secure algorithm,
+05:05 but it's the implementation
+of the algorithm that
+05:08 creates the attack.
+05:09 The purpose of a
+downgrade attack
+05:11 is for the two devices
+that are trying
+05:13 to send encrypted data to
+either use a weaker encryption
+05:17 algorithm or not encrypt
+any of the data at all.
+05:21 One common form of downgrade
+attack is SSL stripping.
+05:24 This is a combination
+of an on-path attack.
+05:27 So you're sitting in the
+middle of a conversation.
+05:30 And because you're sitting in
+the middle of the conversation,
+05:32 you're able to perform
+a downgrade attack.
+05:35 Like most on-path
+attacks, this can
+05:37 be challenging to
+be able to implement
+05:39 because the attacker
+really does need
+05:41 to be in the middle
+of the conversation.
+05:43 But if the attacker
+is able to sit
+05:45 in the middle of
+this conversation,
+05:46 it can send back information
+to the victim's browser page
+05:50 that the page that they're
+trying to visit really
+05:52 is not encrypted, so you
+don't need to request
+05:55 an encrypted form of the page.
+05:57 Simply send all of the
+data across the network
+05:59 without any type of encryption.
+06:01 This means the victim will
+use the non-encrypted HTTP
+06:04 protocol rather than the
+more secure, encrypted HTTPS.
+06:09 Here's how SSL stripping works.
+06:11 Normally you would
+have a website visitor
+06:14 that communicates
+directly to a web server.
+06:16 But with SSL stripping
+there is an on-path attack.
+06:19 So there's an attacker
+that sits in the middle
+06:21 of this conversation that
+normally would not be there.
+06:25 It's this attacker
+in the middle who's
+06:27 stripping out the
+encryption part of the HTTPS
+06:30 to provide simply
+HTTP to the victim.
+06:33 Let's go through the steps
+that a website visitor might
+06:36 use to log in to a web
+server, but let's include
+06:39 the attacker in the middle
+to do the SSL stripping.
+06:42 The first step is for
+the website visitor
+06:44 to send a GET request
+to the web server.
+06:47 This GET request
+would include HTTP
+06:49 instead of HTTPS, which
+starts the process of the HTTP
+06:54 stripping.
+06:54 This request is made
+over HTTP and not HTTPS.
+06:59 Although normally this is
+changed by the web server,
+07:02 the initial request
+being made with HTTP
+07:05 means that the
+attacker can now take
+07:07 advantage of SSL stripping.
+07:09 The attacker will act
+as a proxy in the middle
+07:11 of this conversation.
+07:12 And for the very first request,
+which is that HTTP request,
+07:16 it will simply pass through
+that request to the web server.
+07:20 The web server recognizes
+that this request
+07:22 is being made in the clear.
+07:24 There's no encryption, because
+the user is using HTTP.
+07:27 So it will send a message
+back to the user saying,
+07:30 let's use a different web
+page that includes HTTPS.
+07:35 Obviously, the attacker
+doesn't want that information
+07:37 to get to the user, so it simply
+doesn't send that answer back
+07:41 to the user's workstation.
+07:42 Instead, the attacker
+sends a second request
+07:45 to the web server.
+07:46 But this one has
+the HTTPS included
+07:49 as part of the conversation.
+07:51 Since the attacker is the one
+initiating this conversation,
+07:54 it has complete access
+to all of the data that
+07:57 would go back and forth over
+that encrypted connection.
+07:59 So the web server sees
+the proper request is
+08:02 being made to the HTTPS page.
+08:05 And it sends back an OK message
+saying everything looks great.
+08:09 The attacker then sends the OK
+message to the website visitor.
+08:12 That's the response to the
+initial GET that occurred.
+08:15 And notice that
+is sent over HTTP
+08:18 and not the original HTTPS.
+08:21 The second step would be
+for the user to log in.
+08:24 So they'll send their username
+and password information.
+08:26 But again, they're
+sending it over HTTP
+08:29 because they were never
+redirected to HTTPS.
+08:32 The attacker sees this
+information being sent,
+08:35 can read everything
+in the request,
+08:37 including the
+username and password,
+08:39 and simply uses that
+username and password
+08:41 to log in to the web server
+with the appropriate HTTPS.
+08:45 The web server responds
+with an acknowledgment
+08:48 that the login was successful,
+and the attacker simply
+08:51 passes that acknowledgment
+back down to the visitor.
+08:53 From this point on, all
+subsequent communication
+08:56 will take place in the
+clear between the website
+08:59 visitor and the attacker.
+09:01 And of course, all
+of the information
+09:02 between the attacker
+and the web server
+09:04 will continue to run
+over the encrypted HTTPS.
+09:08 This means that anything
+that is sent back and forth
+09:11 between the visitor
+and the web server
+09:13 will always be captured, viewed,
+and in some cases modified
+09:17 by the attacker sitting in the
+middle of this SSL stripping.

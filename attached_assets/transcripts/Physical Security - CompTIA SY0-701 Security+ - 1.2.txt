@@ -1,0 +1,346 @@
+00:02 IT security
+professionals not only
+00:04 need to be proficient
+in digital security.
+00:07 They also need to have a
+knowledge of physical security.
+00:11 One common physical
+security method
+00:13 is to have a barricade or a
+bollard that prevents people
+00:17 from accessing certain
+areas of a physical area.
+00:20 These are often used to channel
+people through a certain access
+00:23 point.
+00:24 And it's common to have
+these bollards set up
+00:26 so that individual
+people can pass through
+00:29 but prevent any cars,
+trucks, or other vehicles
+00:32 from getting into that area.
+00:34 These barricades can also
+be a security notice,
+00:37 especially if they're
+brightly colored,
+00:39 letting everyone know that
+this is a high-security area.
+00:42 We often see these installed as
+concrete barriers or bollards.
+00:47 But you can also create
+barricades in other ways.
+00:50 For example, you may have water
+around a particular building
+00:53 and require people to go
+over a bridge to gain access
+00:57 to that facility.
+00:59 When you enter or
+exit a building,
+01:01 there's also a great deal
+of physical security,
+01:04 especially if you're using
+something like an access
+01:06 control vestibule.
+01:08 This is one where there is
+a room you must pass through
+01:11 to be able to gain access
+to the rest of the building.
+01:14 This might be a room where
+all the doors are normally
+01:17 unlocked.
+01:18 And if you open
+one of those doors,
+01:20 no one else can enter the room
+while that door is unlocked.
+01:24 Or this may have
+higher security,
+01:25 where all of the doors
+to the room are locked,
+01:28 and when you badge in or
+unlock the first door,
+01:31 all of the other doors remain
+locked and cannot be unlocked
+01:35 while that individual
+door is open.
+01:37 Or this may be the case where
+one of the doors of the room
+01:41 is always locked and the
+other door is unlocked.
+01:44 And when one door is open, the
+other door cannot be unlocked.
+01:48 Regardless of the configuration,
+these access control vestibules
+01:52 are designed to allow
+or control access
+01:55 through a particular area.
+01:57 They may be a very small
+area, where only one
+01:59 person can traverse at a time.
+02:01 Or maybe it's a controlled
+group of people,
+02:04 where you're evaluating
+their identification
+02:06 and then allowing
+them through the room.
+02:09 Here's an example of one of
+the doors to an access control
+02:12 vestibule.
+02:13 This one has a card reader
+or a biometric reader
+02:16 on the outside that
+could allow you
+02:17 access to the room,
+at which point
+02:19 you would check
+in with security,
+02:21 provide authentication, and they
+may give you a pass or a card
+02:25 to allow you access to
+the rest of the facility.
+02:28 This is very common for
+very large data centers
+02:31 or for areas where you just
+need additional security to make
+02:35 sure that only the appropriate
+individuals are able to pass
+02:38 through that particular area.
+02:41 Another type of physical
+security control is a fence.
+02:44 This is one that's
+relatively common,
+02:46 and it's something that you
+can easily see is installed.
+02:49 In this example, you
+can see the fence
+02:51 going across the front
+of this facility.
+02:53 Because this is so
+obvious, it may not
+02:56 be the exact security
+control you're looking for,
+02:59 but it does provide a very
+good way to prevent access
+03:02 through this area.
+03:03 This may be a
+transparent fence, where
+03:06 you're able to see
+what's on the other side.
+03:08 Or you may design an opaque
+fence, where people can't
+03:11 see what's on the other side.
+03:13 From a security
+perspective, we would like
+03:15 these fences to be very robust.
+03:17 We don't want someone to
+be able to bend the fence
+03:19 or knock down part of it
+to gain access to the area.
+03:22 And in very secure
+areas, you might
+03:24 want to make it more
+difficult for someone
+03:26 to gain access over the fence.
+03:28 This might include
+a very high fence,
+03:31 or you might have razor
+wire across the top, just
+03:33 to prevent anyone from gaining
+access by going over the fence.
+03:38 Some physical
+security techniques
+03:40 require someone to
+stand in an area
+03:42 and monitor a
+particular location
+03:44 to watch for certain
+security events to occur.
+03:47 But you might be able
+to make this a bit more
+03:49 efficient by using a camera.
+03:51 When you're putting a
+lot of cameras together
+03:53 that's for your own
+use, sometimes you'll
+03:55 see this referred to as CCTV, or
+the Closed Circuit Television.
+03:60 These cameras are becoming
+increasingly more intelligent,
+04:03 so they have things built
+in such as motion detection
+04:06 so they can alarm or
+alert you if someone
+04:08 happens to walk through an
+area and, in some cases,
+04:11 can provide very
+detailed object detection
+04:14 and be able to
+read someone's face
+04:16 or be able to read the
+license tag on a vehicle.
+04:20 Most organizations will
+have multiple cameras.
+04:22 These are all networked
+together and will
+04:24 send all of their video back
+to one single storage point
+04:27 so that you're able to
+record this information
+04:30 from every camera over time.
+04:33 But sometimes, you need more
+than a camera or some type
+04:36 of automated security.
+04:37 And if that's the
+case, you may want
+04:39 to add a security guard
+for physical protection
+04:42 for anything that may
+happen in a particular area.
+04:45 This is someone who
+may sit at a front desk
+04:48 and validate that anyone
+walking into the building
+04:50 is either an employee
+or someone who
+04:52 is allowed in as a guest
+by an existing employee.
+04:56 You often see security guards
+working as two or more people
+04:60 simultaneously to provide
+two-person integrity
+05:03 or control.
+05:04 This means that one
+security guard would not
+05:06 be able to circumvent the
+existing security policy,
+05:09 because there's always
+someone else there to provide
+05:12 checks and balances.
+05:13 And in almost
+every organization,
+05:15 you're required to wear
+an identification badge.
+05:17 This is a badge that
+may be on a lanyard,
+05:19 or it may be attached
+to a jacket or coat.
+05:22 And it will have
+a picture, a name,
+05:24 and other details
+about the person who
+05:27 has that identification badge.
+05:29 This is a badge that
+you would wear and have
+05:31 visible to everyone at all
+times so they can easily
+05:34 see at a glance
+that you're allowed
+05:36 to be in a particular
+area of the building.
+05:38 These are often integrated
+with the electronic locks
+05:41 that we might have on doors.
+05:42 So every time you
+badge into a room,
+05:44 you can use your
+identification card,
+05:47 and all of that information is
+logged to a central database.
+05:50 One way to prevent attacker from
+gaining access to a building
+05:53 through a dark area is to simply
+illuminate that particular area
+05:57 with lighting.
+05:58 More light usually
+means more security
+06:00 because someone trying to
+get into your building who
+06:03 is unauthorized
+will probably want
+06:05 to do this outside the
+view of someone else.
+06:08 Sometimes, you can use cameras
+that have infrared technology
+06:12 to be able to see
+better in dark areas,
+06:14 but nothing is more secure
+than having a well-lit area
+06:18 if you're trying
+to prevent somebody
+06:19 from sneaking into a building.
+06:21 Finding the right light for
+an area is important as well.
+06:25 You want to be sure it's
+one that can illuminate
+06:27 the entire areas, and you want
+to be sure that the lighting
+06:30 angles are important, especially
+if you're using cameras
+06:33 to capture facial recognition.
+06:35 In a parking lot,
+for instance, you
+06:37 may have lights to
+be able to illuminate
+06:39 all of the cars
+in the parking lot
+06:41 and then have cameras that are
+able to monitor that parking
+06:44 lot 24 hours a day
+and 7 days a week.
+06:47 As we mentioned, we
+might have cameras
+06:49 using infrared technology
+to better see things that
+06:52 may be happening in the dark.
+06:54 These are devices that can
+detect infrared radiation
+06:57 in both light areas
+and dark areas
+07:00 and don't need to
+have lights to be
+07:02 able to see what's happening.
+07:04 It's also common to see this
+infrared technology being used
+07:07 in things like motion detectors,
+where you're not necessarily
+07:10 looking for video,
+you're simply looking
+07:12 to see if there is
+something that may
+07:13 be moving in a particular area.
+07:15 In some organizations, you
+might even use pressure sensors.
+07:19 So when somebody
+moves across an area,
+07:21 the pressure sensor
+notices the change in force
+07:24 and can alert or alarm you
+that something is passing
+07:27 through a particular location.
+07:29 Infrared is great
+for detecting motion
+07:31 in a relatively limited area.
+07:33 But if you have
+a very large area
+07:35 that you would like
+to monitor, you
+07:37 might want to use
+microwave technologies.
+07:39 These are designed
+to detect movement
+07:41 over a much larger area
+and therefore might
+07:44 be a bit more efficient
+than infrared.
+07:46 And perhaps even more advanced
+is the ultrasonic detection.
+07:50 This is something that can
+send ultrasonic signals
+07:53 so you're looking for a
+reflection of sound waves.
+07:56 This allows you to
+detect motion in an area
+07:59 and can even be used to provide
+collision detection, especially
+08:02 in something like a parking
+lot or a loading zone.
