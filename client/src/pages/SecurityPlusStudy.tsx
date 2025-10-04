@@ -121,14 +121,16 @@ export default function SecurityPlusStudy() {
                   />
                 </div>
 
-                {/* Score Display */}
-                <div className="flex items-center gap-4 text-sm">
-                  <div className="flex items-center gap-1">
-                    <Target className="w-4 h-4 text-green-400" />
-                    <span className="text-white">{studySession.correctAnswers}</span>
-                    <span className="text-gray-400">correct</span>
+                {/* Score Display - Only show in practice mode, not exam mode */}
+                {studySession.showExplanations && (
+                  <div className="flex items-center gap-4 text-sm">
+                    <div className="flex items-center gap-1">
+                      <Target className="w-4 h-4 text-green-400" />
+                      <span className="text-white">{studySession.correctAnswers}</span>
+                      <span className="text-gray-400">correct</span>
+                    </div>
                   </div>
-                </div>
+                )}
               </div>
             )}
           </div>
@@ -140,9 +142,11 @@ export default function SecurityPlusStudy() {
                 <span className="text-gray-400">
                   Question {studySession.currentQuestion + 1} of {studySession.questionCount}
                 </span>
-                <span className="text-white">
-                  {studySession.correctAnswers} correct
-                </span>
+                {studySession.showExplanations && (
+                  <span className="text-white">
+                    {studySession.correctAnswers} correct
+                  </span>
+                )}
               </div>
               <Progress 
                 value={((studySession.currentQuestion + 1) / studySession.questionCount) * 100}

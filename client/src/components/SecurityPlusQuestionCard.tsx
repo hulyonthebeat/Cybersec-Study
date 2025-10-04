@@ -79,18 +79,21 @@ export function SecurityPlusQuestionCard({
         : 'border-gray-600 hover:border-gray-500';
     }
 
-    // After submission, show correct/incorrect
-    if (option === question.answer) {
-      return 'border-green-500 bg-green-500/20';
-    } else if (selectedAnswer === option && option !== question.answer) {
-      return 'border-red-500 bg-red-500/20';
-    } else {
-      return 'border-gray-600';
+    // After submission, show correct/incorrect ONLY if not in exam mode
+    if (!isExamMode) {
+      if (option === question.answer) {
+        return 'border-green-500 bg-green-500/20';
+      } else if (selectedAnswer === option && option !== question.answer) {
+        return 'border-red-500 bg-red-500/20';
+      }
     }
+    
+    // In exam mode or for non-selected answers, use neutral styling
+    return 'border-gray-600';
   };
 
   const getAnswerIcon = (option: 'A' | 'B' | 'C' | 'D') => {
-    if (!hasSubmitted) return null;
+    if (!hasSubmitted || isExamMode) return null;
 
     if (option === question.answer) {
       return <CheckCircle className="w-5 h-5 text-green-400" />;
