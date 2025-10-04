@@ -374,7 +374,7 @@ export function useSecurityPlusStudy() {
     
     return {
       totalSessions: userProgress.sessionHistory.length,
-      totalQuestionsUsed: usedQuestionsCount,
+      totalQuestionsUsed: userProgress.totalQuestionsAnswered, // Count only answered questions, not fetched ones
       totalQuestionsAvailable: totalAvailableQuestions,
       remainingQuestions,
       canGenerateMore: true, // AI generation means unlimited questions
