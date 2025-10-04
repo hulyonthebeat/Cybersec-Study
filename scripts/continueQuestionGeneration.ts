@@ -16,7 +16,7 @@ const DOMAINS: SecurityDomain[] = [
   'security-program-management'
 ];
 
-const TARGET_PER_DOMAIN = 300;
+const TARGET_PER_DOMAIN = 200;
 const BATCH_SIZE = 40;
 const BATCHES_PER_RUN = 5; // Generate 200 questions max per run to avoid timeout
 

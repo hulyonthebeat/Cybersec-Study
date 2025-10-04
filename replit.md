@@ -4,7 +4,7 @@ This is a comprehensive Security+ SY0-701 exam preparation application that cove
 
 ## Recent Updates (October 2025)
 - **Hybrid Question System (Oct 3)**: Implemented database-first architecture with OpenAI fallback - questions now load INSTANTLY (~200ms) from PostgreSQL instead of 20-40 seconds from API
-- **Pre-Generated Question Bank**: Created database with 378+ real-world scenario questions across all 5 domains, with script to continue generating up to 300 per domain (1500 total)
+- **Pre-Generated Question Bank**: Created database with 1000+ real-world scenario questions - 200 per domain across all 5 Security+ domains
 - **Database-First Performance**: Questions fetch from PostgreSQL in ~200ms, only using OpenAI when pre-generated questions are exhausted - 100x faster than pure API generation
 - **Professor Messer Integration (Oct 3)**: Enhanced question generator with Professor Messer's SY0-701 course notes AND video transcripts (all 121 videos) as authoritative reference for maximum accuracy and authentic exam alignment
 - **Concise Answer Options**: Fixed answer format to show only the term/concept (e.g., "Phishing") without embedded explanations
@@ -42,7 +42,7 @@ Preferred communication style: Simple, everyday language.
 
 ## Study Application Architecture
 - **Hybrid Question System**: Database-first architecture with OpenAI fallback - questions load instantly from PostgreSQL (~200ms), only using OpenAI API when pre-generated questions are exhausted
-- **Pre-Generated Question Bank**: 378+ real-world scenario questions stored in PostgreSQL across all 5 domains, with script available to continue generating up to 300 per domain (1500 total)
+- **Pre-Generated Question Bank**: 1000+ real-world scenario questions stored in PostgreSQL - 200+ per domain across all 5 Security+ domains
 - **Instant Question Loading**: Pre-generated questions deliver 100x faster performance compared to pure API generation (200ms vs 20-40 seconds)
 - **OpenAI Integration**: GPT-4o API generates fresh questions following official CompTIA Security+ SY0-701 exam format, using Professor Messer's course content as authoritative reference
 - **Dual Study Mode System**: Practice mode (with explanations, domain selection, custom question counts) and Exam Simulation (90 questions, 90 minutes, all domains)
@@ -57,13 +57,13 @@ Preferred communication style: Simple, everyday language.
 - **Responsive Design**: Mobile-first approach with responsive layouts optimized for study sessions on any device
 
 ## Data Layer
-- **PostgreSQL Question Bank**: 378+ pre-generated questions stored in PostgreSQL database for instant retrieval (~200ms)
+- **PostgreSQL Question Bank**: 1000+ pre-generated questions stored in PostgreSQL database for instant retrieval (~200ms)
 - **Database Schema**: Questions table stores complete question data (scenario, options, answers, explanations) with domain-specific indexing for fast random selection
 - **Hybrid Fetch Strategy**: API endpoint queries database first, only calling OpenAI when pre-generated questions are exhausted
 - **Professor Messer Content Integration**: Question generator uses Professor Messer's SY0-701 course notes AND video transcripts (all 121 videos) as authoritative reference, ensuring questions align with his teaching methodology, terminology, and exam preparation approach
 - **Video Transcript Analysis**: For each domain, the system loads relevant video transcript excerpts to provide OpenAI with Professor Messer's exact spoken explanations and teaching style
 - **Domain-Specific Knowledge Base**: Each of the 5 Security+ domains includes Professor Messer's key teaching points from both written notes and video content covering security controls, threat actors, architecture patterns, security operations, and governance concepts
-- **Question Generation Scripts**: Automated scripts available to continue generating questions up to 300 per domain (1500 total) using OpenAI API
+- **Question Generation Scripts**: Automated script (`scripts/continueQuestionGeneration.ts`) available to add more questions to the bank using OpenAI API
 - **Study Session Management**: Real-time tracking of user progress, answers, and performance metrics
 - **Type Safety**: Full TypeScript coverage with Zod schemas for runtime validation of study data
 - **OpenAI Integration**: GPT-4o model acts as "Professor Messer" when generating questions, using his specific terminology (CIA Triad, Security Control Types, Zero Trust, etc.), phrasing from video transcripts, and teaching style
@@ -92,7 +92,7 @@ Preferred communication style: Simple, everyday language.
 - **@replit/vite-plugin-***: Replit-specific development plugins for error handling and debugging
 
 ## Database Integration
-- **PostgreSQL**: Active database storing 378+ pre-generated Security+ questions across all 5 domains
+- **PostgreSQL**: Active database storing 1000+ pre-generated Security+ questions (200+ per domain) across all 5 Security+ domains
 - **Question Bank Schema**: Drizzle ORM manages the questions table with fields for scenario, options, answers, explanations, and metadata
 - **Environment Variables**: DATABASE_URL configured for Neon serverless PostgreSQL connectivity
 - **Database Migration**: Schema managed via `npm run db:push` for safe updates
